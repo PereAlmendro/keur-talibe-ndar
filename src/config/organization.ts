@@ -31,6 +31,9 @@ export const ORGANIZATION = {
   calendarFormUrl:
     import.meta.env.VITE_CALENDAR_FORM_URL ||
     'https://forms.gle/A1Vwb8VUpzTW8bNT6',
+  staysPdfUrl:
+    import.meta.env.VITE_STAYS_PDF_URL ||
+    'https://drive.google.com/file/d/1qXS9buy6vb5TvyjiNpCoanHJLleE6d5N/view',
 
   /**
    * Datos bancarios mostrados en la página pública /colabora.

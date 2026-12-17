@@ -184,9 +184,10 @@ export const translations = {
             'Un puente de aprendizaje compartido entre visitantes y comunidad local que continúa al regresar a casa.',
         },
       ],
-      ctaTitle: '¿Te gustaría informarte sobre próximas fechas?',
+      ctaTitle: '¿Te gustaría informarte sobre próximas fechas en 2027?',
       ctaDesc:
-        'Escríbenos contándonos tus intereses y disponibilidad. Te explicaremos cómo funcionan las estancias y cómo prepararte.',
+        'Consulta nuestro dossier informativo de Estancias en Senegal 2027 o escríbenos contándonos tus intereses y disponibilidad.',
+      pdfButton: 'Ver dossier Estancias 2027 (PDF)',
       ctaButton: 'Solicitar información',
     },
     contact: {
@@ -425,9 +426,10 @@ export const translations = {
             'Un pont d’apprentissage réciproque entre visiteurs et communauté locale qui se prolonge au retour.',
         },
       ],
-      ctaTitle: 'Vous souhaitez connaître les prochaines dates ?',
+      ctaTitle: 'Vous souhaitez connaître les prochaines dates en 2027 ?',
       ctaDesc:
-        'Écrivez-nous en partageant vos motivations et disponibilités. Nous vous expliquerons le déroulement des séjours.',
+        'Consultez notre dossier d’information Séjours au Sénégal 2027 ou écrivez-nous en partageant vos motivations et disponibilités.',
+      pdfButton: 'Voir le dossier Séjours 2027 (PDF)',
       ctaButton: 'Demander des informations',
     },
     contact: {

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
-import { Compass, Handshake, Mail, Sun } from 'lucide-react';
+import { Compass, ExternalLink, FileText, Handshake, Mail, Sun } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { ORGANIZATION } from '../config/organization';
 
 const ICONS = [Compass, Handshake, Sun];
 
@@ -20,6 +21,25 @@ export function StaysPage() {
           <p className="mt-5 text-base leading-relaxed text-ink-muted sm:text-lg">
             {t.stays.subtitle}
           </p>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href={ORGANIZATION.staysPdfUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-forest-dark"
+            >
+              <FileText className="h-4 w-4" />
+              {t.stays.pdfButton}
+              <ExternalLink className="h-3.5 w-3.5 opacity-80" />
+            </a>
+            <Link
+              to="/contacto"
+              className="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-white px-6 py-3.5 text-sm font-semibold text-ink transition-colors hover:border-ink/30 hover:bg-sand-deep/40"
+            >
+              <Mail className="h-4 w-4" />
+              {t.stays.ctaButton}
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -61,10 +81,20 @@ export function StaysPage() {
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-white/90 sm:text-base">
             {t.stays.ctaDesc}
           </p>
-          <div className="mt-7">
+          <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href={ORGANIZATION.staysPdfUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-ochre px-7 py-3.5 text-sm font-bold text-ink transition-colors hover:bg-amber-400"
+            >
+              <FileText className="h-4 w-4" />
+              {t.stays.pdfButton}
+              <ExternalLink className="h-3.5 w-3.5" />
+            </a>
             <Link
               to="/contacto"
-              className="inline-flex items-center gap-2 rounded-full bg-ochre px-7 py-3.5 text-sm font-bold text-ink transition-colors hover:bg-amber-400"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/20"
             >
               <Mail className="h-4 w-4" />
               {t.stays.ctaButton}
