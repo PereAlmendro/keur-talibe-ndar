@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Keur Talibé Ndar">
+  <defs>
+    <clipPath id="circleClip">
+      <circle cx="100" cy="100" r="92" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer clean ring -->
+  <circle cx="100" cy="100" r="96" fill="#FFFFFF" stroke="#E5DFD5" stroke-width="4" />
+
+  <g clip-path="url(#circleClip)">
+    <!-- Sky & Sand background -->
+    <rect x="0" y="0" width="200" height="128" fill="#8CD3EE" />
+    <rect x="0" y="128" width="200" height="72" fill="#E8C9A1" />
+
+    <!-- Warm sun glow -->
+    <circle cx="100" cy="54" r="24" fill="#FDE68A" opacity="0.65" />
+
+    <!-- Colorful huts inspired by KTN logo -->
+    <!-- Left hut (blue/yellow) -->
+    <polygon points="24,96 68,96 62,84 32,84" fill="#2B6CB0" />
+    <rect x="30" y="96" width="32" height="34" fill="#E6A817" />
+    <rect x="41" y="108" width="10" height="22" fill="#2B6CB0" />
+
+    <!-- Center hut (yellow/green) -->
+    <polygon points="72,88 128,88 120,76 80,76" fill="#157A42" />
+    <rect x="78" y="88" width="44" height="42" fill="#F7D154" />
+    <rect x="93" y="102" width="14" height="28" fill="#157A42" />
+
+    <!-- Right hut (red/blue) -->
+    <polygon points="132,96 176,96 168,84 138,84" fill="#C93B2B" />
+    <rect x="138" y="96" width="32" height="34" fill="#C93B2B" />
+    <rect x="149" y="108" width="10" height="22" fill="#F7D154" />
+
+    <!-- Two stylized joyful children high-fiving in foreground -->
+    <!-- Left child -->
+    <circle cx="80" cy="96" r="9" fill="#5C3A21" />
+    <path d="M72 106 L88 106 L91 128 L69 128 Z" fill="#157A42" />
+    <path d="M84 108 L99 84" stroke="#5C3A21" stroke-width="5" stroke-linecap="round" />
+    <line x1="75" y1="128" x2="75" y2="144" stroke="#5C3A21" stroke-width="4.5" stroke-linecap="round" />
+    <line x1="85" y1="128" x2="85" y2="144" stroke="#5C3A21" stroke-width="4.5" stroke-linecap="round" />
+
+    <!-- Right child -->
+    <circle cx="120" cy="92" r="9.5" fill="#5C3A21" />
+    <path d="M111 103 L129 103 L132 128 L108 128 Z" fill="#C93B2B" />
+    <path d="M115 105 L101 84" stroke="#5C3A21" stroke-width="5" stroke-linecap="round" />
+    <line x1="115" y1="128" x2="115" y2="144" stroke="#5C3A21" stroke-width="4.5" stroke-linecap="round" />
+    <line x1="125" y1="128" x2="125" y2="144" stroke="#5C3A21" stroke-width="4.5" stroke-linecap="round" />
+
+    <!-- High-five spark -->
+    <circle cx="100" cy="80" r="4" fill="#FDE047" />
+
+    <!-- Bottom ribbon banner -->
+    <rect x="0" y="146" width="200" height="54" fill="#1F2421" />
+    <text x="100" y="167" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="14.5" letter-spacing="0.6">
+      <tspan fill="#22C55E">KEUR </tspan>
+      <tspan fill="#FACC15">TALIBÉ </tspan>
+      <tspan fill="#EF4444">NDAR</tspan>
+    </text>
+    <text x="100" y="182" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="8.5" fill="#E5DFD5" letter-spacing="1.4">
+      SAINT-LOUIS · SÉNÉGAL
+    </text>
+  </g>
+</svg>

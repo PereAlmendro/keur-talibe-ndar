@@ -1,0 +1,117 @@
+import { Link } from 'react-router-dom';
+import { Instagram, Mail, MapPin } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
+import { ORGANIZATION } from '../config/organization';
+
+export function Footer() {
+  const { lang, t } = useLanguage();
+  const year = new Date().getFullYear();
+
+  return (
+    <footer className="border-t border-sand-deep bg-ink text-sand">
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+        <div className="grid gap-10 md:grid-cols-3">
+          {/* Brand */}
+          <div className="space-y-4">
+            <div className="flex items-center gap-3">
+              <img
+                src="/images/logo.svg"
+                alt={ORGANIZATION.name}
+                className="h-12 w-12 rounded-full bg-white p-0.5"
+              />
+              <div>
+                <p className="font-display text-lg font-bold text-white">
+                  {ORGANIZATION.name}
+                </p>
+                <p className="text-xs text-sand/70">
+                  {ORGANIZATION.tagline[lang]}
+                </p>
+              </div>
+            </div>
+            <p className="text-sm leading-relaxed text-sand/80">
+              {t.footer.description}
+            </p>
+          </div>
+
+          {/* Navigation */}
+          <div>
+            <h3 className="font-display text-base font-semibold text-white">
+              {t.footer.navTitle}
+            </h3>
+            <ul className="mt-4 space-y-2.5 text-sm text-sand/80">
+              <li>
+                <Link to="/quienes-somos" className="hover:text-white transition-colors">
+                  {t.nav.about}
+                </Link>
+              </li>
+              <li>
+                <Link to="/proyectos" className="hover:text-white transition-colors">
+                  {t.nav.projects}
+                </Link>
+              </li>
+              <li>
+                <Link to="/estancias" className="hover:text-white transition-colors">
+                  {t.nav.stays}
+                </Link>
+              </li>
+              <li>
+                <Link to="/colabora" className="hover:text-white transition-colors">
+                  {t.nav.donate}
+                </Link>
+              </li>
+              <li>
+                <Link to="/contacto" className="hover:text-white transition-colors">
+                  {t.nav.contact}
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Contact */}
+          <div>
+            <h3 className="font-display text-base font-semibold text-white">
+              {t.footer.contactTitle}
+            </h3>
+            <ul className="mt-4 space-y-3 text-sm text-sand/80">
+              <li className="flex items-start gap-2.5">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-ochre" />
+                <span>{ORGANIZATION.location.full[lang]}</span>
+              </li>
+              <li>
+                <a
+                  href={`mailto:${ORGANIZATION.email}`}
+                  className="flex items-center gap-2.5 hover:text-white transition-colors"
+                >
+                  <Mail className="h-4 w-4 shrink-0 text-ochre" />
+                  <span>{ORGANIZATION.email}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={ORGANIZATION.instagramUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2.5 hover:text-white transition-colors"
+                >
+                  <Instagram className="h-4 w-4 shrink-0 text-ochre" />
+                  <span>{ORGANIZATION.instagramHandle}</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-sand/60 sm:flex-row">
+          <p>
+            © {year} {ORGANIZATION.name}. {t.footer.rights}
+          </p>
+          <div className="flex items-center gap-2">
+            <span className="h-2 w-2 rounded-full bg-forest" />
+            <span className="h-2 w-2 rounded-full bg-ochre" />
+            <span className="h-2 w-2 rounded-full bg-terracotta" />
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
