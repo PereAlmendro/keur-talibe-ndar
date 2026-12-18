@@ -85,7 +85,7 @@ export function Navbar() {
           </div>
 
           <Link
-            to="/colabora"
+            to="/asociate"
             className="inline-flex items-center gap-2 rounded-full bg-terracotta px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-terracotta-dark hover:shadow"
           >
             <Heart className="h-4 w-4 fill-current" />
@@ -135,7 +135,7 @@ export function Navbar() {
               </NavLink>
             ))}
             <Link
-              to="/colabora"
+              to="/asociate"
               onClick={() => setMobileOpen(false)}
               className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-terracotta px-5 py-3 text-sm font-semibold text-white"
             >

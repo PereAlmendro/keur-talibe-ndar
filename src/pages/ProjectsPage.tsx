@@ -71,7 +71,7 @@ export function ProjectsPage() {
           </h2>
           <div className="mt-6">
             <Link
-              to="/colabora"
+              to="/asociate"
               className="inline-flex items-center gap-2 rounded-full bg-terracotta px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-terracotta-dark"
             >
               <Heart className="h-4 w-4 fill-current" />

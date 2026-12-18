@@ -91,7 +91,7 @@ export function NewsDetailPage() {
             </p>
           </div>
           <Link
-            to="/colabora"
+            to="/asociate"
             className="inline-flex items-center gap-2 rounded-full bg-terracotta px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-terracotta-dark"
           >
             <Heart className="h-4 w-4 fill-current" />

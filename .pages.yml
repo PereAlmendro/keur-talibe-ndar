@@ -258,9 +258,9 @@ content:
         label: Texte bouton dossier PDF (Français)
         type: string
 
-  # 6. Página Colabora
+  # 6. Página Asóciate
   - name: page-donate
-    label: Página · Colabora
+    label: Página · Asóciate
     type: file
     path: src/content/page-donate.json
     format: json
@@ -387,7 +387,7 @@ content:
                 label: Français
                 type: string
       - name: bankTransfer
-        label: Datos de Transferencia Bancaria (/colabora)
+        label: Datos de Transferencia Bancaria (/asociate)
         type: object
         fields:
           - name: accountHolder

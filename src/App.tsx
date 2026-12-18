@@ -19,7 +19,8 @@ export function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/quienes-somos" element={<AboutPage />} />
             <Route path="/proyectos" element={<ProjectsPage />} />
-            <Route path="/colabora" element={<DonatePage />} />
+            <Route path="/asociate" element={<DonatePage />} />
+            <Route path="/colabora" element={<Navigate to="/asociate" replace />} />
             <Route path="/estancias" element={<StaysPage />} />
             <Route path="/noticias" element={<NewsPage />} />
             <Route path="/noticias/:slug" element={<NewsDetailPage />} />

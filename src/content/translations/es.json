@@ -6,7 +6,7 @@
     "stays": "Estancias",
     "news": "Noticias",
     "contact": "Contacto",
-    "donate": "Colabora",
+    "donate": "Asóciate",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú"
   },
@@ -14,7 +14,7 @@
     "badge": "Saint-Louis, Senegal · Desde 2018",
     "heroTitle": "Acompañando la infancia y los derechos de los niños talibés",
     "heroSubtitle": "Somos una asociación local sin ánimo de lucro en el barrio de Pikine, Saint-Louis. Trabajamos mano a mano con las comunidades y las daaras para garantizar educación, salud, alimentación y dignidad.",
-    "heroPrimaryCta": "Colabora con nosotros",
+    "heroPrimaryCta": "Asóciate",
     "heroSecondaryCta": "Conoce nuestra labor",
     "stats": [
       { "value": "2018", "label": "Año de fundación en Saint-Louis" },
@@ -57,7 +57,7 @@
     "latestNewsCta": "Ver todas las noticias",
     "finalCtaTitle": "Tu apoyo construye presente y futuro en Saint-Louis",
     "finalCtaSubtitle": "Puedes colaborar mediante transferencia bancaria, adquiriendo el calendario solidario o compartiendo nuestra labor.",
-    "finalCtaButton": "Ver cómo colaborar"
+    "finalCtaButton": "Asóciate ahora"
   },
   "about": {
     "eyebrow": "Quiénes somos",
@@ -106,7 +106,7 @@
       }
     ],
     "ctaTitle": "¿Quieres apoyar alguno de estos proyectos?",
-    "ctaButton": "Cómo colaborar"
+    "ctaButton": "Asóciate"
   },
   "news": {
     "eyebrow": "Noticias",
@@ -119,7 +119,7 @@
     "notFoundDesc": "Es posible que esta publicación haya cambiado de dirección o ya no esté disponible."
   },
   "donate": {
-    "eyebrow": "Colabora",
+    "eyebrow": "Asóciate",
     "title": "Acompáñanos para seguir protegiendo la infancia",
     "subtitle": "Cada aportación, grande o pequeña, llega directamente a los programas de educación, salud y alimentación de Keur Talibé Ndar en Saint-Louis.",
     "bankTitle": "Aportación por transferencia bancaria",
