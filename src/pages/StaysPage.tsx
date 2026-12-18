@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Compass, ExternalLink, FileText, Handshake, Mail, Sun } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { SITE_IMAGES } from '../config/siteImages';
 
 const ICONS = [Compass, Handshake, Sun];
 
@@ -46,7 +47,7 @@ export function StaysPage() {
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="overflow-hidden rounded-3xl border border-sand-deep bg-white p-2 shadow-md">
           <img
-            src="/images/stays-culture.jpg"
+            src={SITE_IMAGES.staysBanner}
             alt="Atardecer en Saint-Louis, Senegal"
             className="aspect-[16/8] w-full rounded-2xl object-cover"
           />

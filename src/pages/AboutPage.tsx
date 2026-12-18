@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { SITE_IMAGES } from '../config/siteImages';
 
 export function AboutPage() {
   const { t } = useLanguage();
@@ -48,7 +49,7 @@ export function AboutPage() {
           <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-3xl border border-sand-deep bg-white p-2 shadow-md">
               <img
-                src="/images/health-care.jpg"
+                src={SITE_IMAGES.aboutStory}
                 alt="Comunidad en Pikine, Saint-Louis"
                 className="aspect-[4/3] w-full rounded-2xl object-cover"
               />

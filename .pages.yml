@@ -62,7 +62,66 @@ content:
         type: text
         description: Séparez les paragraphes par une ligne vide.
 
-  # 2. Datos de la Asociación, Cuenta Bancaria y Enlaces
+  # 2. Proyectos (bilingüe con una sola imagen compartida por proyecto)
+  - name: projects
+    label: Proyectos
+    type: file
+    path: src/content/projects.json
+    format: json
+    fields:
+      - name: items
+        label: Lista de proyectos
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Imagen (compartida ES / FR)
+            type: image
+          - name: tag_es
+            label: Etiqueta (Español)
+            type: string
+          - name: tag_fr
+            label: Étiquette (Français)
+            type: string
+          - name: title_es
+            label: Título (Español)
+            type: string
+            required: true
+          - name: title_fr
+            label: Titre (Français)
+            type: string
+          - name: description_es
+            label: Descripción (Español)
+            type: text
+            required: true
+          - name: description_fr
+            label: Description (Français)
+            type: text
+
+  # 3. Imágenes principales de la web (compartidas en todos los idiomas)
+  - name: site-images
+    label: Imágenes de la Web
+    type: file
+    path: src/content/site-images.json
+    format: json
+    fields:
+      - name: logo
+        label: Logotipo (cabecera y pie de página)
+        type: image
+      - name: homeHero
+        label: Portada — Imagen principal (Hero)
+        type: image
+      - name: homeContext
+        label: Portada — Imagen «Nuestra realidad»
+        type: image
+      - name: aboutStory
+        label: Quiénes somos — Imagen historia
+        type: image
+      - name: staysBanner
+        label: Estancias — Imagen panorámica
+        type: image
+
+  # 4. Datos de la Asociación, Cuenta Bancaria y Enlaces
   - name: organization
     label: Asociación, Banco y Enlaces
     type: file
@@ -230,7 +289,7 @@ content:
             label: Historia (Párrafo 2)
             type: text
       - name: projects
-        label: Página Proyectos
+        label: Página Proyectos (cabecera)
         type: object
         fields:
           - name: title
@@ -239,23 +298,6 @@ content:
           - name: subtitle
             label: Subtítulo
             type: text
-          - name: items
-            label: Lista de proyectos
-            type: object
-            list: true
-            fields:
-              - name: tag
-                label: Etiqueta
-                type: string
-              - name: title
-                label: Título
-                type: string
-              - name: description
-                label: Descripción
-                type: text
-              - name: image
-                label: Imagen
-                type: image
       - name: stays
         label: Página Estancias
         type: object
@@ -353,7 +395,7 @@ content:
             label: Histoire (Paragraphe 2)
             type: text
       - name: projects
-        label: Page Projets
+        label: Page Projets (en-tête)
         type: object
         fields:
           - name: title
@@ -362,23 +404,6 @@ content:
           - name: subtitle
             label: Sous-titre
             type: text
-          - name: items
-            label: Liste des projets
-            type: object
-            list: true
-            fields:
-              - name: tag
-                label: Étiquette
-                type: string
-              - name: title
-                label: Titre
-                type: string
-              - name: description
-                label: Description
-                type: text
-              - name: image
-                label: Image
-                type: image
       - name: stays
         label: Page Séjours
         type: object

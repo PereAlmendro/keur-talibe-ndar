@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "image": "/images/education-community.jpg",
+      "tag_es": "Educación",
+      "tag_fr": "Éducation",
+      "title_es": "Espacio de aprendizaje y juego",
+      "title_fr": "Espace d'apprentissage et de jeu",
+      "description_es": "Sesiones de alfabetización en francés y wolof, refuerzo escolar, talleres artísticos y tiempo seguro para jugar y ser niños.",
+      "description_fr": "Séances d'alphabétisation en français et wolof, soutien scolaire, ateliers créatifs et moments sûrs pour jouer."
+    },
+    {
+      "image": "/images/health-care.jpg",
+      "tag_es": "Salud y Nutrición",
+      "tag_fr": "Santé & Nutrition",
+      "title_es": "Cuidados sanitarios y refuerzo alimentario",
+      "title_fr": "Soins de santé et appui alimentaire",
+      "description_es": "Botiquín comunitario, curas dermatológicas, acceso a medicamentos básicos, higiene diaria y apoyo con comidas nutritivas.",
+      "description_fr": "Pharmacie communautaire, soins dermatologiques, accès aux médicaments essentiels, hygiène et repas nutritifs."
+    },
+    {
+      "image": "/images/hero-saint-louis.jpg",
+      "tag_es": "Comunidad",
+      "tag_fr": "Communauté",
+      "title_es": "Mejora de daaras y sensibilización",
+      "title_fr": "Amélioration des daaras et sensibilisation",
+      "description_es": "Rehabilitación de espacios de descanso, mosquiteras, esterillas y sensibilización comunitaria sobre los derechos de la infancia.",
+      "description_fr": "Aménagement d'espaces de repos, moustiquaires, nattes et sensibilisation communautaire aux droits de l'enfant."
+    }
+  ]
+}

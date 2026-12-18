@@ -20,27 +20,7 @@
   },
   "projects": {
     "title": "Action quotidienne à Pikine, Saint-Louis",
-    "subtitle": "Nous accompagnons les enfants talibés de manière globale en alliant aide immédiate et projets communautaires durables.",
-    "items": [
-      {
-        "tag": "Éducation",
-        "title": "Espace d'apprentissage et de jeu",
-        "description": "Séances d'alphabétisation en français et wolof, soutien scolaire, ateliers créatifs et moments sûrs pour jouer.",
-        "image": "/images/education-community.jpg"
-      },
-      {
-        "tag": "Santé & Nutrition",
-        "title": "Soins de santé et appui alimentaire",
-        "description": "Pharmacie communautaire, soins dermatologiques, accès aux médicaments essentiels, hygiène et repas nutritifs.",
-        "image": "/images/health-care.jpg"
-      },
-      {
-        "tag": "Communauté",
-        "title": "Amélioration des daaras et sensibilisation",
-        "description": "Aménagement d'espaces de repos, moustiquaires, nattes et sensibilisation communautaire aux droits de l'enfant.",
-        "image": "/images/hero-saint-louis.jpg"
-      }
-    ]
+    "subtitle": "Nous accompagnons les enfants talibés de manière globale en alliant aide immédiate et projets communautaires durables."
   },
   "stays": {
     "title": "Découvrir Saint-Louis dans le partage et le respect",

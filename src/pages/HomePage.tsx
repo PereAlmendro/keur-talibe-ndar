@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { SITE_IMAGES } from '../config/siteImages';
 import { formatNewsDate, getLatestNews, getLocalizedPost } from '../lib/news';
 
 const PILLAR_ICONS = [BookOpen, HeartPulse, Utensils, ShieldCheck];
@@ -62,7 +63,7 @@ export function HomePage() {
           <div className="lg:col-span-6">
             <div className="relative overflow-hidden rounded-3xl border border-sand-deep bg-white p-2 shadow-xl shadow-ink/5">
               <img
-                src="/images/hero-saint-louis.jpg"
+                src={SITE_IMAGES.homeHero}
                 alt="Saint-Louis, Senegal"
                 className="aspect-[16/11] w-full rounded-2xl object-cover"
               />
@@ -93,7 +94,7 @@ export function HomePage() {
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-3xl border border-sand-deep bg-white p-2 shadow-md shadow-ink/5">
               <img
-                src="/images/education-community.jpg"
+                src={SITE_IMAGES.homeContext}
                 alt="Educación y comunidad en Saint-Louis"
                 className="aspect-[4/3] w-full rounded-2xl object-cover"
               />

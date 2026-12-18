@@ -20,27 +20,7 @@
   },
   "projects": {
     "title": "Acción diaria en Pikine, Saint-Louis",
-    "subtitle": "Acompañamos de forma integral a los niños talibés combinando atención inmediata con proyectos comunitarios sostenibles.",
-    "items": [
-      {
-        "tag": "Educación",
-        "title": "Espacio de aprendizaje y juego",
-        "description": "Sesiones de alfabetización en francés y wolof, refuerzo escolar, talleres artísticos y tiempo seguro para jugar y ser niños.",
-        "image": "/images/education-community.jpg"
-      },
-      {
-        "tag": "Salud y Nutrición",
-        "title": "Cuidados sanitarios y refuerzo alimentario",
-        "description": "Botiquín comunitario, curas dermatológicas, acceso a medicamentos básicos, higiene diaria y apoyo con comidas nutritivas.",
-        "image": "/images/health-care.jpg"
-      },
-      {
-        "tag": "Comunidad",
-        "title": "Mejora de daaras y sensibilización",
-        "description": "Rehabilitación de espacios de descanso, mosquiteras, esterillas y sensibilización comunitaria sobre los derechos de la infancia.",
-        "image": "/images/hero-saint-louis.jpg"
-      }
-    ]
+    "subtitle": "Acompañamos de forma integral a los niños talibés combinando atención inmediata con proyectos comunitarios sostenibles."
   },
   "stays": {
     "title": "Conoce Saint-Louis desde la convivencia y el respeto",

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Instagram, Mail, MapPin } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { SITE_IMAGES } from '../config/siteImages';
 
 export function Footer() {
   const { lang, t } = useLanguage();
@@ -15,7 +16,7 @@ export function Footer() {
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <img
-                src="/images/logo.svg"
+                src={SITE_IMAGES.logo}
                 alt={ORGANIZATION.name}
                 className="h-12 w-12 rounded-full bg-white p-0.5"
               />

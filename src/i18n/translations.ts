@@ -13,14 +13,7 @@ function mergeTranslations<T extends typeof esBase>(
     ...base,
     home: { ...base.home, ...overrides.home },
     about: { ...base.about, ...overrides.about },
-    projects: {
-      ...base.projects,
-      ...overrides.projects,
-      items:
-        overrides.projects.items && overrides.projects.items.length > 0
-          ? overrides.projects.items
-          : base.projects.items,
-    },
+    projects: { ...base.projects, ...overrides.projects },
     stays: { ...base.stays, ...overrides.stays },
     donate: { ...base.donate, ...overrides.donate },
   };

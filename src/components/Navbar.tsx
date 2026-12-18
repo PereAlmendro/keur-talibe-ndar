@@ -3,6 +3,7 @@ import { Link, NavLink } from 'react-router-dom';
 import { Heart, Menu, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { SITE_IMAGES } from '../config/siteImages';
 
 export function Navbar() {
   const { lang, setLang, t } = useLanguage();
@@ -31,7 +32,7 @@ export function Navbar() {
           className="flex items-center gap-3 group"
         >
           <img
-            src="/images/logo.svg"
+            src={SITE_IMAGES.logo}
             alt={ORGANIZATION.name}
             className="h-11 w-11 rounded-full shadow-sm transition-transform group-hover:scale-105"
           />
