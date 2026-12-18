@@ -30,7 +30,7 @@ export function HomePage() {
     <div>
       {/* Hero */}
       <section className="relative overflow-hidden bg-sand">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:gap-12 lg:px-8">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-6 pb-14 sm:px-6 md:pt-8 md:pb-20 lg:grid-cols-12 lg:gap-12 lg:px-8">
           <div className="space-y-6 lg:col-span-6">
             <span className="inline-flex items-center gap-2 rounded-full border border-forest/20 bg-forest/5 px-3.5 py-1.5 text-xs font-semibold text-forest">
               <span className="h-2 w-2 rounded-full bg-forest" />
