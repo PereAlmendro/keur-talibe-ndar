@@ -169,9 +169,9 @@ content:
         type: text
         description: Utilisez des sauts de ligne pour séparer les paragraphes.
 
-  # 4. Página Proyectos
+  # 4. Página Qué hacemos
   - name: page-projects
-    label: Página · Proyectos
+    label: Página · Qué hacemos
     type: file
     path: src/content/page-projects.json
     format: json

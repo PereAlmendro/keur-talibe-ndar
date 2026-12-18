@@ -46,7 +46,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/proyectos" className="hover:text-white transition-colors">
+                <Link to="/que-hacemos" className="hover:text-white transition-colors">
                   {t.nav.projects}
                 </Link>
               </li>

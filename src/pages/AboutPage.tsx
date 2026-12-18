@@ -44,7 +44,7 @@ export function AboutPage() {
               ))}
             <div className="pt-2">
               <Link
-                to="/proyectos"
+                to="/que-hacemos"
                 className="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-forest-dark"
               >
                 {t.nav.projects}

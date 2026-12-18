@@ -2,7 +2,7 @@
   "nav": {
     "home": "Accueil",
     "about": "Qui sommes-nous",
-    "projects": "Projets",
+    "projects": "Ce que nous faisons",
     "stays": "Séjours",
     "news": "Actualités",
     "contact": "Contact",
@@ -82,7 +82,7 @@
     ]
   },
   "projects": {
-    "eyebrow": "Projets sur le terrain",
+    "eyebrow": "Ce que nous faisons",
     "title": "Action quotidienne à Pikine, Saint-Louis",
     "subtitle": "Nous accompagnons les enfants talibés de manière globale en alliant aide immédiate et projets communautaires durables.",
     "items": [
@@ -105,7 +105,7 @@
         "image": "/images/hero-saint-louis.jpg"
       }
     ],
-    "ctaTitle": "Vous souhaitez soutenir l’un de ces projets ?",
+    "ctaTitle": "Vous souhaitez soutenir nos actions ?",
     "ctaButton": "Devenir partenaire"
   },
   "news": {

@@ -18,7 +18,8 @@ export function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/quienes-somos" element={<AboutPage />} />
-            <Route path="/proyectos" element={<ProjectsPage />} />
+            <Route path="/que-hacemos" element={<ProjectsPage />} />
+            <Route path="/proyectos" element={<Navigate to="/que-hacemos" replace />} />
             <Route path="/asociate" element={<DonatePage />} />
             <Route path="/colabora" element={<Navigate to="/asociate" replace />} />
             <Route path="/estancias" element={<StaysPage />} />

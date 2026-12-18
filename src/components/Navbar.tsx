@@ -11,7 +11,7 @@ export function Navbar() {
 
   const navItems = [
     { to: '/quienes-somos', label: t.nav.about },
-    { to: '/proyectos', label: t.nav.projects },
+    { to: '/que-hacemos', label: t.nav.projects },
     { to: '/estancias', label: t.nav.stays },
     { to: '/noticias', label: t.nav.news },
     { to: '/contacto', label: t.nav.contact },
