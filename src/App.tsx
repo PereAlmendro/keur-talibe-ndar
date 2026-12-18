@@ -22,8 +22,9 @@ export function App() {
             <Route path="/proyectos" element={<ProjectsPage />} />
             <Route path="/colabora" element={<DonatePage />} />
             <Route path="/estancias" element={<StaysPage />} />
-            <Route path="/novedades" element={<NewsPage />} />
-            <Route path="/novedades/:slug" element={<NewsDetailPage />} />
+            <Route path="/noticias" element={<NewsPage />} />
+            <Route path="/noticias/:slug" element={<NewsDetailPage />} />
+            <Route path="/novedades" element={<Navigate to="/noticias" replace />} />
             <Route path="/contacto" element={<ContactPage />} />
             {/* Ruta oculta (no enlazada en navegación pública) */}
             <Route path="/preview-donorbox" element={<PreviewDonorboxPage />} />

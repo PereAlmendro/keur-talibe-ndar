@@ -215,7 +215,7 @@ export function HomePage() {
                 </h2>
               </div>
               <Link
-                to="/novedades"
+                to="/noticias"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-forest-dark"
               >
                 {t.home.latestNewsCta}
@@ -233,7 +233,7 @@ export function HomePage() {
                   >
                     {post.image && (
                       <Link
-                        to={`/novedades/${post.slug}`}
+                        to={`/noticias/${post.slug}`}
                         className="block overflow-hidden"
                       >
                         <img
@@ -253,13 +253,13 @@ export function HomePage() {
                         <span>{formatNewsDate(post.date, lang)}</span>
                       </div>
                       <h3 className="font-display mt-3 text-xl font-bold text-ink group-hover:text-forest transition-colors">
-                        <Link to={`/novedades/${post.slug}`}>{title}</Link>
+                        <Link to={`/noticias/${post.slug}`}>{title}</Link>
                       </h3>
                       <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-muted">
                         {summary}
                       </p>
                       <Link
-                        to={`/novedades/${post.slug}`}
+                        to={`/noticias/${post.slug}`}
                         className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-forest-dark"
                       >
                         {t.news.readMore}

@@ -40,7 +40,7 @@ export function NewsPage() {
                 >
                   {post.image && (
                     <Link
-                      to={`/novedades/${post.slug}`}
+                      to={`/noticias/${post.slug}`}
                       className="block overflow-hidden"
                     >
                       <img
@@ -64,7 +64,7 @@ export function NewsPage() {
                     </div>
 
                     <h2 className="font-display mt-3 text-xl font-bold leading-snug text-ink group-hover:text-forest transition-colors">
-                      <Link to={`/novedades/${post.slug}`}>{title}</Link>
+                      <Link to={`/noticias/${post.slug}`}>{title}</Link>
                     </h2>
 
                     <p className="mt-2.5 flex-1 text-sm leading-relaxed text-ink-muted">
@@ -73,7 +73,7 @@ export function NewsPage() {
 
                     <div className="mt-5 pt-4 border-t border-sand-deep/70">
                       <Link
-                        to={`/novedades/${post.slug}`}
+                        to={`/noticias/${post.slug}`}
                         className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-forest-dark"
                       >
                         {t.news.readMore}

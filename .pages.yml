@@ -6,9 +6,9 @@ media:
   output: /images
 
 content:
-  # 1. Colección de Noticias / Novedades
+  # 1. Colección de Noticias
   - name: news
-    label: Noticias / Novedades
+    label: Noticias
     type: collection
     path: src/content/news
     format: json

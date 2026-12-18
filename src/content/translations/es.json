@@ -4,7 +4,7 @@
     "about": "Quiénes somos",
     "projects": "Proyectos",
     "stays": "Estancias",
-    "news": "Novedades",
+    "news": "Noticias",
     "contact": "Contacto",
     "donate": "Colabora",
     "openMenu": "Abrir menú",
@@ -54,8 +54,8 @@
     "calendarCta": "Reservar calendario 2027",
     "calendarNote": "Se abre el formulario oficial de reserva.",
     "latestNewsEyebrow": "Actualidad",
-    "latestNewsTitle": "Últimas novedades",
-    "latestNewsCta": "Ver todas las novedades",
+    "latestNewsTitle": "Últimas noticias",
+    "latestNewsCta": "Ver todas las noticias",
     "finalCtaTitle": "Tu apoyo construye presente y futuro en Saint-Louis",
     "finalCtaSubtitle": "Puedes colaborar mediante transferencia bancaria, adquiriendo el calendario solidario o compartiendo nuestra labor.",
     "finalCtaButton": "Ver cómo colaborar"
@@ -111,12 +111,12 @@
     "ctaButton": "Cómo colaborar"
   },
   "news": {
-    "eyebrow": "Novedades",
+    "eyebrow": "Noticias",
     "title": "Noticias y actividades desde Saint-Louis",
     "subtitle": "Campañas, estancias, avances en las daaras y todo lo que compartimos día a día en Keur Talibé Ndar.",
     "readMore": "Leer noticia",
-    "backToList": "Volver a novedades",
-    "emptyState": "Todavía no hay noticias publicadas. Pronto compartiremos novedades aquí.",
+    "backToList": "Volver a noticias",
+    "emptyState": "Todavía no hay noticias publicadas. Pronto compartiremos noticias aquí.",
     "notFoundTitle": "Noticia no encontrada",
     "notFoundDesc": "Es posible que esta publicación haya cambiado de dirección o ya no esté disponible."
   },

@@ -17,7 +17,7 @@ export function NewsDetailPage() {
         <p className="mt-3 text-base text-ink-muted">{t.news.notFoundDesc}</p>
         <div className="mt-8">
           <Link
-            to="/novedades"
+            to="/noticias"
             className="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3 text-sm font-semibold text-white hover:bg-forest-dark"
           >
             <ArrowLeft className="h-4 w-4" />
@@ -39,7 +39,7 @@ export function NewsDetailPage() {
       <div className="border-b border-sand-deep bg-white py-12 sm:py-16">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <Link
-            to="/novedades"
+            to="/noticias"
             className="inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-forest-dark"
           >
             <ArrowLeft className="h-4 w-4" />
