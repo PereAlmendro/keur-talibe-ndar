@@ -39,6 +39,12 @@
         "title": "Mejora de daaras y sensibilización",
         "description": "Rehabilitación de espacios de descanso, mosquiteras, esterillas y sensibilización comunitaria sobre los derechos de la infancia.",
         "image": "/images/hero-saint-louis.jpg"
+      },
+      {
+        "tag": "Item 4",
+        "title": "Titulo de prueba",
+        "description": "desc de prueba\n\n\nimagen de prueba",
+        "image": "/images/Captura de pantalla 2026-12-18 a las 16.06.51.png"
       }
     ]
   },
