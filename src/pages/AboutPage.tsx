@@ -30,12 +30,18 @@ export function AboutPage() {
             <h2 className="font-display text-3xl font-bold text-ink">
               {t.about.storyTitle}
             </h2>
-            <p className="text-base leading-relaxed text-ink-muted">
-              {t.about.storyP1}
-            </p>
-            <p className="text-base leading-relaxed text-ink-muted">
-              {t.about.storyP2}
-            </p>
+            {t.about.story
+              .split(/\n\s*\n/)
+              .map((p) => p.trim())
+              .filter(Boolean)
+              .map((paragraph, idx) => (
+                <p
+                  key={idx}
+                  className="whitespace-pre-line text-base leading-relaxed text-ink-muted"
+                >
+                  {paragraph}
+                </p>
+              ))}
             <div className="pt-2">
               <Link
                 to="/proyectos"

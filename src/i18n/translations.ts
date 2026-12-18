@@ -28,8 +28,7 @@ function buildLanguage(base: typeof esBase, lang: Language): typeof esBase {
       heroTitle: pick(lang, pageHome.heroTitle_es, pageHome.heroTitle_fr, base.home.heroTitle),
       heroSubtitle: pick(lang, pageHome.heroSubtitle_es, pageHome.heroSubtitle_fr, base.home.heroSubtitle),
       contextTitle: pick(lang, pageHome.contextTitle_es, pageHome.contextTitle_fr, base.home.contextTitle),
-      contextP1: pick(lang, pageHome.contextP1_es, pageHome.contextP1_fr, base.home.contextP1),
-      contextP2: pick(lang, pageHome.contextP2_es, pageHome.contextP2_fr, base.home.contextP2),
+      contextBody: pick(lang, pageHome.contextBody_es, pageHome.contextBody_fr, base.home.contextBody),
       calendarTitle: pick(lang, pageHome.calendarTitle_es, pageHome.calendarTitle_fr, base.home.calendarTitle),
       calendarDescription: pick(
         lang,
@@ -50,8 +49,7 @@ function buildLanguage(base: typeof esBase, lang: Language): typeof esBase {
       title: pick(lang, pageAbout.title_es, pageAbout.title_fr, base.about.title),
       subtitle: pick(lang, pageAbout.subtitle_es, pageAbout.subtitle_fr, base.about.subtitle),
       storyTitle: pick(lang, pageAbout.storyTitle_es, pageAbout.storyTitle_fr, base.about.storyTitle),
-      storyP1: pick(lang, pageAbout.storyP1_es, pageAbout.storyP1_fr, base.about.storyP1),
-      storyP2: pick(lang, pageAbout.storyP2_es, pageAbout.storyP2_fr, base.about.storyP2),
+      story: pick(lang, pageAbout.story_es, pageAbout.story_fr, base.about.story),
     },
     projects: {
       ...base.projects,

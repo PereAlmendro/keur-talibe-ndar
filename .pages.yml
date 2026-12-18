@@ -99,18 +99,14 @@ content:
       - name: contextTitle_fr
         label: Titre « Notre réalité » (Français)
         type: string
-      - name: contextP1_es
-        label: Párrafo 1 «Nuestra realidad» (Español)
+      - name: contextBody_es
+        label: Texto «Nuestra realidad» (Español)
         type: text
-      - name: contextP1_fr
-        label: Paragraphe 1 « Notre réalité » (Français)
+        description: Puedes usar saltos de línea para separar párrafos.
+      - name: contextBody_fr
+        label: Texte « Notre réalité » (Français)
         type: text
-      - name: contextP2_es
-        label: Párrafo 2 «Nuestra realidad» (Español)
-        type: text
-      - name: contextP2_fr
-        label: Paragraphe 2 « Notre réalité » (Français)
-        type: text
+        description: Utilisez des sauts de ligne pour séparer les paragraphes.
       - name: calendarTitle_es
         label: Título campaña Calendarios (Español)
         type: string
@@ -164,18 +160,14 @@ content:
       - name: storyTitle_fr
         label: Titre histoire (Français)
         type: string
-      - name: storyP1_es
-        label: Historia — Párrafo 1 (Español)
+      - name: story_es
+        label: Historia (Español)
         type: text
-      - name: storyP1_fr
-        label: Histoire — Paragraphe 1 (Français)
+        description: Puedes usar saltos de línea para separar párrafos.
+      - name: story_fr
+        label: Histoire (Français)
         type: text
-      - name: storyP2_es
-        label: Historia — Párrafo 2 (Español)
-        type: text
-      - name: storyP2_fr
-        label: Histoire — Paragraphe 2 (Français)
-        type: text
+        description: Utilisez des sauts de ligne pour séparer les paragraphes.
 
   # 4. Página Proyectos
   - name: page-projects

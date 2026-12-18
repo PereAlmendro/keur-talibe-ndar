@@ -107,12 +107,18 @@ export function HomePage() {
             <h2 className="font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
               {t.home.contextTitle}
             </h2>
-            <p className="text-base leading-relaxed text-ink-muted">
-              {t.home.contextP1}
-            </p>
-            <p className="text-base leading-relaxed text-ink-muted">
-              {t.home.contextP2}
-            </p>
+            {t.home.contextBody
+              .split(/\n\s*\n/)
+              .map((p) => p.trim())
+              .filter(Boolean)
+              .map((paragraph, idx) => (
+                <p
+                  key={idx}
+                  className="whitespace-pre-line text-base leading-relaxed text-ink-muted"
+                >
+                  {paragraph}
+                </p>
+              ))}
             <div className="pt-2">
               <Link
                 to="/quienes-somos"
