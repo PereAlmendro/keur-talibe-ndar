@@ -6,7 +6,7 @@
     "stays": "Séjours",
     "news": "Actualités",
     "contact": "Contact",
-    "donate": "Soutenir",
+    "donate": "Partenaire",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu"
   },
@@ -14,7 +14,7 @@
     "badge": "Saint-Louis, Sénégal · Depuis 2018",
     "heroTitle": "Accompagner l'enfance et les droits des enfants talibés",
     "heroSubtitle": "Nous sommes une association locale à but non lucratif basée à Pikine, Saint-Louis. Nous travaillons main dans la main avec les communautés et les daaras pour garantir éducation, santé, alimentation et dignité.",
-    "heroPrimaryCta": "Nous soutenir",
+    "heroPrimaryCta": "Devenir partenaire",
     "heroSecondaryCta": "Découvrir nos actions",
     "stats": [
       { "value": "2018", "label": "Année de création à Saint-Louis" },
@@ -57,7 +57,7 @@
     "latestNewsCta": "Voir toutes les actualités",
     "finalCtaTitle": "Votre soutien construit le présent et l’avenir à Saint-Louis",
     "finalCtaSubtitle": "Vous pouvez nous aider par virement bancaire, en commandant le calendrier solidaire ou en partageant nos actions.",
-    "finalCtaButton": "Voir comment soutenir"
+    "finalCtaButton": "Devenir partenaire"
   },
   "about": {
     "eyebrow": "Qui sommes-nous",
@@ -106,7 +106,7 @@
       }
     ],
     "ctaTitle": "Vous souhaitez soutenir l’un de ces projets ?",
-    "ctaButton": "Comment aider"
+    "ctaButton": "Devenir partenaire"
   },
   "news": {
     "eyebrow": "Actualités",
@@ -119,7 +119,7 @@
     "notFoundDesc": "Cette publication a peut-être été déplacée ou n'est plus disponible."
   },
   "donate": {
-    "eyebrow": "Soutenir",
+    "eyebrow": "Partenaire",
     "title": "Accompagnez-nous pour continuer à protéger l’enfance",
     "subtitle": "Chaque contribution, petite ou grande, soutient directement les programmes d’éducation, de santé et d’alimentation de Keur Talibé Ndar à Saint-Louis.",
     "bankTitle": "Don par virement bancaire",
