@@ -1,12 +1,12 @@
 # Configuración de Pages CMS (https://app.pagescms.org)
-# Permite editar datos bancarios, enlaces, textos ES/FR, noticias e imágenes sin tocar código.
+# Cada página tiene su propia entrada unificada con imágenes compartidas + textos ES y FR juntos.
 
 media:
   input: public/images
   output: /images
 
 content:
-  # 1. Colección de Noticias
+  # 1. Noticias (colección bilingüe)
   - name: news
     label: Noticias
     type: collection
@@ -37,7 +37,7 @@ content:
         type: boolean
         default: true
       - name: image
-        label: Imagen de portada
+        label: Imagen de portada (compartida ES / FR)
         type: image
       - name: category_es
         label: Categoría (Español)
@@ -62,13 +62,140 @@ content:
         type: text
         description: Séparez les paragraphes par une ligne vide.
 
-  # 2. Proyectos (bilingüe con una sola imagen compartida por proyecto)
-  - name: projects
-    label: Proyectos
+  # 2. Página de Inicio
+  - name: page-home
+    label: Página · Inicio
     type: file
-    path: src/content/projects.json
+    path: src/content/page-home.json
     format: json
     fields:
+      - name: heroImage
+        label: Imagen principal (Hero — compartida ES / FR)
+        type: image
+      - name: contextImage
+        label: Imagen «Nuestra realidad» (compartida ES / FR)
+        type: image
+      - name: badge_es
+        label: Etiqueta superior (Español)
+        type: string
+      - name: badge_fr
+        label: Badge supérieur (Français)
+        type: string
+      - name: heroTitle_es
+        label: Título principal Hero (Español)
+        type: string
+      - name: heroTitle_fr
+        label: Titre principal Hero (Français)
+        type: string
+      - name: heroSubtitle_es
+        label: Subtítulo Hero (Español)
+        type: text
+      - name: heroSubtitle_fr
+        label: Sous-titre Hero (Français)
+        type: text
+      - name: contextTitle_es
+        label: Título «Nuestra realidad» (Español)
+        type: string
+      - name: contextTitle_fr
+        label: Titre « Notre réalité » (Français)
+        type: string
+      - name: contextP1_es
+        label: Párrafo 1 «Nuestra realidad» (Español)
+        type: text
+      - name: contextP1_fr
+        label: Paragraphe 1 « Notre réalité » (Français)
+        type: text
+      - name: contextP2_es
+        label: Párrafo 2 «Nuestra realidad» (Español)
+        type: text
+      - name: contextP2_fr
+        label: Paragraphe 2 « Notre réalité » (Français)
+        type: text
+      - name: calendarTitle_es
+        label: Título campaña Calendarios (Español)
+        type: string
+      - name: calendarTitle_fr
+        label: Titre campagne Calendriers (Français)
+        type: string
+      - name: calendarDescription_es
+        label: Descripción campaña Calendarios (Español)
+        type: text
+      - name: calendarDescription_fr
+        label: Description campagne Calendriers (Français)
+        type: text
+      - name: finalCtaTitle_es
+        label: Título CTA final (Español)
+        type: string
+      - name: finalCtaTitle_fr
+        label: Titre CTA final (Français)
+        type: string
+      - name: finalCtaSubtitle_es
+        label: Subtítulo CTA final (Español)
+        type: text
+      - name: finalCtaSubtitle_fr
+        label: Sous-titre CTA final (Français)
+        type: text
+
+  # 3. Página Quiénes Somos
+  - name: page-about
+    label: Página · Quiénes Somos
+    type: file
+    path: src/content/page-about.json
+    format: json
+    fields:
+      - name: storyImage
+        label: Imagen de historia (compartida ES / FR)
+        type: image
+      - name: title_es
+        label: Título (Español)
+        type: string
+      - name: title_fr
+        label: Titre (Français)
+        type: string
+      - name: subtitle_es
+        label: Subtítulo (Español)
+        type: text
+      - name: subtitle_fr
+        label: Sous-titre (Français)
+        type: text
+      - name: storyTitle_es
+        label: Título historia (Español)
+        type: string
+      - name: storyTitle_fr
+        label: Titre histoire (Français)
+        type: string
+      - name: storyP1_es
+        label: Historia — Párrafo 1 (Español)
+        type: text
+      - name: storyP1_fr
+        label: Histoire — Paragraphe 1 (Français)
+        type: text
+      - name: storyP2_es
+        label: Historia — Párrafo 2 (Español)
+        type: text
+      - name: storyP2_fr
+        label: Histoire — Paragraphe 2 (Français)
+        type: text
+
+  # 4. Página Proyectos
+  - name: page-projects
+    label: Página · Proyectos
+    type: file
+    path: src/content/page-projects.json
+    format: json
+    fields:
+      - name: title_es
+        label: Título cabecera (Español)
+        type: string
+      - name: title_fr
+        label: Titre en-tête (Français)
+        type: string
+      - name: subtitle_es
+        label: Subtítulo cabecera (Español)
+        type: text
+      - name: subtitle_fr
+        label: Sous-titre en-tête (Français)
+        type: text
       - name: items
         label: Lista de proyectos
         type: object
@@ -98,36 +225,109 @@ content:
             label: Description (Français)
             type: text
 
-  # 3. Imágenes principales de la web (compartidas en todos los idiomas)
-  - name: site-images
-    label: Imágenes de la Web
+  # 5. Página Estancias
+  - name: page-stays
+    label: Página · Estancias
     type: file
-    path: src/content/site-images.json
+    path: src/content/page-stays.json
+    format: json
+    fields:
+      - name: bannerImage
+        label: Imagen panorámica (compartida ES / FR)
+        type: image
+      - name: title_es
+        label: Título (Español)
+        type: string
+      - name: title_fr
+        label: Titre (Français)
+        type: string
+      - name: subtitle_es
+        label: Subtítulo (Español)
+        type: text
+      - name: subtitle_fr
+        label: Sous-titre (Français)
+        type: text
+      - name: ctaTitle_es
+        label: Título bloque final (Español)
+        type: string
+      - name: ctaTitle_fr
+        label: Titre bloc final (Français)
+        type: string
+      - name: ctaDesc_es
+        label: Descripción bloque final (Español)
+        type: text
+      - name: ctaDesc_fr
+        label: Description bloc final (Français)
+        type: text
+      - name: pdfButton_es
+        label: Texto botón dossier PDF (Español)
+        type: string
+      - name: pdfButton_fr
+        label: Texte bouton dossier PDF (Français)
+        type: string
+
+  # 6. Página Colabora
+  - name: page-donate
+    label: Página · Colabora
+    type: file
+    path: src/content/page-donate.json
+    format: json
+    fields:
+      - name: title_es
+        label: Título (Español)
+        type: string
+      - name: title_fr
+        label: Titre (Français)
+        type: string
+      - name: subtitle_es
+        label: Subtítulo (Español)
+        type: text
+      - name: subtitle_fr
+        label: Sous-titre (Français)
+        type: text
+      - name: bankTitle_es
+        label: Título transferencia bancaria (Español)
+        type: string
+      - name: bankTitle_fr
+        label: Titre virement bancaire (Français)
+        type: string
+      - name: bankSubtitle_es
+        label: Subtítulo transferencia bancaria (Español)
+        type: text
+      - name: bankSubtitle_fr
+        label: Sous-titre virement bancaire (Français)
+        type: text
+
+  # 7. Página Contacto
+  - name: page-contact
+    label: Página · Contacto
+    type: file
+    path: src/content/page-contact.json
+    format: json
+    fields:
+      - name: title_es
+        label: Título (Español)
+        type: string
+      - name: title_fr
+        label: Titre (Français)
+        type: string
+      - name: subtitle_es
+        label: Subtítulo (Español)
+        type: text
+      - name: subtitle_fr
+        label: Sous-titre (Français)
+        type: text
+
+  # 8. Datos de la Asociación, Logotipo, Banco y Enlaces
+  - name: organization
+    label: Asociación, Logo, Banco y Enlaces
+    type: file
+    path: src/content/organization.json
     format: json
     fields:
       - name: logo
         label: Logotipo (cabecera y pie de página)
         type: image
-      - name: homeHero
-        label: Portada — Imagen principal (Hero)
-        type: image
-      - name: homeContext
-        label: Portada — Imagen «Nuestra realidad»
-        type: image
-      - name: aboutStory
-        label: Quiénes somos — Imagen historia
-        type: image
-      - name: staysBanner
-        label: Estancias — Imagen panorámica
-        type: image
-
-  # 4. Datos de la Asociación, Cuenta Bancaria y Enlaces
-  - name: organization
-    label: Asociación, Banco y Enlaces
-    type: file
-    path: src/content/organization.json
-    format: json
-    fields:
       - name: name
         label: Nombre de la asociación
         type: string
@@ -227,215 +427,3 @@ content:
               - name: fr
                 label: Français
                 type: string
-
-  # 3. Textos de la Web (Español)
-  - name: pages-es
-    label: Textos de la Web (Español)
-    type: file
-    path: src/content/pages-es.json
-    format: json
-    fields:
-      - name: home
-        label: Página de Inicio
-        type: object
-        fields:
-          - name: badge
-            label: Etiqueta superior
-            type: string
-          - name: heroTitle
-            label: Título principal (Hero)
-            type: string
-          - name: heroSubtitle
-            label: Subtítulo (Hero)
-            type: text
-          - name: contextTitle
-            label: Título sección «Nuestra realidad»
-            type: string
-          - name: contextP1
-            label: Párrafo 1 «Nuestra realidad»
-            type: text
-          - name: contextP2
-            label: Párrafo 2 «Nuestra realidad»
-            type: text
-          - name: calendarTitle
-            label: Título campaña Calendarios
-            type: string
-          - name: calendarDescription
-            label: Descripción campaña Calendarios
-            type: text
-          - name: finalCtaTitle
-            label: Título CTA final
-            type: string
-          - name: finalCtaSubtitle
-            label: Subtítulo CTA final
-            type: text
-      - name: about
-        label: Página Quiénes Somos
-        type: object
-        fields:
-          - name: title
-            label: Título
-            type: string
-          - name: subtitle
-            label: Subtítulo
-            type: text
-          - name: storyTitle
-            label: Título historia
-            type: string
-          - name: storyP1
-            label: Historia (Párrafo 1)
-            type: text
-          - name: storyP2
-            label: Historia (Párrafo 2)
-            type: text
-      - name: projects
-        label: Página Proyectos (cabecera)
-        type: object
-        fields:
-          - name: title
-            label: Título
-            type: string
-          - name: subtitle
-            label: Subtítulo
-            type: text
-      - name: stays
-        label: Página Estancias
-        type: object
-        fields:
-          - name: title
-            label: Título
-            type: string
-          - name: subtitle
-            label: Subtítulo
-            type: text
-          - name: ctaTitle
-            label: Título bloque final
-            type: string
-          - name: ctaDesc
-            label: Descripción bloque final
-            type: text
-          - name: pdfButton
-            label: Texto botón PDF
-            type: string
-      - name: donate
-        label: Página Colabora
-        type: object
-        fields:
-          - name: title
-            label: Título
-            type: string
-          - name: subtitle
-            label: Subtítulo
-            type: text
-          - name: bankTitle
-            label: Título transferencia bancaria
-            type: string
-          - name: bankSubtitle
-            label: Subtítulo transferencia bancaria
-            type: text
-
-  # 4. Textos de la Web (Francés)
-  - name: pages-fr
-    label: Textes du Site (Français)
-    type: file
-    path: src/content/pages-fr.json
-    format: json
-    fields:
-      - name: home
-        label: Page d'Accueil
-        type: object
-        fields:
-          - name: badge
-            label: Badge supérieur
-            type: string
-          - name: heroTitle
-            label: Titre principal (Hero)
-            type: string
-          - name: heroSubtitle
-            label: Sous-titre (Hero)
-            type: text
-          - name: contextTitle
-            label: Titre « Notre réalité »
-            type: string
-          - name: contextP1
-            label: Paragraphe 1 « Notre réalité »
-            type: text
-          - name: contextP2
-            label: Paragraphe 2 « Notre réalité »
-            type: text
-          - name: calendarTitle
-            label: Titre campagne Calendriers
-            type: string
-          - name: calendarDescription
-            label: Description campagne Calendriers
-            type: text
-          - name: finalCtaTitle
-            label: Titre CTA final
-            type: string
-          - name: finalCtaSubtitle
-            label: Sous-titre CTA final
-            type: text
-      - name: about
-        label: Page Qui sommes-nous
-        type: object
-        fields:
-          - name: title
-            label: Titre
-            type: string
-          - name: subtitle
-            label: Sous-titre
-            type: text
-          - name: storyTitle
-            label: Titre histoire
-            type: string
-          - name: storyP1
-            label: Histoire (Paragraphe 1)
-            type: text
-          - name: storyP2
-            label: Histoire (Paragraphe 2)
-            type: text
-      - name: projects
-        label: Page Projets (en-tête)
-        type: object
-        fields:
-          - name: title
-            label: Titre
-            type: string
-          - name: subtitle
-            label: Sous-titre
-            type: text
-      - name: stays
-        label: Page Séjours
-        type: object
-        fields:
-          - name: title
-            label: Titre
-            type: string
-          - name: subtitle
-            label: Sous-titre
-            type: text
-          - name: ctaTitle
-            label: Titre bloc final
-            type: string
-          - name: ctaDesc
-            label: Description bloc final
-            type: text
-          - name: pdfButton
-            label: Texte bouton PDF
-            type: string
-      - name: donate
-        label: Page Soutenir
-        type: object
-        fields:
-          - name: title
-            label: Titre
-            type: string
-          - name: subtitle
-            label: Sous-titre
-            type: text
-          - name: bankTitle
-            label: Titre virement bancaire
-            type: string
-          - name: bankSubtitle
-            label: Sous-titre virement bancaire
-            type: text

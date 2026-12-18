@@ -1,9 +1,12 @@
-import siteImages from '../content/site-images.json';
+import organizationData from '../content/organization.json';
+import pageHome from '../content/page-home.json';
+import pageAbout from '../content/page-about.json';
+import pageStays from '../content/page-stays.json';
 
 export const SITE_IMAGES = {
-  logo: siteImages.logo || '/images/logo.svg',
-  homeHero: siteImages.homeHero || '/images/hero-saint-louis.jpg',
-  homeContext: siteImages.homeContext || '/images/education-community.jpg',
-  aboutStory: siteImages.aboutStory || '/images/health-care.jpg',
-  staysBanner: siteImages.staysBanner || '/images/stays-culture.jpg',
+  logo: organizationData.logo || '/images/logo.svg',
+  homeHero: pageHome.heroImage || '/images/hero-saint-louis.jpg',
+  homeContext: pageHome.contextImage || '/images/education-community.jpg',
+  aboutStory: pageAbout.storyImage || '/images/health-care.jpg',
+  staysBanner: pageStays.bannerImage || '/images/stays-culture.jpg',
 } as const;

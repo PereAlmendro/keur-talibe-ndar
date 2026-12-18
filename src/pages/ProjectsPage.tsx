@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Heart } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import projectsData from '../content/projects.json';
+import projectsData from '../content/page-projects.json';
 
 export function ProjectsPage() {
   const { lang, t } = useLanguage();
