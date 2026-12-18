@@ -354,9 +354,6 @@ content:
       - name: staysPdfUrl
         label: Enlace dossier PDF Estancias 2027
         type: string
-      - name: donorboxCampaignUrl
-        label: URL de campaña Donorbox (opcional, usada en /preview-donorbox)
-        type: string
       - name: tagline
         label: Subtítulo / Lema
         type: object

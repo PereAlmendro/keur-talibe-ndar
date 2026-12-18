@@ -13,7 +13,4 @@ export const ORGANIZATION = {
     import.meta.env.VITE_CALENDAR_FORM_URL || organizationData.calendarFormUrl,
   staysPdfUrl:
     import.meta.env.VITE_STAYS_PDF_URL || organizationData.staysPdfUrl,
-  donorboxCampaignUrl:
-    import.meta.env.VITE_DONORBOX_CAMPAIGN_URL ||
-    organizationData.donorboxCampaignUrl,
 } as const;

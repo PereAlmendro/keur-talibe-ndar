@@ -192,27 +192,5 @@
     "navTitle": "Navegación",
     "contactTitle": "Contacto",
     "rights": "Todos los derechos reservados."
-  },
-  "previewDonorbox": {
-    "badge": "Vista previa interna · No indexada",
-    "title": "Previsualización de integración Donorbox",
-    "subtitle": "Esta ruta oculta (/preview-donorbox) no aparece en el menú público. Permite comprobar cómo quedarán tanto el formulario embebido (inline) como el botón modal (popup) cuando activéis vuestra cuenta de Donorbox.",
-    "testUrlTitle": "Probar con una URL de campaña real (opcional)",
-    "testUrlDesc": "Si ya tenéis una campaña creada o queréis probar una URL de Donorbox, pégala aquí para cargar el iframe oficial en directo. En producción se configurará mediante la variable VITE_DONORBOX_CAMPAIGN_URL en Vercel o en Pages CMS.",
-    "testUrlPlaceholder": "https://donorbox.org/tu-campana",
-    "applyUrl": "Cargar campaña",
-    "resetDemo": "Volver al simulador",
-    "inlineTitle": "1. Formulario embebido (Inline)",
-    "inlineDesc": "Ideal para sustituir o complementar la página pública /colabora.",
-    "popupTitle": "2. Botón Popup Modal",
-    "popupDesc": "Ideal para el botón «Donar» en la barra de navegación y el Hero.",
-    "popupButtonLabel": "Donar ahora (Demo Popup)",
-    "popupDemoAlert": "Modo vista previa: cuando configures VITE_DONORBOX_CAMPAIGN_URL, este botón abrirá directamente el modal seguro de Donorbox sobre la web.",
-    "demoBanner": "Simulador visual (sin cuenta de Donorbox conectada todavía)",
-    "demoOneTime": "Puntual",
-    "demoMonthly": "Mensual",
-    "demoCoverFees": "Quiero cubrir las comisiones (~4,5%) para que llegue el 100% a Keur Talibé Ndar",
-    "demoSubmit": "Continuar con la donación (Vista previa)",
-    "demoFootnote": "Pago seguro vía Stripe / PayPal / SEPA cuando Donorbox esté activo."
   }
 }
