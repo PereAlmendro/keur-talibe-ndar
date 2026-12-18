@@ -1,0 +1,38 @@
+{
+  "name": "Keur Talibé Ndar",
+  "shortName": "KTN",
+  "tagline": {
+    "es": "Asociación de apoyo a los niños talibés",
+    "fr": "Association d'appui aux enfants talibés"
+  },
+  "location": {
+    "neighborhood": "Pikine",
+    "city": "Saint-Louis",
+    "country": {
+      "es": "Senegal",
+      "fr": "Sénégal"
+    },
+    "full": {
+      "es": "Pikine, Saint-Louis, Senegal",
+      "fr": "Pikine, Saint-Louis, Sénégal"
+    }
+  },
+  "foundedYear": 2018,
+  "email": "keurtalibendar@gmail.com",
+  "instagramHandle": "@keur_talibe_ndar",
+  "instagramUrl": "https://www.instagram.com/keur_talibe_ndar/",
+  "calendarFormUrl": "https://forms.gle/A1Vwb8VUpzTW8bNT6",
+  "staysPdfUrl": "https://drive.google.com/file/d/1qXS9buy6vb5TvyjiNpCoanHJLleE6d5N/view",
+  "bankTransfer": {
+    "accountHolder": "Asociación Keur Talibé Ndar",
+    "bankName": "Entidad bancaria (pendiente de completar)",
+    "iban": "ES00 0000 0000 0000 0000 0000",
+    "bic": "XXXXXXXXXXX",
+    "conceptExample": {
+      "es": "Donación Keur Talibé Ndar",
+      "fr": "Don Keur Talibé Ndar"
+    },
+    "isPlaceholder": true
+  },
+  "donorboxCampaignUrl": ""
+}

@@ -1,6 +1,19 @@
 # Keur Talibé Ndar — Web Oficial (React + Vite + Tailwind)
 
-Web bilingüe (**Español / Francés**) para la asociación sin ánimo de lucro **Keur Talibé Ndar** (Pikine, Saint-Louis, Senegal), diseñada para desplegarse con **Git + Vercel** a **0 €/mes fijos**.
+Web bilingüe (**Español / Francés**) para la asociación sin ánimo de lucro **Keur Talibé Ndar** (Pikine, Saint-Louis, Senegal), diseñada para desplegarse con **Git + Vercel** y gestionarse visualmente con **Pages CMS** a **0 €/mes fijos**.
+
+## Panel de Administración (Pages CMS — 0 €/mes)
+
+El repositorio incluye [`.pages.yml`](.pages.yml) listo para usar con **[app.pagescms.org](https://app.pagescms.org/)**:
+
+1. Entra en [app.pagescms.org](https://app.pagescms.org/) con tu cuenta de GitHub y selecciona este repositorio (`PereAlmendro/keur-talibe-ndar`).
+2. Desde el panel visual podrás:
+   - **Noticias / Novedades:** crear, editar o ocultar publicaciones bilingües (ES/FR) que aparecen automáticamente en `/novedades` y en la portada.
+   - **Asociación, Banco y Enlaces:** editar el IBAN, titular, email, enlaces de Calendarios 2027, PDF de Estancias 2027 y URL de Donorbox (`src/content/organization.json`).
+   - **Textos de la Web (ES / FR):** modificar los textos principales de las páginas (`src/content/translations/es.json` y `fr.json`).
+   - **Media (`public/images/`):** subir o sustituir fotografías y logotipo.
+3. **Invitar a más administradores (sin cuenta de GitHub):** en Pages CMS ve a **Collaborators → Invite collaborator** e introduce el correo electrónico de la persona.
+4. Cada vez que alguien pulse **Guardar**, Pages CMS hace un commit automático y **Vercel redespliega la web en ~30 segundos**.
 
 ## Desarrollo local
 
@@ -16,26 +29,8 @@ npm run build
 npm run preview
 ```
 
-## Personalización rápida
-
-1. **Datos de la asociación y cuenta bancaria:** edita [src/config/organization.ts](src/config/organization.ts) (IBAN, titular, entidad, email, enlaces de Instagram y Calendarios 2027).
-2. **Imágenes y logotipo:** sustituye los archivos temporales en `public/images/` manteniendo los mismos nombres:
-   - `logo.svg`
-   - `hero-saint-louis.jpg`
-   - `education-community.jpg`
-   - `health-care.jpg`
-   - `stays-culture.jpg`
-3. **Textos (ES / FR):** todos los textos están centralizados en [src/i18n/translations.ts](src/i18n/translations.ts).
-
 ## Vista oculta de Donorbox (`/preview-donorbox`)
 
 - La ruta `/preview-donorbox` **no está enlazada** desde el menú ni desde el pie de página y lleva `noindex, nofollow`.
 - Muestra un simulador visual del formulario embebido (`<DonorboxEmbed />`) y del botón modal (`<DonorboxButton />`), además de un campo para probar una URL real de campaña.
-- Cuando tengáis cuenta en Donorbox, bastará con añadir `VITE_DONORBOX_CAMPAIGN_URL` en las variables de entorno de Vercel.
-
-## Despliegue en Vercel
-
-1. Sube este repositorio a GitHub.
-2. En [vercel.com](https://vercel.com), importa el repositorio (Vercel detectará **Vite** automáticamente).
-3. `vercel.json` ya incluye las reglas de reescritura para React Router.
-4. *(Opcional)* Configura las variables de `.env.example` en **Project Settings → Environment Variables**.
+- Cuando tengáis cuenta en Donorbox, puedes añadir la URL desde Pages CMS o mediante `VITE_DONORBOX_CAMPAIGN_URL` en Vercel.

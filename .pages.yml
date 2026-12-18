@@ -1,0 +1,416 @@
+# Configuración de Pages CMS (https://app.pagescms.org)
+# Permite editar datos bancarios, enlaces, textos ES/FR, noticias e imágenes sin tocar código.
+
+media:
+  input: public/images
+  output: /images
+
+content:
+  # 1. Colección de Noticias / Novedades
+  - name: news
+    label: Noticias / Novedades
+    type: collection
+    path: src/content/news
+    format: json
+    filename: "{year}-{month}-{day}-{primary}.json"
+    view:
+      primary: title
+      fields: [title, date, published]
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Título (Español)
+        type: string
+        required: true
+      - name: title_fr
+        label: Titre (Français)
+        type: string
+      - name: date
+        label: Fecha de publicación
+        type: date
+        required: true
+      - name: published
+        label: Publicada (visible en la web)
+        type: boolean
+        default: true
+      - name: image
+        label: Imagen de portada
+        type: image
+      - name: category_es
+        label: Categoría (Español)
+        type: string
+      - name: category_fr
+        label: Catégorie (Français)
+        type: string
+      - name: summary_es
+        label: Resumen breve (Español)
+        type: text
+        required: true
+      - name: summary_fr
+        label: Résumé (Français)
+        type: text
+      - name: body_es
+        label: Contenido completo (Español)
+        type: text
+        description: Separa los párrafos con una línea en blanco.
+        required: true
+      - name: body_fr
+        label: Contenu complet (Français)
+        type: text
+        description: Séparez les paragraphes par une ligne vide.
+
+  # 2. Datos de la Asociación, Cuenta Bancaria y Enlaces
+  - name: organization
+    label: Asociación, Banco y Enlaces
+    type: file
+    path: src/content/organization.json
+    format: json
+    fields:
+      - name: name
+        label: Nombre de la asociación
+        type: string
+        required: true
+      - name: shortName
+        label: Siglas
+        type: string
+      - name: foundedYear
+        label: Año de fundación
+        type: number
+      - name: email
+        label: Correo electrónico de contacto
+        type: string
+        required: true
+      - name: instagramHandle
+        label: Usuario de Instagram
+        type: string
+      - name: instagramUrl
+        label: Enlace de Instagram
+        type: string
+      - name: calendarFormUrl
+        label: Enlace formulario Calendarios 2027
+        type: string
+      - name: staysPdfUrl
+        label: Enlace dossier PDF Estancias 2027
+        type: string
+      - name: donorboxCampaignUrl
+        label: URL de campaña Donorbox (opcional, usada en /preview-donorbox)
+        type: string
+      - name: tagline
+        label: Subtítulo / Lema
+        type: object
+        fields:
+          - name: es
+            label: Español
+            type: string
+          - name: fr
+            label: Français
+            type: string
+      - name: location
+        label: Ubicación
+        type: object
+        fields:
+          - name: neighborhood
+            label: Barrio
+            type: string
+          - name: city
+            label: Ciudad
+            type: string
+          - name: country
+            label: País
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: fr
+                label: Français
+                type: string
+          - name: full
+            label: Dirección completa
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: fr
+                label: Français
+                type: string
+      - name: bankTransfer
+        label: Datos de Transferencia Bancaria (/colabora)
+        type: object
+        fields:
+          - name: accountHolder
+            label: Titular de la cuenta
+            type: string
+          - name: bankName
+            label: Entidad bancaria
+            type: string
+          - name: iban
+            label: IBAN / Número de cuenta
+            type: string
+          - name: bic
+            label: BIC / SWIFT
+            type: string
+          - name: isPlaceholder
+            label: Mostrar aviso de datos temporales
+            type: boolean
+            description: Desactiva esta casilla cuando pongas el número de cuenta real.
+          - name: conceptExample
+            label: Concepto sugerido
+            type: object
+            fields:
+              - name: es
+                label: Español
+                type: string
+              - name: fr
+                label: Français
+                type: string
+
+  # 3. Textos de la Web (Español)
+  - name: pages-es
+    label: Textos de la Web (Español)
+    type: file
+    path: src/content/pages-es.json
+    format: json
+    fields:
+      - name: home
+        label: Página de Inicio
+        type: object
+        fields:
+          - name: badge
+            label: Etiqueta superior
+            type: string
+          - name: heroTitle
+            label: Título principal (Hero)
+            type: string
+          - name: heroSubtitle
+            label: Subtítulo (Hero)
+            type: text
+          - name: contextTitle
+            label: Título sección «Nuestra realidad»
+            type: string
+          - name: contextP1
+            label: Párrafo 1 «Nuestra realidad»
+            type: text
+          - name: contextP2
+            label: Párrafo 2 «Nuestra realidad»
+            type: text
+          - name: calendarTitle
+            label: Título campaña Calendarios
+            type: string
+          - name: calendarDescription
+            label: Descripción campaña Calendarios
+            type: text
+          - name: finalCtaTitle
+            label: Título CTA final
+            type: string
+          - name: finalCtaSubtitle
+            label: Subtítulo CTA final
+            type: text
+      - name: about
+        label: Página Quiénes Somos
+        type: object
+        fields:
+          - name: title
+            label: Título
+            type: string
+          - name: subtitle
+            label: Subtítulo
+            type: text
+          - name: storyTitle
+            label: Título historia
+            type: string
+          - name: storyP1
+            label: Historia (Párrafo 1)
+            type: text
+          - name: storyP2
+            label: Historia (Párrafo 2)
+            type: text
+      - name: projects
+        label: Página Proyectos
+        type: object
+        fields:
+          - name: title
+            label: Título
+            type: string
+          - name: subtitle
+            label: Subtítulo
+            type: text
+          - name: items
+            label: Lista de proyectos
+            type: object
+            list: true
+            fields:
+              - name: tag
+                label: Etiqueta
+                type: string
+              - name: title
+                label: Título
+                type: string
+              - name: description
+                label: Descripción
+                type: text
+              - name: image
+                label: Imagen
+                type: image
+      - name: stays
+        label: Página Estancias
+        type: object
+        fields:
+          - name: title
+            label: Título
+            type: string
+          - name: subtitle
+            label: Subtítulo
+            type: text
+          - name: ctaTitle
+            label: Título bloque final
+            type: string
+          - name: ctaDesc
+            label: Descripción bloque final
+            type: text
+          - name: pdfButton
+            label: Texto botón PDF
+            type: string
+      - name: donate
+        label: Página Colabora
+        type: object
+        fields:
+          - name: title
+            label: Título
+            type: string
+          - name: subtitle
+            label: Subtítulo
+            type: text
+          - name: bankTitle
+            label: Título transferencia bancaria
+            type: string
+          - name: bankSubtitle
+            label: Subtítulo transferencia bancaria
+            type: text
+
+  # 4. Textos de la Web (Francés)
+  - name: pages-fr
+    label: Textes du Site (Français)
+    type: file
+    path: src/content/pages-fr.json
+    format: json
+    fields:
+      - name: home
+        label: Page d'Accueil
+        type: object
+        fields:
+          - name: badge
+            label: Badge supérieur
+            type: string
+          - name: heroTitle
+            label: Titre principal (Hero)
+            type: string
+          - name: heroSubtitle
+            label: Sous-titre (Hero)
+            type: text
+          - name: contextTitle
+            label: Titre « Notre réalité »
+            type: string
+          - name: contextP1
+            label: Paragraphe 1 « Notre réalité »
+            type: text
+          - name: contextP2
+            label: Paragraphe 2 « Notre réalité »
+            type: text
+          - name: calendarTitle
+            label: Titre campagne Calendriers
+            type: string
+          - name: calendarDescription
+            label: Description campagne Calendriers
+            type: text
+          - name: finalCtaTitle
+            label: Titre CTA final
+            type: string
+          - name: finalCtaSubtitle
+            label: Sous-titre CTA final
+            type: text
+      - name: about
+        label: Page Qui sommes-nous
+        type: object
+        fields:
+          - name: title
+            label: Titre
+            type: string
+          - name: subtitle
+            label: Sous-titre
+            type: text
+          - name: storyTitle
+            label: Titre histoire
+            type: string
+          - name: storyP1
+            label: Histoire (Paragraphe 1)
+            type: text
+          - name: storyP2
+            label: Histoire (Paragraphe 2)
+            type: text
+      - name: projects
+        label: Page Projets
+        type: object
+        fields:
+          - name: title
+            label: Titre
+            type: string
+          - name: subtitle
+            label: Sous-titre
+            type: text
+          - name: items
+            label: Liste des projets
+            type: object
+            list: true
+            fields:
+              - name: tag
+                label: Étiquette
+                type: string
+              - name: title
+                label: Titre
+                type: string
+              - name: description
+                label: Description
+                type: text
+              - name: image
+                label: Image
+                type: image
+      - name: stays
+        label: Page Séjours
+        type: object
+        fields:
+          - name: title
+            label: Titre
+            type: string
+          - name: subtitle
+            label: Sous-titre
+            type: text
+          - name: ctaTitle
+            label: Titre bloc final
+            type: string
+          - name: ctaDesc
+            label: Description bloc final
+            type: text
+          - name: pdfButton
+            label: Texte bouton PDF
+            type: string
+      - name: donate
+        label: Page Soutenir
+        type: object
+        fields:
+          - name: title
+            label: Titre
+            type: string
+          - name: subtitle
+            label: Sous-titre
+            type: text
+          - name: bankTitle
+            label: Titre virement bancaire
+            type: string
+          - name: bankSubtitle
+            label: Sous-titre virement bancaire
+            type: text

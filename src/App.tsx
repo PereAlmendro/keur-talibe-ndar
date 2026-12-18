@@ -7,6 +7,8 @@ import { ProjectsPage } from './pages/ProjectsPage';
 import { DonatePage } from './pages/DonatePage';
 import { StaysPage } from './pages/StaysPage';
 import { ContactPage } from './pages/ContactPage';
+import { NewsPage } from './pages/NewsPage';
+import { NewsDetailPage } from './pages/NewsDetailPage';
 import { PreviewDonorboxPage } from './pages/PreviewDonorboxPage';
 
 export function App() {
@@ -20,6 +22,8 @@ export function App() {
             <Route path="/proyectos" element={<ProjectsPage />} />
             <Route path="/colabora" element={<DonatePage />} />
             <Route path="/estancias" element={<StaysPage />} />
+            <Route path="/novedades" element={<NewsPage />} />
+            <Route path="/novedades/:slug" element={<NewsDetailPage />} />
             <Route path="/contacto" element={<ContactPage />} />
             {/* Ruta oculta (no enlazada en navegación pública) */}
             <Route path="/preview-donorbox" element={<PreviewDonorboxPage />} />

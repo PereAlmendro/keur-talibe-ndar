@@ -1,0 +1,218 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "Qui sommes-nous",
+    "projects": "Projets",
+    "stays": "Séjours",
+    "news": "Actualités",
+    "contact": "Contact",
+    "donate": "Soutenir",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "home": {
+    "badge": "Saint-Louis, Sénégal · Depuis 2018",
+    "heroTitle": "Accompagner l'enfance et les droits des enfants talibés",
+    "heroSubtitle": "Nous sommes une association locale à but non lucratif basée à Pikine, Saint-Louis. Nous travaillons main dans la main avec les communautés et les daaras pour garantir éducation, santé, alimentation et dignité.",
+    "heroPrimaryCta": "Nous soutenir",
+    "heroSecondaryCta": "Découvrir nos actions",
+    "stats": [
+      { "value": "2018", "label": "Année de création à Saint-Louis" },
+      { "value": "100%", "label": "Gestion locale et communautaire" },
+      { "value": "4 piliers", "label": "Éducation, santé, alimentation et droits" },
+      { "value": "Pikine", "label": "Cœur de notre action à Ndar" }
+    ],
+    "contextEyebrow": "Notre réalité",
+    "contextTitle": "Qui sont les enfants talibés ?",
+    "contextP1": "Au Sénégal, des milliers d'enfants sont confiés à des écoles coraniques traditionnelles appelées daaras. En raison de la pauvreté structurelle, nombre d'entre eux sont contraints de mendier chaque jour dans la rue pour subvenir aux besoins essentiels.",
+    "contextP2": "Chez Keur Talibé Ndar, nous croyons aux solutions portées de l'intérieur : nous dialoguons avec les maîtres coraniques (marabouts), améliorons les conditions de vie dans les daaras et accompagnons chaque enfant pour protéger son enfance et son avenir.",
+    "contextCta": "Lire notre histoire",
+    "pillarsEyebrow": "Axes d'action",
+    "pillarsTitle": "Comment nous agissons sur le terrain",
+    "pillarsSubtitle": "Chaque projet répond aux besoins concrets identifiés par notre équipe locale à Saint-Louis.",
+    "pillars": [
+      {
+        "title": "Éducation et alphabétisation",
+        "description": "Cours de soutien, lecture, écriture et ateliers ludiques pour ouvrir de vraies perspectives d'avenir."
+      },
+      {
+        "title": "Santé et suivi médical",
+        "description": "Soins de base, hygiène quotidienne, prévention et orientation médicale dès qu'un enfant en a besoin."
+      },
+      {
+        "title": "Alimentation et dignité",
+        "description": "Soutien nutritionnel direct afin de réduire la vulnérabilité et la mendicité dans les rues."
+      },
+      {
+        "title": "Droits de l’enfant et daaras",
+        "description": "Travail respectueux avec les communautés locales et les responsables de daaras pour améliorer les conditions d’accueil."
+      }
+    ],
+    "calendarBadge": "Campagne solidaire en cours",
+    "calendarTitle": "Calendriers Solidaires 2027",
+    "calendarDescription": "Réservez dès maintenant votre Calendrier Solidaire 2027 de Keur Talibé Ndar. Chaque exemplaire soutient directement nos programmes quotidiens à Saint-Louis.",
+    "calendarCta": "Réserver le calendrier 2027",
+    "calendarNote": "Ouvre le formulaire officiel de réservation.",
+    "latestNewsEyebrow": "Actualités",
+    "latestNewsTitle": "Dernières nouvelles",
+    "latestNewsCta": "Voir toutes les actualités",
+    "finalCtaTitle": "Votre soutien construit le présent et l’avenir à Saint-Louis",
+    "finalCtaSubtitle": "Vous pouvez nous aider par virement bancaire, en commandant le calendrier solidaire ou en partageant nos actions.",
+    "finalCtaButton": "Voir comment soutenir"
+  },
+  "about": {
+    "eyebrow": "Qui sommes-nous",
+    "title": "Une initiative locale née au cœur de la communauté de Saint-Louis",
+    "subtitle": "Keur Talibé Ndar (« La maison du talibé à Saint-Louis ») a été fondée en 2018 par un groupe de jeunes Sénégalais engagés pour améliorer la vie des enfants vulnérables dans le respect culturel.",
+    "storyTitle": "Notre origine et notre approche",
+    "storyP1": "Ndar est le nom historique en wolof de Saint-Louis, l'une des villes du Sénégal comptant le plus grand nombre d'enfants talibés. Face aux réponses ponctuelles, Keur Talibé Ndar est née de la conviction qu'un changement durable repose sur le leadership local.",
+    "storyP2": "Depuis le quartier de Pikine, nous collaborons avec les familles, les responsables de daaras et des partenaires solidaires internationaux (tels que l'association partenaire Ñoo Far en Espagne) dans un esprit de coopération transparente.",
+    "valuesTitle": "Nos valeurs",
+    "values": [
+      {
+        "title": "Leadership local",
+        "description": "Les priorités et décisions sont définies directement par notre équipe sur le terrain à Saint-Louis."
+      },
+      {
+        "title": "Respect culturel",
+        "description": "Nous privilégions le dialogue avec la communauté et les daaras, loin des solutions imposées de l'extérieur."
+      },
+      {
+        "title": "Transparence",
+        "description": "Chaque contribution finance intégralement les besoins éducatifs, sanitaires et alimentaires des enfants."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projets sur le terrain",
+    "title": "Action quotidienne à Pikine, Saint-Louis",
+    "subtitle": "Nous accompagnons les enfants talibés de manière globale en alliant aide immédiate et projets communautaires durables.",
+    "items": [
+      {
+        "tag": "Éducation",
+        "title": "Espace d'apprentissage et de jeu",
+        "description": "Séances d'alphabétisation en français et wolof, soutien scolaire, ateliers créatifs et moments sûrs pour jouer.",
+        "image": "/images/education-community.jpg"
+      },
+      {
+        "tag": "Santé & Nutrition",
+        "title": "Soins de santé et appui alimentaire",
+        "description": "Pharmacie communautaire, soins dermatologiques, accès aux médicaments essentiels, hygiène et repas nutritifs.",
+        "image": "/images/health-care.jpg"
+      },
+      {
+        "tag": "Communauté",
+        "title": "Amélioration des daaras et sensibilisation",
+        "description": "Aménagement d'espaces de repos, moustiquaires, nattes et sensibilisation communautaire aux droits de l'enfant.",
+        "image": "/images/hero-saint-louis.jpg"
+      }
+    ],
+    "ctaTitle": "Vous souhaitez soutenir l’un de ces projets ?",
+    "ctaButton": "Comment aider"
+  },
+  "news": {
+    "eyebrow": "Actualités",
+    "title": "Nouvelles et activités depuis Saint-Louis",
+    "subtitle": "Campagnes, séjours, avancées dans les daaras et tout ce que nous partageons au quotidien chez Keur Talibé Ndar.",
+    "readMore": "Lire l'article",
+    "backToList": "Retour aux actualités",
+    "emptyState": "Aucun article publié pour le moment. De nouvelles actualités arriveront bientôt.",
+    "notFoundTitle": "Article introuvable",
+    "notFoundDesc": "Cette publication a peut-être été déplacée ou n'est plus disponible."
+  },
+  "donate": {
+    "eyebrow": "Soutenir",
+    "title": "Accompagnez-nous pour continuer à protéger l’enfance",
+    "subtitle": "Chaque contribution, petite ou grande, soutient directement les programmes d’éducation, de santé et d’alimentation de Keur Talibé Ndar à Saint-Louis.",
+    "bankTitle": "Don par virement bancaire",
+    "bankSubtitle": "Vous pouvez effectuer un don ponctuel ou programmer un virement régulier depuis votre banque avec les coordonnées ci-dessous :",
+    "placeholderNotice": "Coordonnées bancaires temporaires : modifiez-les depuis Pages CMS ou dans src/content/organization.json avant la mise en ligne.",
+    "holderLabel": "Titulaire",
+    "bankLabel": "Banque",
+    "ibanLabel": "IBAN / Numéro de compte",
+    "bicLabel": "BIC / SWIFT",
+    "conceptLabel": "Libellé suggéré",
+    "copyButton": "Copier l'IBAN",
+    "copiedButton": "IBAN copié !",
+    "receiptNote": "Pour recevoir une confirmation ou plus d'informations sur l'utilisation des fonds, écrivez-nous à",
+    "otherWaysTitle": "Autres façons de nous soutenir",
+    "calendarCardTitle": "Calendriers Solidaires 2027",
+    "calendarCardDesc": "Commandez le calendrier annuel de l'association et contribuez au financement des activités de l'année.",
+    "calendarCardCta": "Commander le calendrier",
+    "shareCardTitle": "Partagez sur les réseaux sociaux",
+    "shareCardDesc": "Suivez-nous sur Instagram et partagez nos publications pour sensibiliser à la situation des enfants talibés.",
+    "shareCardCta": "Aller sur Instagram",
+    "allyCardTitle": "Entreprises, écoles et collectifs",
+    "allyCardDesc": "Vous souhaitez organiser un événement solidaire, une collecte ou un partenariat éducatif ? Parlons-en.",
+    "allyCardCta": "Contacter l'équipe"
+  },
+  "stays": {
+    "eyebrow": "Séjours solidaires",
+    "title": "Découvrir Saint-Louis dans le partage et le respect",
+    "subtitle": "Plus qu'un voyage touristique ou un volontariat classique, nous proposons des séjours d'immersion culturelle pour comprendre la réalité locale et soutenir le travail de l'équipe sur place.",
+    "points": [
+      {
+        "title": "Immersion communautaire authentique",
+        "description": "Vie quotidienne à Saint-Louis aux côtés de l'équipe locale, découverte de la culture sénégalaise et du travail dans les daaras."
+      },
+      {
+        "title": "Approche responsable",
+        "description": "Nous plaçons toujours le bien-être des enfants, l'écoute et le respect au centre de chaque rencontre."
+      },
+      {
+        "title": "Échange mutuel",
+        "description": "Un pont d’apprentissage réciproque entre visiteurs et communauté locale qui se prolonge au retour."
+      }
+    ],
+    "ctaTitle": "Vous souhaitez connaître les prochaines dates en 2027 ?",
+    "ctaDesc": "Consultez notre dossier d’information Séjours au Sénégal 2027 ou écrivez-nous en partageant vos motivations et disponibilités.",
+    "pdfButton": "Voir le dossier Séjours 2027 (PDF)",
+    "ctaButton": "Demander des informations"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Nous sommes proches, parlons-en",
+    "subtitle": "Pour toute question sur nos projets, partenariats, séjours ou le Calendrier 2027, écrivez-nous et nous vous répondrons rapidement.",
+    "infoTitle": "Coordonnées directes",
+    "emailLabel": "E-mail",
+    "locationLabel": "Localisation",
+    "socialLabel": "Instagram",
+    "formTitle": "Envoyez-nous un message",
+    "nameLabel": "Nom",
+    "namePlaceholder": "Votre nom",
+    "emailInputLabel": "E-mail",
+    "emailPlaceholder": "vous@email.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Expliquez-nous comment nous pouvons vous aider ou comment vous souhaitez collaborer...",
+    "submitButton": "Ouvrir votre messagerie avec ce message",
+    "helperNote": "Pour rester simple et sans frais de serveur, ce formulaire prépare directement un e-mail vers keurtalibendar@gmail.com."
+  },
+  "footer": {
+    "description": "Association locale à but non lucratif à Saint-Louis, Sénégal, engagée pour les droits, l'éducation et le bien-être des enfants talibés.",
+    "navTitle": "Navigation",
+    "contactTitle": "Contact",
+    "rights": "Tous droits réservés."
+  },
+  "previewDonorbox": {
+    "badge": "Aperçu interne · Non indexé",
+    "title": "Aperçu de l'intégration Donorbox",
+    "subtitle": "Cette page cachée (/preview-donorbox) n'est liée nulle part sur le site public. Elle permet de visualiser le formulaire intégré (inline) et le bouton modal (popup) en attendant la création de votre compte Donorbox.",
+    "testUrlTitle": "Tester une URL de campagne réelle (optionnel)",
+    "testUrlDesc": "Collez ici une URL Donorbox pour charger le véritable iframe en direct. En production, elle sera définie via VITE_DONORBOX_CAMPAIGN_URL dans Vercel ou dans Pages CMS.",
+    "testUrlPlaceholder": "https://donorbox.org/votre-campagne",
+    "applyUrl": "Charger la campagne",
+    "resetDemo": "Revenir au simulateur",
+    "inlineTitle": "1. Formulaire intégré (Inline)",
+    "inlineDesc": "Idéal pour la page publique /colabora.",
+    "popupTitle": "2. Bouton Popup Modal",
+    "popupDesc": "Idéal pour le bouton « Soutenir » dans la barre de navigation et le Hero.",
+    "popupButtonLabel": "Faire un don (Démo Popup)",
+    "popupDemoAlert": "Mode aperçu : dès que VITE_DONORBOX_CAMPAIGN_URL sera configurée, ce bouton ouvrira directement le modal sécurisé Donorbox.",
+    "demoBanner": "Simulateur visuel (aucun compte Donorbox connecté pour le moment)",
+    "demoOneTime": "Ponctuel",
+    "demoMonthly": "Mensuel",
+    "demoCoverFees": "Je couvre les frais (~4,5 %) pour que 100 % parvienne à Keur Talibé Ndar",
+    "demoSubmit": "Continuer le don (Aperçu)",
+    "demoFootnote": "Paiement sécurisé via Stripe / PayPal / SEPA une fois Donorbox activé."
+  }
+}

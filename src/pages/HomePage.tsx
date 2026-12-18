@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { formatNewsDate, getLatestNews, getLocalizedPost } from '../lib/news';
 
 const PILLAR_ICONS = [BookOpen, HeartPulse, Utensils, ShieldCheck];
 const PILLAR_ACCENTS = [
@@ -21,7 +22,8 @@ const PILLAR_ACCENTS = [
 ];
 
 export function HomePage() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
+  const latestNews = getLatestNews(2);
 
   return (
     <div>
@@ -198,6 +200,79 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Latest News */}
+      {latestNews.length > 0 && (
+        <section className="pb-16 sm:pb-24">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-widest text-forest">
+                  {t.home.latestNewsEyebrow}
+                </p>
+                <h2 className="font-display mt-2 text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+                  {t.home.latestNewsTitle}
+                </h2>
+              </div>
+              <Link
+                to="/novedades"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-forest-dark"
+              >
+                {t.home.latestNewsCta}
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+
+            <div className="mt-10 grid gap-8 md:grid-cols-2">
+              {latestNews.map((post) => {
+                const { title, summary, category } = getLocalizedPost(post, lang);
+                return (
+                  <article
+                    key={post.slug}
+                    className="group flex flex-col overflow-hidden rounded-3xl border border-sand-deep bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
+                  >
+                    {post.image && (
+                      <Link
+                        to={`/novedades/${post.slug}`}
+                        className="block overflow-hidden"
+                      >
+                        <img
+                          src={post.image}
+                          alt={title}
+                          className="aspect-[16/9] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                        />
+                      </Link>
+                    )}
+                    <div className="flex flex-1 flex-col p-6">
+                      <div className="flex flex-wrap items-center gap-2 text-xs text-ink-muted">
+                        {category && (
+                          <span className="rounded-full bg-forest/10 px-2.5 py-0.5 font-semibold text-forest">
+                            {category}
+                          </span>
+                        )}
+                        <span>{formatNewsDate(post.date, lang)}</span>
+                      </div>
+                      <h3 className="font-display mt-3 text-xl font-bold text-ink group-hover:text-forest transition-colors">
+                        <Link to={`/novedades/${post.slug}`}>{title}</Link>
+                      </h3>
+                      <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-muted">
+                        {summary}
+                      </p>
+                      <Link
+                        to={`/novedades/${post.slug}`}
+                        className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-forest hover:text-forest-dark"
+                      >
+                        {t.news.readMore}
+                        <ArrowRight className="h-4 w-4" />
+                      </Link>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Final CTA */}
       <section className="bg-sand-deep/60 py-16 sm:py-20 border-t border-sand-deep">

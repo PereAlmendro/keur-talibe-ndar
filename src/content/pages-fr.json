@@ -1,0 +1,58 @@
+{
+  "home": {
+    "badge": "Saint-Louis, Sénégal · Depuis 2018",
+    "heroTitle": "Accompagner l'enfance et les droits des enfants talibés",
+    "heroSubtitle": "Nous sommes une association locale à but non lucratif basée à Pikine, Saint-Louis. Nous travaillons main dans la main avec les communautés et les daaras pour garantir éducation, santé, alimentation et dignité.",
+    "contextTitle": "Qui sont les enfants talibés ?",
+    "contextP1": "Au Sénégal, des milliers d'enfants sont confiés à des écoles coraniques traditionnelles appelées daaras. En raison de la pauvreté structurelle, nombre d'entre eux sont contraints de mendier chaque jour dans la rue pour subvenir aux besoins essentiels.",
+    "contextP2": "Chez Keur Talibé Ndar, nous croyons aux solutions portées de l'intérieur : nous dialoguons avec les maîtres coraniques (marabouts), améliorons les conditions de vie dans les daaras et accompagnons chaque enfant pour protéger son enfance et son avenir.",
+    "calendarTitle": "Calendriers Solidaires 2027",
+    "calendarDescription": "Réservez dès maintenant votre Calendrier Solidaire 2027 de Keur Talibé Ndar. Chaque exemplaire soutient directement nos programmes quotidiens à Saint-Louis.",
+    "finalCtaTitle": "Votre soutien construit le présent et l’avenir à Saint-Louis",
+    "finalCtaSubtitle": "Vous pouvez nous aider par virement bancaire, en commandant le calendrier solidaire ou en partageant nos actions."
+  },
+  "about": {
+    "title": "Une initiative locale née au cœur de la communauté de Saint-Louis",
+    "subtitle": "Keur Talibé Ndar (« La maison du talibé à Saint-Louis ») a été fondée en 2018 par un groupe de jeunes Sénégalais engagés pour améliorer la vie des enfants vulnérables dans le respect culturel.",
+    "storyTitle": "Notre origine et notre approche",
+    "storyP1": "Ndar est le nom historique en wolof de Saint-Louis, l'une des villes du Sénégal comptant le plus grand nombre d'enfants talibés. Face aux réponses ponctuelles, Keur Talibé Ndar est née de la conviction qu'un changement durable repose sur le leadership local.",
+    "storyP2": "Depuis le quartier de Pikine, nous collaborons avec les familles, les responsables de daaras et des partenaires solidaires internationaux (tels que l'association partenaire Ñoo Far en Espagne) dans un esprit de coopération transparente."
+  },
+  "projects": {
+    "title": "Action quotidienne à Pikine, Saint-Louis",
+    "subtitle": "Nous accompagnons les enfants talibés de manière globale en alliant aide immédiate et projets communautaires durables.",
+    "items": [
+      {
+        "tag": "Éducation",
+        "title": "Espace d'apprentissage et de jeu",
+        "description": "Séances d'alphabétisation en français et wolof, soutien scolaire, ateliers créatifs et moments sûrs pour jouer.",
+        "image": "/images/education-community.jpg"
+      },
+      {
+        "tag": "Santé & Nutrition",
+        "title": "Soins de santé et appui alimentaire",
+        "description": "Pharmacie communautaire, soins dermatologiques, accès aux médicaments essentiels, hygiène et repas nutritifs.",
+        "image": "/images/health-care.jpg"
+      },
+      {
+        "tag": "Communauté",
+        "title": "Amélioration des daaras et sensibilisation",
+        "description": "Aménagement d'espaces de repos, moustiquaires, nattes et sensibilisation communautaire aux droits de l'enfant.",
+        "image": "/images/hero-saint-louis.jpg"
+      }
+    ]
+  },
+  "stays": {
+    "title": "Découvrir Saint-Louis dans le partage et le respect",
+    "subtitle": "Plus qu'un voyage touristique ou un volontariat classique, nous proposons des séjours d'immersion culturelle pour comprendre la réalité locale et soutenir le travail de l'équipe sur place.",
+    "ctaTitle": "Vous souhaitez connaître les prochaines dates en 2027 ?",
+    "ctaDesc": "Consultez notre dossier d’information Séjours au Sénégal 2027 ou écrivez-nous en partageant vos motivations et disponibilités.",
+    "pdfButton": "Voir le dossier Séjours 2027 (PDF)"
+  },
+  "donate": {
+    "title": "Accompagnez-nous pour continuer à protéger l’enfance",
+    "subtitle": "Chaque contribution, petite ou grande, soutient directement les programmes d’éducation, de santé et d’alimentation de Keur Talibé Ndar à Saint-Louis.",
+    "bankTitle": "Don par virement bancaire",
+    "bankSubtitle": "Vous pouvez effectuer un don ponctuel ou programmer un virement régulier depuis votre banque avec les coordonnées ci-dessous :"
+  }
+}

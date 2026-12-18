@@ -12,6 +12,7 @@ export function Navbar() {
     { to: '/quienes-somos', label: t.nav.about },
     { to: '/proyectos', label: t.nav.projects },
     { to: '/estancias', label: t.nav.stays },
+    { to: '/novedades', label: t.nav.news },
     { to: '/contacto', label: t.nav.contact },
   ];
 
