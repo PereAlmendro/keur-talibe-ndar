@@ -9,7 +9,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-sand-deep bg-ink text-sand">
+    <footer className="border-t border-slate-800 bg-ink text-slate-200">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-3">
           {/* Brand */}
@@ -18,28 +18,28 @@ export function Footer() {
               <img
                 src={SITE_IMAGES.logo}
                 alt={ORGANIZATION.name}
-                className="h-12 w-12 rounded-full bg-white p-0.5"
+                className="h-12 w-12 rounded-full bg-white p-0.5 object-cover"
               />
               <div>
-                <p className="font-display text-lg font-bold text-white">
+                <p className="text-lg font-bold text-white">
                   {ORGANIZATION.name}
                 </p>
-                <p className="text-xs text-sand/70">
+                <p className="text-xs text-slate-400">
                   {ORGANIZATION.tagline[lang]}
                 </p>
               </div>
             </div>
-            <p className="text-sm leading-relaxed text-sand/80">
+            <p className="text-sm leading-relaxed text-slate-300">
               {t.footer.description}
             </p>
           </div>
 
           {/* Navigation */}
           <div>
-            <h3 className="font-display text-base font-semibold text-white">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-white">
               {t.footer.navTitle}
             </h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-sand/80">
+            <ul className="mt-4 space-y-2.5 text-sm text-slate-300">
               <li>
                 <Link to="/quienes-somos" className="hover:text-white transition-colors">
                   {t.nav.about}
@@ -75,12 +75,12 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="font-display text-base font-semibold text-white">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-white">
               {t.footer.contactTitle}
             </h3>
-            <ul className="mt-4 space-y-3 text-sm text-sand/80">
+            <ul className="mt-4 space-y-3 text-sm text-slate-300">
               <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-ochre" />
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
                 <span>{ORGANIZATION.location.full[lang]}</span>
               </li>
               <li>
@@ -88,7 +88,7 @@ export function Footer() {
                   href={`mailto:${ORGANIZATION.email}`}
                   className="flex items-center gap-2.5 hover:text-white transition-colors"
                 >
-                  <Mail className="h-4 w-4 shrink-0 text-ochre" />
+                  <Mail className="h-4 w-4 shrink-0 text-slate-400" />
                   <span>{ORGANIZATION.email}</span>
                 </a>
               </li>
@@ -99,7 +99,7 @@ export function Footer() {
                   rel="noreferrer"
                   className="flex items-center gap-2.5 hover:text-white transition-colors"
                 >
-                  <Instagram className="h-4 w-4 shrink-0 text-ochre" />
+                  <Instagram className="h-4 w-4 shrink-0 text-slate-400" />
                   <span>{ORGANIZATION.instagramHandle}</span>
                 </a>
               </li>
@@ -107,14 +107,14 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-sand/60 sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row">
           <p>
             © {year} {ORGANIZATION.name}. {t.footer.rights}
           </p>
-          <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-forest" />
-            <span className="h-2 w-2 rounded-full bg-ochre" />
-            <span className="h-2 w-2 rounded-full bg-terracotta" />
+          <div className="flex items-center gap-1.5" aria-hidden="true">
+            <span className="h-1.5 w-5 rounded-xs bg-forest" />
+            <span className="h-1.5 w-5 rounded-xs bg-ochre" />
+            <span className="h-1.5 w-5 rounded-xs bg-terracotta" />
           </div>
         </div>
       </div>

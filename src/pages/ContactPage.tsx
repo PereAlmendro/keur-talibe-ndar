@@ -22,15 +22,15 @@ export function ContactPage() {
 
   return (
     <div className="pb-20">
-      <section className="border-b border-sand-deep bg-white py-16 sm:py-20">
+      <section className="border-b border-sand-deep bg-sand py-14 sm:py-16">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
           <p className="text-xs font-bold uppercase tracking-widest text-forest">
             {t.contact.eyebrow}
           </p>
-          <h1 className="font-display mt-3 text-4xl font-bold tracking-tight text-ink sm:text-5xl">
+          <h1 className="mt-3 text-3xl font-bold tracking-tight text-ink sm:text-5xl">
             {t.contact.title}
           </h1>
-          <p className="mt-5 text-base leading-relaxed text-ink-muted sm:text-lg">
+          <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
             {t.contact.subtitle}
           </p>
         </div>
@@ -40,15 +40,15 @@ export function ContactPage() {
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Direct info */}
           <div className="space-y-6 lg:col-span-5">
-            <div className="rounded-3xl border border-sand-deep bg-white p-7 space-y-6">
-              <h2 className="font-display text-2xl font-bold text-ink">
+            <div className="space-y-6 rounded-lg border border-sand-deep bg-white p-7">
+              <h2 className="text-2xl font-bold text-ink">
                 {t.contact.infoTitle}
               </h2>
 
               <div className="space-y-4">
                 <a
                   href={`mailto:${ORGANIZATION.email}`}
-                  className="flex items-start gap-3.5 rounded-2xl bg-sand/70 p-4 transition-colors hover:bg-sand-deep/60"
+                  className="flex items-start gap-3.5 rounded-md border border-sand-deep bg-sand p-4 transition-colors hover:border-slate-300"
                 >
                   <Mail className="mt-0.5 h-5 w-5 shrink-0 text-forest" />
                   <div>
@@ -61,8 +61,8 @@ export function ContactPage() {
                   </div>
                 </a>
 
-                <div className="flex items-start gap-3.5 rounded-2xl bg-sand/70 p-4">
-                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-terracotta" />
+                <div className="flex items-start gap-3.5 rounded-md border border-sand-deep bg-sand p-4">
+                  <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-forest" />
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
                       {t.contact.locationLabel}
@@ -77,9 +77,9 @@ export function ContactPage() {
                   href={ORGANIZATION.instagramUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-start gap-3.5 rounded-2xl bg-sand/70 p-4 transition-colors hover:bg-sand-deep/60"
+                  className="flex items-start gap-3.5 rounded-md border border-sand-deep bg-sand p-4 transition-colors hover:border-slate-300"
                 >
-                  <Instagram className="mt-0.5 h-5 w-5 shrink-0 text-ochre" />
+                  <Instagram className="mt-0.5 h-5 w-5 shrink-0 text-forest" />
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
                       {t.contact.socialLabel}
@@ -97,9 +97,9 @@ export function ContactPage() {
           <div className="lg:col-span-7">
             <form
               onSubmit={handleSubmit}
-              className="rounded-3xl border border-sand-deep bg-white p-7 sm:p-9 space-y-5"
+              className="space-y-5 rounded-lg border border-sand-deep bg-white p-7 sm:p-9"
             >
-              <h2 className="font-display text-2xl font-bold text-ink">
+              <h2 className="text-2xl font-bold text-ink">
                 {t.contact.formTitle}
               </h2>
 
@@ -118,7 +118,7 @@ export function ContactPage() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder={t.contact.namePlaceholder}
-                    className="mt-1.5 w-full rounded-xl border border-sand-deep bg-sand/40 px-4 py-3 text-sm text-ink outline-none transition-colors focus:border-forest focus:bg-white"
+                    className="mt-1.5 w-full rounded-md border border-sand-deep bg-sand/50 px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-forest focus:bg-white"
                   />
                 </div>
                 <div>
@@ -135,7 +135,7 @@ export function ContactPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder={t.contact.emailPlaceholder}
-                    className="mt-1.5 w-full rounded-xl border border-sand-deep bg-sand/40 px-4 py-3 text-sm text-ink outline-none transition-colors focus:border-forest focus:bg-white"
+                    className="mt-1.5 w-full rounded-md border border-sand-deep bg-sand/50 px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-forest focus:bg-white"
                   />
                 </div>
               </div>
@@ -154,13 +154,13 @@ export function ContactPage() {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder={t.contact.messagePlaceholder}
-                  className="mt-1.5 w-full rounded-xl border border-sand-deep bg-sand/40 px-4 py-3 text-sm text-ink outline-none transition-colors focus:border-forest focus:bg-white"
+                  className="mt-1.5 w-full rounded-md border border-sand-deep bg-sand/50 px-4 py-2.5 text-sm text-ink outline-none transition-colors focus:border-forest focus:bg-white"
                 />
               </div>
 
               <button
                 type="submit"
-                className="inline-flex items-center gap-2 rounded-full bg-forest px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-forest-dark cursor-pointer"
+                className="inline-flex items-center gap-2 rounded-md bg-forest px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-forest-dark cursor-pointer"
               >
                 <Send className="h-4 w-4" />
                 {t.contact.submitButton}

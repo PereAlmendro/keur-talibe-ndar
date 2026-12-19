@@ -11,7 +11,7 @@ export function Layout({ children }: { children: ReactNode }) {
   }, [pathname]);
 
   return (
-    <div className="flex min-h-screen flex-col bg-sand text-ink">
+    <div className="flex min-h-screen flex-col bg-white text-ink">
       <Navbar />
       <main className="flex-1">{children}</main>
       <Footer />

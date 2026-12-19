@@ -30,15 +30,15 @@ export function DonatePage() {
   return (
     <div className="pb-20">
       {/* Header */}
-      <section className="border-b border-sand-deep bg-white py-16 sm:py-20">
+      <section className="border-b border-sand-deep bg-sand py-14 sm:py-16">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
           <p className="text-xs font-bold uppercase tracking-widest text-terracotta">
             {t.donate.eyebrow}
           </p>
-          <h1 className="font-display mt-3 text-4xl font-bold tracking-tight text-ink sm:text-5xl">
+          <h1 className="mt-3 text-3xl font-bold tracking-tight text-ink sm:text-5xl">
             {t.donate.title}
           </h1>
-          <p className="mt-5 text-base leading-relaxed text-ink-muted sm:text-lg">
+          <p className="mt-4 text-base leading-relaxed text-ink-muted sm:text-lg">
             {t.donate.subtitle}
           </p>
         </div>
@@ -46,14 +46,14 @@ export function DonatePage() {
 
       {/* Bank Transfer Card */}
       <section className="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="overflow-hidden rounded-3xl border border-sand-deep bg-white shadow-lg shadow-ink/5">
-          <div className="border-b border-sand-deep bg-forest px-6 py-6 text-white sm:px-8">
+        <div className="overflow-hidden rounded-lg border border-sand-deep bg-white shadow-xs">
+          <div className="border-b border-forest-dark bg-forest px-6 py-6 text-white sm:px-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/15">
-                <Landmark className="h-6 w-6" />
+              <div className="flex h-10 w-10 items-center justify-center rounded-md bg-white/15">
+                <Landmark className="h-5 w-5" />
               </div>
               <div>
-                <h2 className="font-display text-2xl font-bold">
+                <h2 className="text-xl font-bold sm:text-2xl">
                   {t.donate.bankTitle}
                 </h2>
                 <p className="text-sm text-white/85">{t.donate.bankSubtitle}</p>
@@ -63,13 +63,13 @@ export function DonatePage() {
 
           <div className="space-y-6 p-6 sm:p-8">
             {ORGANIZATION.bankTransfer.isPlaceholder && (
-              <div className="rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-xs font-medium text-amber-900">
+              <div className="rounded-md border border-amber-300 bg-amber-50 px-4 py-3 text-xs font-medium text-amber-900">
                 {t.donate.placeholderNotice}
               </div>
             )}
 
             <dl className="grid gap-4 sm:grid-cols-2">
-              <div className="rounded-2xl bg-sand/70 p-4 border border-sand-deep/70">
+              <div className="rounded-md border border-sand-deep bg-sand p-4">
                 <dt className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
                   {t.donate.holderLabel}
                 </dt>
@@ -78,7 +78,7 @@ export function DonatePage() {
                 </dd>
               </div>
 
-              <div className="rounded-2xl bg-sand/70 p-4 border border-sand-deep/70">
+              <div className="rounded-md border border-sand-deep bg-sand p-4">
                 <dt className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
                   {t.donate.bankLabel}
                 </dt>
@@ -87,7 +87,7 @@ export function DonatePage() {
                 </dd>
               </div>
 
-              <div className="rounded-2xl bg-sand/70 p-4 border border-sand-deep/70 sm:col-span-2">
+              <div className="rounded-md border border-sand-deep bg-sand p-4 sm:col-span-2">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div>
                     <dt className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
@@ -100,10 +100,10 @@ export function DonatePage() {
                   <button
                     type="button"
                     onClick={handleCopyIban}
-                    className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold transition-colors cursor-pointer ${
+                    className={`inline-flex items-center gap-2 rounded-md px-4 py-2 text-xs font-semibold transition-colors cursor-pointer ${
                       copied
                         ? 'bg-forest text-white'
-                        : 'bg-ink text-white hover:bg-ink/85'
+                        : 'bg-ink text-white hover:bg-slate-700'
                     }`}
                   >
                     {copied ? (
@@ -121,7 +121,7 @@ export function DonatePage() {
                 </div>
               </div>
 
-              <div className="rounded-2xl bg-sand/70 p-4 border border-sand-deep/70">
+              <div className="rounded-md border border-sand-deep bg-sand p-4">
                 <dt className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
                   {t.donate.bicLabel}
                 </dt>
@@ -130,7 +130,7 @@ export function DonatePage() {
                 </dd>
               </div>
 
-              <div className="rounded-2xl bg-sand/70 p-4 border border-sand-deep/70">
+              <div className="rounded-md border border-sand-deep bg-sand p-4">
                 <dt className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
                   {t.donate.conceptLabel}
                 </dt>
@@ -156,18 +156,18 @@ export function DonatePage() {
 
       {/* Other ways to help */}
       <section className="mx-auto max-w-6xl px-4 pt-4 sm:px-6 lg:px-8">
-        <h2 className="font-display text-center text-2xl font-bold text-ink sm:text-3xl">
+        <h2 className="text-center text-2xl font-bold text-ink sm:text-3xl">
           {t.donate.otherWaysTitle}
         </h2>
 
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {/* Calendar 2027 */}
-          <div className="flex flex-col justify-between rounded-2xl border border-sand-deep bg-white p-6">
+          <div className="flex flex-col justify-between rounded-lg border border-sand-deep bg-white p-6">
             <div>
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-ochre/15 text-amber-800">
+              <div className="inline-flex h-10 w-10 items-center justify-center rounded-md bg-forest/10 text-forest">
                 <Calendar className="h-5 w-5" />
               </div>
-              <h3 className="font-display mt-4 text-xl font-bold text-ink">
+              <h3 className="mt-4 text-lg font-bold text-ink">
                 {t.donate.calendarCardTitle}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-ink-muted">
@@ -186,12 +186,12 @@ export function DonatePage() {
           </div>
 
           {/* Social sharing */}
-          <div className="flex flex-col justify-between rounded-2xl border border-sand-deep bg-white p-6">
+          <div className="flex flex-col justify-between rounded-lg border border-sand-deep bg-white p-6">
             <div>
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-terracotta/10 text-terracotta">
+              <div className="inline-flex h-10 w-10 items-center justify-center rounded-md bg-forest/10 text-forest">
                 <Instagram className="h-5 w-5" />
               </div>
-              <h3 className="font-display mt-4 text-xl font-bold text-ink">
+              <h3 className="mt-4 text-lg font-bold text-ink">
                 {t.donate.shareCardTitle}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-ink-muted">
@@ -210,12 +210,12 @@ export function DonatePage() {
           </div>
 
           {/* Allies / Schools */}
-          <div className="flex flex-col justify-between rounded-2xl border border-sand-deep bg-white p-6">
+          <div className="flex flex-col justify-between rounded-lg border border-sand-deep bg-white p-6">
             <div>
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-sky-ndar/12 text-sky-ndar">
+              <div className="inline-flex h-10 w-10 items-center justify-center rounded-md bg-forest/10 text-forest">
                 <Building2 className="h-5 w-5" />
               </div>
-              <h3 className="font-display mt-4 text-xl font-bold text-ink">
+              <h3 className="mt-4 text-lg font-bold text-ink">
                 {t.donate.allyCardTitle}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-ink-muted">
