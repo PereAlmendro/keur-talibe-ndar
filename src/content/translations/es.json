@@ -119,7 +119,6 @@
     "onlineSubtitle": "Hazte socio/a mensual o realiza una donación puntual con tarjeta o transferencia SEPA.",
     "bankTitle": "Aportación por transferencia bancaria",
     "bankSubtitle": "Puedes realizar una donación puntual o programar una transferencia periódica desde tu banco con los siguientes datos:",
-    "placeholderNotice": "Datos bancarios temporales de ejemplo: edítalos desde Pages CMS o en src/content/organization.json antes de publicar.",
     "holderLabel": "Titular",
     "bankLabel": "Entidad",
     "ibanLabel": "IBAN / Número de cuenta",

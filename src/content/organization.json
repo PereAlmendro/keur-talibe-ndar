@@ -29,7 +29,6 @@
     "bankName": "Entidad bancaria (pendiente de completar)",
     "iban": "ES00 0000 0000 0000 0000 1234",
     "bic": "XXXXXXXXXXX",
-    "isPlaceholder": true,
     "conceptExample": {
       "es": "Donación Keur Talibé Ndar",
       "fr": "Don Keur Talibé Ndar"

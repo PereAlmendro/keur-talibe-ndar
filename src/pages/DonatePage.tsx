@@ -115,12 +115,6 @@ export function DonatePage({ forceDonorboxUrl }: DonatePageProps = {}) {
             </div>
 
             <div className="space-y-6 p-6 sm:p-8">
-              {ORGANIZATION.bankTransfer.isPlaceholder && (
-                <div className="rounded-md border border-amber-300 bg-amber-50 px-4 py-3 text-xs font-medium text-amber-900">
-                  {t.donate.placeholderNotice}
-                </div>
-              )}
-
               <dl className="grid gap-4 sm:grid-cols-2">
                 <div className="rounded-md border border-sand-deep bg-sand p-4">
                   <dt className="text-xs font-semibold uppercase tracking-wider text-ink-muted">

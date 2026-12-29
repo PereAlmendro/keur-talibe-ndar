@@ -396,10 +396,6 @@ content:
           - name: bic
             label: BIC / SWIFT
             type: string
-          - name: isPlaceholder
-            label: Mostrar aviso de datos temporales
-            type: boolean
-            description: Desactiva esta casilla cuando pongas el número de cuenta real.
           - name: conceptExample
             label: Concepto sugerido
             type: object

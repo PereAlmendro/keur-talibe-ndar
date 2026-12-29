@@ -119,7 +119,6 @@
     "onlineSubtitle": "Devenez partenaire mensuel ou effectuez un don ponctuel par carte bancaire ou virement SEPA.",
     "bankTitle": "Don par virement bancaire",
     "bankSubtitle": "Vous pouvez effectuer un don ponctuel ou programmer un virement régulier depuis votre banque avec les coordonnées ci-dessous :",
-    "placeholderNotice": "Coordonnées bancaires temporaires : modifiez-les depuis Pages CMS ou dans src/content/organization.json avant la mise en ligne.",
     "holderLabel": "Titulaire",
     "bankLabel": "Banque",
     "ibanLabel": "IBAN / Numéro de compte",
