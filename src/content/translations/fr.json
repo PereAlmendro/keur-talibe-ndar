@@ -89,19 +89,19 @@
         "tag": "Éducation",
         "title": "Espace d'apprentissage et de jeu",
         "description": "Séances d'alphabétisation en français et wolof, soutien scolaire, ateliers créatifs et moments sûrs pour jouer.",
-        "image": "/images/education-community.jpg"
+        "image": "/images/project-education.jpg"
       },
       {
         "tag": "Santé & Nutrition",
         "title": "Soins de santé et appui alimentaire",
         "description": "Pharmacie communautaire, soins dermatologiques, accès aux médicaments essentiels, hygiène et repas nutritifs.",
-        "image": "/images/health-care.jpg"
+        "image": "/images/project-health.jpg"
       },
       {
         "tag": "Communauté",
         "title": "Amélioration des daaras et sensibilisation",
         "description": "Aménagement d'espaces de repos, moustiquaires, nattes et sensibilisation communautaire aux droits de l'enfant.",
-        "image": "/images/hero-saint-louis.jpg"
+        "image": "/images/project-community.jpg"
       }
     ],
     "ctaTitle": "Vous souhaitez soutenir nos actions ?",

@@ -5,8 +5,8 @@ import pageStays from '../content/page-stays.json';
 
 export const SITE_IMAGES = {
   logo: organizationData.logo || '/images/logo.svg',
-  homeHero: pageHome.heroImage || '/images/hero-saint-louis.jpg',
-  homeContext: pageHome.contextImage || '/images/education-community.jpg',
-  aboutStory: pageAbout.storyImage || '/images/health-care.jpg',
-  staysBanner: pageStays.bannerImage || '/images/stays-culture.jpg',
+  homeHero: pageHome.heroImage || '/images/hero-home.jpg',
+  homeContext: pageHome.contextImage || '/images/home-context.jpg',
+  aboutStory: pageAbout.storyImage || '/images/about-team.jpg',
+  staysBanner: pageStays.bannerImage || '/images/stays-banner.jpg',
 } as const;

@@ -22,41 +22,40 @@ export function HomePage() {
 
   return (
     <div>
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-white">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-6 pb-14 sm:px-6 md:pt-8 md:pb-20 lg:grid-cols-12 lg:gap-12 lg:px-8">
-          <div className="space-y-5 lg:col-span-6">
-            <h1 className="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
+      {/* Hero — Foto de portada grande a ancho completo */}
+      <section className="relative flex min-h-[480px] items-end overflow-hidden bg-slate-900 sm:min-h-[540px] lg:min-h-[600px]">
+        <img
+          src={SITE_IMAGES.homeHero}
+          alt="Keur Talibé Ndar en Saint-Louis, Senegal"
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/45 to-slate-950/20"
+          aria-hidden="true"
+        />
+        <div className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-12 pt-24 sm:px-6 sm:pb-16 lg:px-8">
+          <div className="max-w-2xl space-y-5">
+            <h1 className="text-3xl font-bold leading-tight tracking-tight text-white sm:text-5xl">
               {t.home.heroTitle}
             </h1>
-            <p className="text-base leading-relaxed text-ink-muted sm:text-lg">
+            <p className="text-base leading-relaxed text-slate-100 sm:text-lg">
               {t.home.heroSubtitle}
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <Link
                 to="/asociate"
-                className="inline-flex items-center gap-2 rounded-md bg-terracotta px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-terracotta-dark"
+                className="inline-flex items-center gap-2 rounded-md bg-terracotta px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-terracotta-dark"
               >
                 <Heart className="h-4 w-4 fill-current" />
                 {t.home.heroPrimaryCta}
               </Link>
               <Link
                 to="/quienes-somos"
-                className="inline-flex items-center gap-2 rounded-md border border-sand-deep bg-white px-6 py-3 text-sm font-semibold text-ink transition-colors hover:bg-sand"
+                className="inline-flex items-center gap-2 rounded-md border border-white/40 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur-xs transition-colors hover:bg-white/20"
               >
                 {t.home.heroSecondaryCta}
                 <ArrowRight className="h-4 w-4" />
               </Link>
-            </div>
-          </div>
-
-          <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-lg border border-sand-deep bg-sand">
-              <img
-                src={SITE_IMAGES.homeHero}
-                alt="Saint-Louis, Senegal"
-                className="aspect-[16/11] w-full object-cover"
-              />
             </div>
           </div>
         </div>

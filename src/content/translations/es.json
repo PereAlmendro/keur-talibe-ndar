@@ -89,19 +89,19 @@
         "tag": "Educación",
         "title": "Espacio de aprendizaje y juego",
         "description": "Sesiones de alfabetización en francés y wolof, refuerzo escolar, talleres artísticos y tiempo seguro para jugar y ser niños.",
-        "image": "/images/education-community.jpg"
+        "image": "/images/project-education.jpg"
       },
       {
         "tag": "Salud y Nutrición",
         "title": "Cuidados sanitarios y refuerzo alimentario",
         "description": "Botiquín comunitario, curas dermatológicas, acceso a medicamentos básicos, higiene diaria y apoyo con comidas nutritivas.",
-        "image": "/images/health-care.jpg"
+        "image": "/images/project-health.jpg"
       },
       {
         "tag": "Comunidad",
         "title": "Mejora de daaras y sensibilización",
         "description": "Rehabilitación de espacios de descanso, mosquiteras, esterillas y sensibilización comunitaria sobre los derechos de la infancia.",
-        "image": "/images/hero-saint-louis.jpg"
+        "image": "/images/project-community.jpg"
       }
     ],
     "ctaTitle": "¿Quieres apoyar nuestra labor?",
