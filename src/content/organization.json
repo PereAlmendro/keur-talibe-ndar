@@ -35,7 +35,7 @@
     }
   },
   "donorbox": {
-    "enableDonorbox": false,
+    "enableDonorbox": true,
     "presetAmounts": "5, 10, 25, 50",
     "defaultInterval": "m"
   }
