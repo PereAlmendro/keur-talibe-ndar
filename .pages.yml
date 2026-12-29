@@ -39,6 +39,7 @@ content:
       - name: image
         label: Imagen de portada (compartida ES / FR)
         type: image
+        description: "Recomendado: horizontal 16:9 (mín. 1200×675 px, JPG/WebP < 400 KB)."
       - name: category_es
         label: Categoría (Español)
         type: string
@@ -72,9 +73,11 @@ content:
       - name: heroImage
         label: Imagen principal (Hero — compartida ES / FR)
         type: image
+        description: "Recomendado: horizontal panorámica 16:9 o 4:3 (mín. 1600×900 px, JPG/WebP < 500 KB)."
       - name: contextImage
         label: Imagen «Nuestra realidad» (compartida ES / FR)
         type: image
+        description: "Recomendado: horizontal 4:3 (mín. 1200×900 px, JPG/WebP < 400 KB)."
       - name: heroTitle_es
         label: Título principal Hero (Español)
         type: string
@@ -136,6 +139,7 @@ content:
       - name: storyImage
         label: Imagen de historia (compartida ES / FR)
         type: image
+        description: "Recomendado: horizontal 4:3 (mín. 1200×900 px, JPG/WebP < 400 KB)."
       - name: title_es
         label: Título (Español)
         type: string
@@ -190,6 +194,7 @@ content:
           - name: image
             label: Imagen (compartida ES / FR)
             type: image
+            description: "Recomendado: horizontal 4:3 (mín. 1200×900 px, JPG/WebP < 400 KB)."
           - name: tag_es
             label: Etiqueta (Español)
             type: string
@@ -221,6 +226,7 @@ content:
       - name: bannerImage
         label: Imagen panorámica (compartida ES / FR)
         type: image
+        description: "Recomendado: horizontal panorámica 2:1 (mín. 1600×800 px, JPG/WebP < 450 KB)."
       - name: title_es
         label: Título (Español)
         type: string
@@ -350,6 +356,7 @@ content:
       - name: logo
         label: Logotipo (cabecera y pie de página)
         type: image
+        description: "Recomendado: cuadrada 1:1 (mín. 512×512 px, SVG o PNG con fondo transparente)."
       - name: name
         label: Nombre de la asociación
         type: string
