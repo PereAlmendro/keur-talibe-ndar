@@ -187,8 +187,18 @@
     "emailPlaceholder": "vous@email.com",
     "messageLabel": "Message",
     "messagePlaceholder": "Expliquez-nous comment nous pouvons vous aider ou comment vous souhaitez collaborer...",
-    "submitButton": "Ouvrir votre messagerie avec ce message",
-    "helperNote": "Pour rester simple et sans frais de serveur, ce formulaire prépare directement un e-mail vers keurtalibendar@gmail.com."
+    "submitButton": "Envoyer le message",
+    "helperNote": "En cliquant sur « Envoyer le message », vous pourrez choisir entre Gmail, Outlook, votre application de messagerie ou copier le texte.",
+    "copyEmail": "Copier",
+    "copiedEmail": "Copié !",
+    "modalTitle": "Avec quelle application envoyer votre message ?",
+    "modalSubtitle": "Votre e-mail pour keurtalibendar@gmail.com est prêt. Choisissez comment l'ouvrir :",
+    "openGmail": "Ouvrir dans Gmail (web)",
+    "openOutlook": "Ouvrir dans Outlook / Hotmail (web)",
+    "openDefaultApp": "Ouvrir dans l'application de messagerie",
+    "copyFullMessage": "Copier l'e-mail et le message",
+    "copiedFullMessage": "E-mail et message copiés !",
+    "closeModal": "Fermer"
   },
   "footer": {
     "description": "Association locale à but non lucratif à Saint-Louis, Sénégal, engagée pour les droits, l'éducation et le bien-être des enfants talibés.",

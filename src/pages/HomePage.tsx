@@ -31,12 +31,12 @@ export function HomePage() {
         />
         {/* Degradado general suave para equilibrar luz y garantizar lectura */}
         <div
-          className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/30 to-slate-950/15"
+          className="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/20 to-slate-950/10"
           aria-hidden="true"
         />
 
         <div className="relative z-10 mx-auto w-full max-w-6xl px-4 pb-10 pt-20 sm:px-6 sm:pb-14 lg:px-8">
-          <div className="max-w-2xl rounded-md border-l-4 border-terracotta bg-slate-950/80 p-6 shadow-xl backdrop-blur-sm sm:p-8 lg:p-10">
+          <div className="max-w-2xl rounded-md border-l-4 border-terracotta bg-slate-950/60 p-6 shadow-xl backdrop-blur-xs sm:p-8 lg:p-10">
             <h1 className="text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
               {t.home.heroTitle}
             </h1>

@@ -1,5 +1,14 @@
 import { useState, type FormEvent } from 'react';
-import { Instagram, Mail, MapPin, Send } from 'lucide-react';
+import {
+  Check,
+  Copy,
+  ExternalLink,
+  Instagram,
+  Mail,
+  MapPin,
+  Send,
+  X,
+} from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
 
@@ -8,20 +17,57 @@ export function ContactPage() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
+  const [copiedEmail, setCopiedEmail] = useState(false);
+  const [copiedMessage, setCopiedMessage] = useState(false);
+  const [chooserOpen, setChooserOpen] = useState(false);
+
+  const rawSubject =
+    lang === 'fr'
+      ? `[Site Keur Talibé Ndar] Message de ${name || 'Visiteur'}`
+      : `[Web Keur Talibé Ndar] Mensaje de ${name || 'Visitante'}`;
+
+  const rawBody =
+    lang === 'fr'
+      ? `Nom : ${name}\nE-mail : ${email}\n\nMessage :\n${message}`
+      : `Nombre: ${name}\nEmail: ${email}\n\nMensaje:\n${message}`;
+
+  const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+    ORGANIZATION.email
+  )}&su=${encodeURIComponent(rawSubject)}&body=${encodeURIComponent(rawBody)}`;
+
+  const outlookUrl = `https://outlook.live.com/mail/0/deeplink/compose?to=${encodeURIComponent(
+    ORGANIZATION.email
+  )}&subject=${encodeURIComponent(rawSubject)}&body=${encodeURIComponent(rawBody)}`;
+
+  const mailtoUrl = `mailto:${ORGANIZATION.email}?subject=${encodeURIComponent(
+    rawSubject
+  )}&body=${encodeURIComponent(rawBody)}`;
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(ORGANIZATION.email);
+      setCopiedEmail(true);
+      window.setTimeout(() => setCopiedEmail(false), 2500);
+    } catch {
+      // Fallback silencioso si el navegador bloquea el portapapeles
+    }
+  };
+
+  const handleCopyFullMessage = async () => {
+    try {
+      const fullText = `${ORGANIZATION.email}\n${rawSubject}\n\n${rawBody}`;
+      await navigator.clipboard.writeText(fullText);
+      setCopiedMessage(true);
+      window.setTimeout(() => setCopiedMessage(false), 2500);
+    } catch {
+      // Fallback silencioso
+    }
+  };
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    const subject = encodeURIComponent(
-      lang === 'fr'
-        ? `[Site Keur Talibé Ndar] Message de ${name || 'Visiteur'}`
-        : `[Web Keur Talibé Ndar] Mensaje de ${name || 'Visitante'}`
-    );
-    const body = encodeURIComponent(
-      lang === 'fr'
-        ? `Nom : ${name}\nE-mail : ${email}\n\nMessage :\n${message}`
-        : `Nombre: ${name}\nEmail: ${email}\n\nMensaje:\n${message}`
-    );
-    window.location.href = `mailto:${ORGANIZATION.email}?subject=${subject}&body=${body}`;
+    setCopiedMessage(false);
+    setChooserOpen(true);
   };
 
   return (
@@ -50,20 +96,43 @@ export function ContactPage() {
               </h2>
 
               <div className="space-y-4">
-                <a
-                  href={`mailto:${ORGANIZATION.email}`}
-                  className="flex items-start gap-3.5 rounded-md border border-sand-deep bg-sand p-4 transition-colors hover:border-slate-300"
-                >
-                  <Mail className="mt-0.5 h-5 w-5 shrink-0 text-forest" />
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
-                      {t.contact.emailLabel}
-                    </p>
-                    <p className="mt-0.5 font-semibold text-ink break-all">
-                      {ORGANIZATION.email}
-                    </p>
+                <div className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-sand-deep bg-sand p-4">
+                  <div className="flex min-w-0 items-start gap-3.5">
+                    <Mail className="mt-0.5 h-5 w-5 shrink-0 text-forest" />
+                    <div className="min-w-0">
+                      <p className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
+                        {t.contact.emailLabel}
+                      </p>
+                      <a
+                        href={`mailto:${ORGANIZATION.email}`}
+                        className="mt-0.5 block break-all font-semibold text-ink hover:text-forest transition-colors"
+                      >
+                        {ORGANIZATION.email}
+                      </a>
+                    </div>
                   </div>
-                </a>
+                  <button
+                    type="button"
+                    onClick={handleCopyEmail}
+                    className={`inline-flex shrink-0 items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                      copiedEmail
+                        ? 'bg-forest text-white'
+                        : 'bg-ink text-white hover:bg-slate-700'
+                    }`}
+                  >
+                    {copiedEmail ? (
+                      <>
+                        <Check className="h-3.5 w-3.5" />
+                        {t.contact.copiedEmail}
+                      </>
+                    ) : (
+                      <>
+                        <Copy className="h-3.5 w-3.5" />
+                        {t.contact.copyEmail}
+                      </>
+                    )}
+                  </button>
+                </div>
 
                 <div className="flex items-start gap-3.5 rounded-md border border-sand-deep bg-sand p-4">
                   <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-forest" />
@@ -175,6 +244,98 @@ export function ContactPage() {
           </div>
         </div>
       </section>
+
+      {/* Selector de app de correo */}
+      {chooserOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-xs"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="email-chooser-title"
+          onClick={() => setChooserOpen(false)}
+        >
+          <div
+            className="w-full max-w-md rounded-lg border border-sand-deep bg-white p-6 shadow-xl sm:p-7"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-start justify-between gap-4">
+              <div>
+                <h3
+                  id="email-chooser-title"
+                  className="text-lg font-bold text-ink"
+                >
+                  {t.contact.modalTitle}
+                </h3>
+                <p className="mt-1 text-xs leading-relaxed text-ink-muted sm:text-sm">
+                  {t.contact.modalSubtitle}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setChooserOpen(false)}
+                aria-label={t.contact.closeModal}
+                className="rounded-md p-1.5 text-ink-muted hover:bg-sand hover:text-ink cursor-pointer"
+              >
+                <X className="h-5 w-5" />
+              </button>
+            </div>
+
+            <div className="mt-5 space-y-2.5">
+              <a
+                href={gmailUrl}
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setChooserOpen(false)}
+                className="flex w-full items-center justify-between rounded-md border border-sand-deep bg-white px-4 py-3 text-sm font-semibold text-ink transition-colors hover:border-forest hover:bg-forest/5"
+              >
+                <span>{t.contact.openGmail}</span>
+                <ExternalLink className="h-4 w-4 text-forest" />
+              </a>
+
+              <a
+                href={outlookUrl}
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setChooserOpen(false)}
+                className="flex w-full items-center justify-between rounded-md border border-sand-deep bg-white px-4 py-3 text-sm font-semibold text-ink transition-colors hover:border-forest hover:bg-forest/5"
+              >
+                <span>{t.contact.openOutlook}</span>
+                <ExternalLink className="h-4 w-4 text-forest" />
+              </a>
+
+              <a
+                href={mailtoUrl}
+                onClick={() => setChooserOpen(false)}
+                className="flex w-full items-center justify-between rounded-md border border-sand-deep bg-white px-4 py-3 text-sm font-semibold text-ink transition-colors hover:border-forest hover:bg-forest/5"
+              >
+                <span>{t.contact.openDefaultApp}</span>
+                <Mail className="h-4 w-4 text-forest" />
+              </a>
+
+              <button
+                type="button"
+                onClick={handleCopyFullMessage}
+                className={`flex w-full items-center justify-between rounded-md border px-4 py-3 text-sm font-semibold transition-colors cursor-pointer ${
+                  copiedMessage
+                    ? 'border-forest bg-forest text-white'
+                    : 'border-sand-deep bg-sand text-ink hover:border-slate-400'
+                }`}
+              >
+                <span>
+                  {copiedMessage
+                    ? t.contact.copiedFullMessage
+                    : t.contact.copyFullMessage}
+                </span>
+                {copiedMessage ? (
+                  <Check className="h-4 w-4" />
+                ) : (
+                  <Copy className="h-4 w-4 text-ink-muted" />
+                )}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

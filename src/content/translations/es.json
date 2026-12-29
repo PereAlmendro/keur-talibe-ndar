@@ -187,8 +187,18 @@
     "emailPlaceholder": "tu@email.com",
     "messageLabel": "Mensaje",
     "messagePlaceholder": "Cuéntanos en qué podemos ayudarte o cómo te gustaría colaborar...",
-    "submitButton": "Abrir correo con este mensaje",
-    "helperNote": "Por sencillez y sin costes de servidor, este formulario prepara directamente un correo hacia keurtalibendar@gmail.com."
+    "submitButton": "Enviar mensaje",
+    "helperNote": "Al pulsar «Enviar mensaje» podrás elegir si prefieres abrirlo en Gmail, Outlook, tu app de correo o copiar el texto.",
+    "copyEmail": "Copiar",
+    "copiedEmail": "¡Copiado!",
+    "modalTitle": "¿Con qué app quieres enviar tu mensaje?",
+    "modalSubtitle": "Hemos preparado el correo dirigido a keurtalibendar@gmail.com. Elige cómo prefieres abrirlo:",
+    "openGmail": "Abrir en Gmail (web)",
+    "openOutlook": "Abrir en Outlook / Hotmail (web)",
+    "openDefaultApp": "Abrir en la app de correo del dispositivo",
+    "copyFullMessage": "Copiar correo y mensaje",
+    "copiedFullMessage": "¡Correo y mensaje copiados!",
+    "closeModal": "Cerrar"
   },
   "footer": {
     "description": "Asociación local sin ánimo de lucro en Saint-Louis, Senegal, comprometida con los derechos, la educación y el bienestar de los niños talibés.",
