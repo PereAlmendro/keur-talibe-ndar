@@ -410,3 +410,32 @@ content:
               - name: fr
                 label: Français
                 type: string
+      - name: donorbox
+        label: Donaciones Online (Donorbox)
+        type: object
+        fields:
+          - name: campaignUrl
+            label: URL de campaña Donorbox
+            type: string
+            description: Ejemplo: https://donorbox.org/keur-talibe-ndar
+          - name: showInDonatePage
+            label: Mostrar Donorbox en la página pública /asociate
+            type: boolean
+            default: false
+          - name: defaultInterval
+            label: Frecuencia por defecto
+            type: select
+            options:
+              values:
+                - value: o
+                  label: Puntual
+                - value: m
+                  label: Mensual
+                - value: q
+                  label: Trimestral
+                - value: a
+                  label: Anual
+          - name: paypalExpress
+            label: Activar PayPal Express
+            type: boolean
+            default: false

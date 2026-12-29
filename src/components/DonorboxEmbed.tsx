@@ -19,7 +19,7 @@ export function DonorboxEmbed({ campaignUrl }: DonorboxEmbedProps) {
   if (!embedUrl) return null;
 
   return (
-    <div className="mx-auto flex w-full max-w-[520px] justify-center overflow-hidden rounded-lg border border-sand-deep bg-white p-3 shadow-xs sm:p-5">
+    <div className="flex w-full justify-center">
       <iframe
         key={embedUrl}
         src={embedUrl}

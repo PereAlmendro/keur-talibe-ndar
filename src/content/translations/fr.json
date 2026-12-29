@@ -115,6 +115,8 @@
     "eyebrow": "Partenaire",
     "title": "Accompagnez-nous pour continuer à protéger l’enfance",
     "subtitle": "Chaque contribution, petite ou grande, soutient directement les programmes d’éducation, de santé et d’alimentation de Keur Talibé Ndar à Saint-Louis.",
+    "onlineTitle": "Contribution en ligne",
+    "onlineSubtitle": "Devenez partenaire mensuel ou effectuez un don ponctuel par carte bancaire ou virement SEPA.",
     "bankTitle": "Don par virement bancaire",
     "bankSubtitle": "Vous pouvez effectuer un don ponctuel ou programmer un virement régulier depuis votre banque avec les coordonnées ci-dessous :",
     "placeholderNotice": "Coordonnées bancaires temporaires : modifiez-les depuis Pages CMS ou dans src/content/organization.json avant la mise en ligne.",
@@ -183,21 +185,5 @@
     "navTitle": "Navigation",
     "contactTitle": "Contact",
     "rights": "Tous droits réservés."
-  },
-  "previewDonorbox": {
-    "badge": "Aperçu interne · Non indexé",
-    "title": "Exemple en direct de Donorbox",
-    "subtitle": "Cette page cachée (/preview-donorbox) charge l'iframe officiel de Donorbox afin de visualiser son rendu réel, tester la langue ES/FR et vérifier son fonctionnement en production.",
-    "demoWarningTitle": "Campagne de démonstration officielle Donorbox (rebel-idealist)",
-    "demoWarningDesc": "N'effectuez aucun paiement réel ici. Une fois votre compte créé, configurez simplement VITE_DONORBOX_CAMPAIGN_URL dans Vercel.",
-    "liveStatusTitle": "Campagne Donorbox chargée",
-    "testUrlTitle": "Tester avec une autre URL Donorbox",
-    "testUrlDesc": "Collez ici l'URL de n'importe quelle campagne Donorbox pour la prévisualiser immédiatement.",
-    "testUrlPlaceholder": "https://donorbox.org/votre-campagne",
-    "applyUrl": "Charger l'iframe",
-    "resetDemo": "Réinitialiser",
-    "iframeHeading": "Formulaire intégré officiel (iframe)",
-    "envGuideTitle": "Variables d'environnement pour activer en production (Vercel)",
-    "envGuideDesc": "Ajoutez ces variables dans Vercel → Project Settings → Environment Variables puis faites Redeploy pour l'activer automatiquement sur /asociate sans toucher au code :"
   }
 }

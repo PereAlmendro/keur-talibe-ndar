@@ -34,5 +34,11 @@
       "es": "Donación Keur Talibé Ndar",
       "fr": "Don Keur Talibé Ndar"
     }
+  },
+  "donorbox": {
+    "campaignUrl": "",
+    "showInDonatePage": false,
+    "defaultInterval": "m",
+    "paypalExpress": false
   }
 }
