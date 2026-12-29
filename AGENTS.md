@@ -29,7 +29,12 @@ Este archivo define las reglas obligatorias que cualquier agente o desarrollador
 
 ## 3. Flujo de Trabajo con Git, Pages CMS y Vercel
 
-- **Evitar conflictos con Pages CMS:** El equipo puede editar contenido desde `app.pagescms.org` en cualquier momento (lo que genera commits directos en `main`). Antes de hacer `git push`, ejecuta siempre `git pull --rebase origin main`.
+- **Sincronización obligatoria con `origin/main` (Pages CMS):** El equipo puede editar contenido desde `app.pagescms.org` en cualquier momento (lo que genera commits directos en `main`).
+  - Ejecuta `git pull --rebase origin main` **antes de editar archivos de contenido (`src/content/*`, `.pages.yml`)** y **siempre antes de hacer `git push`**.
+  - Si surge un conflicto en `src/content/*.json`, conserva siempre los datos editados desde Pages CMS.
+- **Precauciones de Pages CMS:**
+  - En `.pages.yml`, entrecomilla siempre cualquier valor o `description` que contenga `: ` (dos puntos + espacio) para mantener sintaxis YAML válida.
+  - En TypeScript, tipa como opcionales (`?`) los campos no obligatorios de los JSON del CMS, ya que Pages CMS omite las claves vacías al guardar.
 - **Verificación obligatoria antes de subir:** Ejecuta siempre `npm run build` (`tsc -b && vite build`) y comprueba que termina con **0 errores** antes de hacer commit y push.
 - **Identidad Git local:** Mantener configurada la identidad local del repositorio (`git config --local`) sin modificar la configuración global de Git del equipo.
 
