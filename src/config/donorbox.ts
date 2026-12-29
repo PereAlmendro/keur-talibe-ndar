@@ -8,7 +8,6 @@ interface DonorboxCmsConfig {
   campaignUrl?: string;
   presetAmounts?: string;
   defaultInterval?: string;
-  paypalExpress?: boolean;
 }
 
 const cmsDonorbox: DonorboxCmsConfig | undefined = (
@@ -17,7 +16,6 @@ const cmsDonorbox: DonorboxCmsConfig | undefined = (
 
 const envCampaignUrl = (import.meta.env.VITE_DONORBOX_CAMPAIGN_URL || '').trim();
 const envDefaultInterval = (import.meta.env.VITE_DONORBOX_DEFAULT_INTERVAL || '').trim();
-const envPaypalExpress = import.meta.env.VITE_DONORBOX_PAYPAL_EXPRESS;
 const envEnableDonorbox =
   import.meta.env.VITE_ENABLE_DONORBOX ?? import.meta.env.VITE_DONORBOX_SHOW_IN_DONATE_PAGE;
 
@@ -32,10 +30,6 @@ const campaignUrl = envCampaignUrl || (cmsDonorbox?.campaignUrl || '').trim();
 const defaultInterval: DonorboxInterval = normalizeInterval(
   envDefaultInterval || cmsDonorbox?.defaultInterval
 );
-const paypalExpress =
-  envPaypalExpress !== undefined
-    ? envPaypalExpress.toLowerCase() === 'true'
-    : Boolean(cmsDonorbox?.paypalExpress);
 const enableDonorbox =
   envEnableDonorbox !== undefined
     ? envEnableDonorbox.toLowerCase() === 'true'
@@ -63,7 +57,6 @@ export const DONORBOX_CONFIG = {
   isConfigured: Boolean(campaignUrl),
   presetAmounts,
   defaultInterval,
-  paypalExpress,
 } as const;
 
 interface CheckoutUrlOptions {

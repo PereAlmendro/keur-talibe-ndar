@@ -433,7 +433,3 @@ content:
                   label: Mensual
                 - value: a
                   label: Anual
-          - name: paypalExpress
-            label: Activar PayPal Express
-            type: boolean
-            default: false
