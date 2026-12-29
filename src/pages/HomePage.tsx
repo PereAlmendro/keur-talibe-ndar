@@ -26,10 +26,6 @@ export function HomePage() {
       <section className="relative overflow-hidden bg-white">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pt-6 pb-14 sm:px-6 md:pt-8 md:pb-20 lg:grid-cols-12 lg:gap-12 lg:px-8">
           <div className="space-y-5 lg:col-span-6">
-            <span className="inline-flex items-center gap-2 rounded-md border border-forest/20 bg-forest/5 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-forest">
-              <span className="h-1.5 w-1.5 rounded-full bg-forest" />
-              {t.home.badge}
-            </span>
             <h1 className="text-3xl font-bold leading-tight tracking-tight text-ink sm:text-5xl">
               {t.home.heroTitle}
             </h1>

@@ -24,7 +24,6 @@ function buildLanguage(base: typeof esBase, lang: Language): typeof esBase {
     ...base,
     home: {
       ...base.home,
-      badge: pick(lang, pageHome.badge_es, pageHome.badge_fr, base.home.badge),
       heroTitle: pick(lang, pageHome.heroTitle_es, pageHome.heroTitle_fr, base.home.heroTitle),
       heroSubtitle: pick(lang, pageHome.heroSubtitle_es, pageHome.heroSubtitle_fr, base.home.heroSubtitle),
       contextTitle: pick(lang, pageHome.contextTitle_es, pageHome.contextTitle_fr, base.home.contextTitle),

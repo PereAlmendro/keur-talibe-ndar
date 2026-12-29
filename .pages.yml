@@ -75,12 +75,6 @@ content:
       - name: contextImage
         label: Imagen «Nuestra realidad» (compartida ES / FR)
         type: image
-      - name: badge_es
-        label: Etiqueta superior (Español)
-        type: string
-      - name: badge_fr
-        label: Badge supérieur (Français)
-        type: string
       - name: heroTitle_es
         label: Título principal Hero (Español)
         type: string
