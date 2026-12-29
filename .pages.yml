@@ -414,14 +414,14 @@ content:
         label: Donaciones Online (Donorbox)
         type: object
         fields:
+          - name: enableDonorbox
+            label: Enable Donorbox (mostrar en /asociate)
+            type: boolean
+            default: false
           - name: campaignUrl
             label: URL de campaña Donorbox
             type: string
-            description: Ejemplo: https://donorbox.org/keur-talibe-ndar
-          - name: showInDonatePage
-            label: Mostrar Donorbox en la página pública /asociate
-            type: boolean
-            default: false
+            description: Opcional. Si está vacía y activas Enable Donorbox, se mostrará la vista previa de Donorbox.
           - name: defaultInterval
             label: Frecuencia por defecto
             type: select

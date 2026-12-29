@@ -36,8 +36,8 @@
     }
   },
   "donorbox": {
+    "enableDonorbox": false,
     "campaignUrl": "",
-    "showInDonatePage": false,
     "defaultInterval": "m",
     "paypalExpress": false
   }

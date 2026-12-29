@@ -8,7 +8,8 @@ const cmsDonorbox = organizationData.donorbox;
 const envCampaignUrl = (import.meta.env.VITE_DONORBOX_CAMPAIGN_URL || '').trim();
 const envDefaultInterval = (import.meta.env.VITE_DONORBOX_DEFAULT_INTERVAL || '').trim();
 const envPaypalExpress = import.meta.env.VITE_DONORBOX_PAYPAL_EXPRESS;
-const envShowInDonatePage = import.meta.env.VITE_DONORBOX_SHOW_IN_DONATE_PAGE;
+const envEnableDonorbox =
+  import.meta.env.VITE_ENABLE_DONORBOX ?? import.meta.env.VITE_DONORBOX_SHOW_IN_DONATE_PAGE;
 
 const campaignUrl = envCampaignUrl || (cmsDonorbox?.campaignUrl || '').trim();
 const defaultInterval = envDefaultInterval || cmsDonorbox?.defaultInterval || 'm';
@@ -16,17 +17,18 @@ const paypalExpress =
   envPaypalExpress !== undefined
     ? envPaypalExpress.toLowerCase() === 'true'
     : Boolean(cmsDonorbox?.paypalExpress);
-const showInDonatePageFlag =
-  envShowInDonatePage !== undefined
-    ? envShowInDonatePage.toLowerCase() === 'true'
-    : Boolean(cmsDonorbox?.showInDonatePage);
+const enableDonorbox =
+  envEnableDonorbox !== undefined
+    ? envEnableDonorbox.toLowerCase() === 'true'
+    : Boolean(cmsDonorbox?.enableDonorbox);
 
 export const DONORBOX_CONFIG = {
+  enableDonorbox,
   campaignUrl,
+  activeCampaignUrl: campaignUrl || DEMO_DONORBOX_URL,
   isConfigured: Boolean(campaignUrl),
   defaultInterval,
   paypalExpress,
-  showInDonatePage: showInDonatePageFlag && Boolean(campaignUrl),
 } as const;
 
 /**

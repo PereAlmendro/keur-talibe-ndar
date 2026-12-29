@@ -27,7 +27,7 @@ export function DonatePage({ forceDonorboxUrl }: DonatePageProps = {}) {
 
   const activeDonorboxUrl =
     forceDonorboxUrl ||
-    (DONORBOX_CONFIG.showInDonatePage ? DONORBOX_CONFIG.campaignUrl : '');
+    (DONORBOX_CONFIG.enableDonorbox ? DONORBOX_CONFIG.activeCampaignUrl : '');
   const showDonorbox = Boolean(activeDonorboxUrl);
 
   const handleCopyIban = async () => {
