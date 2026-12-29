@@ -52,9 +52,9 @@ export function DonorboxWidget({ campaignUrl }: DonorboxWidgetProps) {
   const ctaLabel = `${t.donate.donateButtonPrefix} ${formattedAmount}${intervalSuffix}`;
 
   const intervalOptions: { value: DonorboxInterval; label: string }[] = [
+    { value: 'o', label: t.donate.oneTime },
     { value: 'm', label: t.donate.monthly },
     { value: 'a', label: t.donate.annual },
-    { value: 'o', label: t.donate.oneTime },
   ];
 
   return (
