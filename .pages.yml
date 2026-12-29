@@ -418,6 +418,10 @@ content:
             label: URL de campaña Donorbox
             type: string
             description: Opcional. Si está vacía y activas Enable Donorbox, se mostrará la vista previa de Donorbox.
+          - name: presetAmounts
+            label: Importes sugeridos (€, separados por comas)
+            type: string
+            description: Ejemplo: 5, 10, 25, 50 (se preseleccionará automáticamente el segundo importe).
           - name: defaultInterval
             label: Frecuencia por defecto
             type: select

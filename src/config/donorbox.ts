@@ -6,6 +6,7 @@ export const DEMO_DONORBOX_URL = 'https://donorbox.org/rebel-idealist';
 interface DonorboxCmsConfig {
   enableDonorbox?: boolean;
   campaignUrl?: string;
+  presetAmounts?: string;
   defaultInterval?: string;
   paypalExpress?: boolean;
 }
@@ -31,11 +32,27 @@ const enableDonorbox =
     ? envEnableDonorbox.toLowerCase() === 'true'
     : Boolean(cmsDonorbox?.enableDonorbox);
 
+const DEFAULT_PRESET_AMOUNTS = [5, 10, 25, 50];
+
+function parsePresetAmounts(raw?: string): number[] {
+  if (!raw) return DEFAULT_PRESET_AMOUNTS;
+  const parsed = raw
+    .split(',')
+    .map((s) => Number(s.trim().replace(',', '.')))
+    .filter((n) => Number.isFinite(n) && n > 0);
+  return parsed.length > 0 ? parsed : DEFAULT_PRESET_AMOUNTS;
+}
+
+const presetAmounts = parsePresetAmounts(
+  import.meta.env.VITE_DONORBOX_PRESET_AMOUNTS || cmsDonorbox?.presetAmounts
+);
+
 export const DONORBOX_CONFIG = {
   enableDonorbox,
   campaignUrl,
   activeCampaignUrl: campaignUrl || DEMO_DONORBOX_URL,
   isConfigured: Boolean(campaignUrl),
+  presetAmounts,
   defaultInterval,
   paypalExpress,
 } as const;

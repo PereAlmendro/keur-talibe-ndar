@@ -7,19 +7,19 @@ interface DonorboxWidgetProps {
   campaignUrl: string;
 }
 
-const PRESET_AMOUNTS = [10, 25, 50, 100];
-
 /**
  * Selector nativo de donación integrado con la estética de la web.
  * Abre la pasarela segura de Donorbox con importe, frecuencia e idioma preseleccionados.
  */
 export function DonorboxWidget({ campaignUrl }: DonorboxWidgetProps) {
   const { lang, t } = useLanguage();
+  const presetAmounts = DONORBOX_CONFIG.presetAmounts;
+  const defaultSelected = presetAmounts[1] ?? presetAmounts[0] ?? 10;
   const initialInterval: 'o' | 'm' =
     DONORBOX_CONFIG.defaultInterval === 'o' ? 'o' : 'm';
 
   const [interval, setInterval] = useState<'o' | 'm'>(initialInterval);
-  const [selectedAmount, setSelectedAmount] = useState<number>(25);
+  const [selectedAmount, setSelectedAmount] = useState<number>(defaultSelected);
   const [customAmount, setCustomAmount] = useState<string>('');
 
   const parsedCustom = Number(customAmount.replace(',', '.'));
@@ -81,7 +81,7 @@ export function DonorboxWidget({ campaignUrl }: DonorboxWidgetProps) {
           {t.donate.selectAmountLabel}
         </p>
         <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
-          {PRESET_AMOUNTS.map((amount) => {
+          {presetAmounts.map((amount) => {
             const isActive = customAmount.trim() === '' && selectedAmount === amount;
             return (
               <button
