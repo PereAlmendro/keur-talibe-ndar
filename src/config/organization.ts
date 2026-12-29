@@ -24,6 +24,7 @@ interface OrganizationCmsData {
     full?: LocalizedPair;
   };
   bankTransfer?: {
+    enableBankTransfer?: boolean;
     accountHolder?: string;
     bankName?: string;
     iban?: string;
@@ -72,6 +73,7 @@ export const ORGANIZATION = {
     },
   },
   bankTransfer: {
+    enableBankTransfer: raw.bankTransfer?.enableBankTransfer ?? true,
     accountHolder: raw.bankTransfer?.accountHolder || 'Asociación Keur Talibé Ndar',
     bankName: raw.bankTransfer?.bankName || '',
     iban: raw.bankTransfer?.iban || '',

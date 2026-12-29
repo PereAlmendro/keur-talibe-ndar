@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { DONATE_CTA_PATH } from '../config/donorbox';
 import { SITE_IMAGES } from '../config/siteImages';
 import { formatNewsDate, getLatestNews, getLocalizedPost } from '../lib/news';
 import { usePageMeta } from '../hooks/usePageMeta';
@@ -53,7 +54,7 @@ export function HomePage() {
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link
-                to="/asociate"
+                to={DONATE_CTA_PATH}
                 className="inline-flex items-center gap-2 rounded-md bg-terracotta px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-terracotta-dark"
               >
                 <Heart className="h-4 w-4 fill-current" />
@@ -285,7 +286,7 @@ export function HomePage() {
           </p>
           <div className="mt-8">
             <Link
-              to="/asociate"
+              to={DONATE_CTA_PATH}
               className="inline-flex items-center gap-2 rounded-md bg-terracotta px-7 py-3.5 text-sm font-bold text-white transition-colors hover:bg-terracotta-dark"
             >
               <Heart className="h-4 w-4 fill-current" />

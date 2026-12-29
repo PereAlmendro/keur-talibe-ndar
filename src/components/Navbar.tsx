@@ -3,6 +3,7 @@ import { Link, NavLink } from 'react-router-dom';
 import { Heart, Instagram, Mail, MapPin, Menu, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { DONATE_CTA_PATH } from '../config/donorbox';
 import { SITE_IMAGES } from '../config/siteImages';
 
 export function Navbar() {
@@ -120,7 +121,7 @@ export function Navbar() {
             ))}
 
             <Link
-              to="/asociate"
+              to={DONATE_CTA_PATH}
               className="inline-flex items-center gap-2 rounded-md bg-terracotta px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-terracotta-dark"
             >
               <Heart className="h-4 w-4 fill-current" />
@@ -171,7 +172,7 @@ export function Navbar() {
               </NavLink>
             ))}
             <Link
-              to="/asociate"
+              to={DONATE_CTA_PATH}
               onClick={() => setMobileOpen(false)}
               className="mt-2 inline-flex items-center justify-center gap-2 rounded-md bg-terracotta px-5 py-3 text-sm font-semibold text-white"
             >

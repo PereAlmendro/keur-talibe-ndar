@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Instagram, Mail, MapPin } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { DONATE_CTA_PATH } from '../config/donorbox';
 import { SITE_IMAGES } from '../config/siteImages';
 
 export function Footer() {
@@ -61,7 +62,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/asociate" className="hover:text-white transition-colors">
+                <Link to={DONATE_CTA_PATH} className="hover:text-white transition-colors">
                   {t.nav.donate}
                 </Link>
               </li>

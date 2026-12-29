@@ -1,4 +1,5 @@
 import organizationData from '../content/organization.json';
+import { ORGANIZATION } from './organization';
 import { safeHttpsUrl } from '../lib/safeUrl';
 import type { Language } from '../i18n/translations';
 
@@ -57,6 +58,14 @@ export const DONORBOX_CONFIG = {
   presetAmounts,
   defaultInterval,
 } as const;
+
+export const HAS_ACTIVE_PAYMENT_METHOD =
+  DONORBOX_CONFIG.isActive || ORGANIZATION.bankTransfer.enableBankTransfer;
+
+/** Si ni Donorbox ni transferencia bancaria están activos, los botones "Asóciate" redirigen a /contacto */
+export const DONATE_CTA_PATH = HAS_ACTIVE_PAYMENT_METHOD
+  ? '/asociate'
+  : '/contacto';
 
 interface CheckoutUrlOptions {
   lang: Language;

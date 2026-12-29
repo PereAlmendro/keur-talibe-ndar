@@ -9,6 +9,7 @@ import {
   ExternalLink,
   Instagram,
   Landmark,
+  Mail,
   Users,
 } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
@@ -27,6 +28,8 @@ export function DonatePage() {
   });
 
   const showDonorbox = DONORBOX_CONFIG.isActive;
+  const showBankTransfer = ORGANIZATION.bankTransfer.enableBankTransfer;
+  const showBoth = showDonorbox && showBankTransfer;
   const activeDonorboxUrl = showDonorbox ? DONORBOX_CONFIG.campaignUrl : "";
 
   const handleCopyIban = async () => {
@@ -59,19 +62,45 @@ export function DonatePage() {
       {/* Main Donation Area */}
       <section
         className={`mx-auto px-4 py-10 sm:px-6 sm:py-14 lg:px-8 ${
-          showDonorbox ? "max-w-6xl" : "max-w-4xl"
+          showBoth ? "max-w-6xl" : "max-w-4xl"
         }`}
       >
+        {!showDonorbox && !showBankTransfer ? (
+          <div className="overflow-hidden rounded-lg border border-sand-deep border-t-4 border-t-forest bg-white p-8 text-center shadow-xs sm:p-12">
+            <div className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-md bg-forest/10 text-forest">
+              <Mail className="h-6 w-6" />
+            </div>
+            <h2 className="mt-4 text-2xl font-bold text-ink sm:text-3xl">
+              {t.donate.contactFallbackTitle}
+            </h2>
+            <p className="mx-auto mt-3 max-w-xl text-base leading-relaxed text-ink-muted">
+              {t.donate.contactFallbackDesc}
+            </p>
+            <div className="mt-7">
+              <Link
+                to="/contacto"
+                className="inline-flex items-center gap-2 rounded-md bg-terracotta px-7 py-3.5 text-sm font-bold text-white transition-colors hover:bg-terracotta-dark"
+              >
+                <Mail className="h-4 w-4" />
+                {t.donate.contactFallbackCta}
+              </Link>
+            </div>
+          </div>
+        ) : (
         <div
           className={
-            showDonorbox
+            showBoth
               ? "grid items-start gap-6 sm:gap-8 lg:grid-cols-12"
               : "block"
           }
         >
           {/* Online Donation (Donorbox) */}
           {showDonorbox && (
-            <div className="overflow-hidden rounded-lg border border-sand-deep border-t-4 border-t-forest bg-white shadow-xs lg:col-span-6">
+            <div
+              className={`overflow-hidden rounded-lg border border-sand-deep border-t-4 border-t-forest bg-white shadow-xs ${
+                showBoth ? "lg:col-span-6" : ""
+              }`}
+            >
               <div className="border-b border-sand-deep bg-white px-5 py-5 sm:px-8">
                 <div className="flex items-center gap-3">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-forest/10 text-forest">
@@ -94,9 +123,10 @@ export function DonatePage() {
           )}
 
           {/* Bank Transfer Card */}
+          {showBankTransfer && (
           <div
             className={`overflow-hidden rounded-lg border border-sand-deep border-t-4 border-t-ink bg-white shadow-xs ${
-              showDonorbox ? "lg:col-span-6" : ""
+              showBoth ? "lg:col-span-6" : ""
             }`}
           >
             <div className="border-b border-sand-deep bg-white px-5 py-5 sm:px-8">
@@ -200,7 +230,9 @@ export function DonatePage() {
               </p>
             </div>
           </div>
+          )}
         </div>
+        )}
       </section>
 
       {/* Other ways to help */}

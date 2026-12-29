@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, Calendar, Heart } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { DONATE_CTA_PATH } from '../config/donorbox';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { formatNewsDate, getLocalizedPost, getNewsBySlug } from '../lib/news';
 
@@ -130,7 +131,7 @@ export function NewsDetailPage() {
             </p>
           </div>
           <Link
-            to="/asociate"
+            to={DONATE_CTA_PATH}
             className="inline-flex items-center gap-2 rounded-md bg-terracotta px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-terracotta-dark"
           >
             <Heart className="h-4 w-4 fill-current" />

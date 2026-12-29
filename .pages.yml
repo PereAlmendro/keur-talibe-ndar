@@ -427,6 +427,10 @@ content:
         label: Datos de Transferencia Bancaria (/asociate)
         type: object
         fields:
+          - name: enableBankTransfer
+            label: Mostrar transferencia bancaria en /asociate
+            type: boolean
+            default: true
           - name: accountHolder
             label: Titular de la cuenta
             type: string

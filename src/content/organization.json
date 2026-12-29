@@ -25,6 +25,7 @@
     }
   },
   "bankTransfer": {
+    "enableBankTransfer": true,
     "accountHolder": "Asociación Keur Talibé Ndar",
     "bankName": "Entidad bancaria (pendiente de completar)",
     "iban": "ES00 0000 0000 0000 0000 1234",

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Heart } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { DONATE_CTA_PATH } from '../config/donorbox';
 import { usePageMeta } from '../hooks/usePageMeta';
 import projectsDataRaw from '../content/page-projects.json';
 
@@ -96,7 +97,7 @@ export function ProjectsPage() {
           </h2>
           <div className="mt-6">
             <Link
-              to="/asociate"
+              to={DONATE_CTA_PATH}
               className="inline-flex items-center gap-2 rounded-md bg-terracotta px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-terracotta-dark"
             >
               <Heart className="h-4 w-4 fill-current" />
