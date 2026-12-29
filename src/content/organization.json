@@ -35,8 +35,8 @@
     }
   },
   "donorbox": {
-    "enableDonorbox": false,
-    "presetAmounts": "5, 10, 25, 50",
+    "enableDonorbox": true,
+    "presetAmounts": "5, 10, 25, 50, 75",
     "defaultInterval": "m",
     "paypalExpress": false
   }
