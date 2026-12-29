@@ -421,7 +421,7 @@ content:
           - name: presetAmounts
             label: Importes sugeridos (€, separados por comas)
             type: string
-            description: Ejemplo: 5, 10, 25, 50 (se preseleccionará automáticamente el segundo importe).
+            description: "Ejemplo: 5, 10, 25, 50 (se preseleccionará automáticamente el segundo importe)."
           - name: defaultInterval
             label: Frecuencia por defecto
             type: select
