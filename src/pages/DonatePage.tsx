@@ -65,8 +65,8 @@ export function DonatePage() {
         >
           {/* Online Donation (Donorbox) */}
           {showDonorbox && (
-            <div className="overflow-hidden rounded-lg border border-sand-deep bg-white shadow-xs lg:col-span-6">
-              <div className="border-b border-sand-deep bg-sand px-5 py-5 sm:px-8">
+            <div className="overflow-hidden rounded-lg border border-sand-deep border-t-4 border-t-forest bg-white shadow-xs lg:col-span-6">
+              <div className="border-b border-sand-deep bg-white px-5 py-5 sm:px-8">
                 <div className="flex items-center gap-3">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-forest/10 text-forest">
                     <CreditCard className="h-5 w-5" />
@@ -89,13 +89,13 @@ export function DonatePage() {
 
           {/* Bank Transfer Card */}
           <div
-            className={`overflow-hidden rounded-lg border border-sand-deep bg-white shadow-xs ${
+            className={`overflow-hidden rounded-lg border border-sand-deep border-t-4 border-t-ink bg-white shadow-xs ${
               showDonorbox ? "lg:col-span-6" : ""
             }`}
           >
-            <div className="border-b border-sand-deep bg-sand px-5 py-5 sm:px-8">
+            <div className="border-b border-sand-deep bg-white px-5 py-5 sm:px-8">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-forest/10 text-forest">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-sand text-ink">
                   <Landmark className="h-5 w-5" />
                 </div>
                 <div>

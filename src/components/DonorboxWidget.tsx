@@ -1,7 +1,11 @@
 import { useState } from 'react';
 import { ExternalLink, Heart, Lock } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import { buildDonorboxCheckoutUrl, DONORBOX_CONFIG } from '../config/donorbox';
+import {
+  buildDonorboxCheckoutUrl,
+  DONORBOX_CONFIG,
+  type DonorboxInterval,
+} from '../config/donorbox';
 
 interface DonorboxWidgetProps {
   campaignUrl: string;
@@ -9,16 +13,16 @@ interface DonorboxWidgetProps {
 
 /**
  * Selector nativo de donación integrado con la estética de la web.
- * Abre la pasarela segura de Donorbox con importe, frecuencia e idioma preseleccionados.
+ * Abre la pasarela segura de Donorbox con importe, frecuencia (Mensual, Anual, Puntual) e idioma preseleccionados.
  */
 export function DonorboxWidget({ campaignUrl }: DonorboxWidgetProps) {
   const { lang, t } = useLanguage();
   const presetAmounts = DONORBOX_CONFIG.presetAmounts;
   const defaultSelected = presetAmounts[1] ?? presetAmounts[0] ?? 10;
-  const initialInterval: 'o' | 'm' =
-    DONORBOX_CONFIG.defaultInterval === 'o' ? 'o' : 'm';
 
-  const [interval, setInterval] = useState<'o' | 'm'>(initialInterval);
+  const [interval, setInterval] = useState<DonorboxInterval>(
+    DONORBOX_CONFIG.defaultInterval
+  );
   const [selectedAmount, setSelectedAmount] = useState<number>(defaultSelected);
   const [customAmount, setCustomAmount] = useState<string>('');
 
@@ -38,41 +42,43 @@ export function DonorboxWidget({ campaignUrl }: DonorboxWidgetProps) {
     ? `${activeAmount} €`
     : `${activeAmount.toFixed(2).replace('.', ',')} €`;
 
-  const ctaLabel =
+  const intervalSuffix =
     interval === 'm'
-      ? `${t.donate.donateButtonPrefix} ${formattedAmount}${t.donate.perMonthSuffix}`
-      : `${t.donate.donateButtonPrefix} ${formattedAmount}`;
+      ? t.donate.perMonthSuffix
+      : interval === 'a'
+        ? t.donate.perYearSuffix
+        : '';
+
+  const ctaLabel = `${t.donate.donateButtonPrefix} ${formattedAmount}${intervalSuffix}`;
+
+  const intervalOptions: { value: DonorboxInterval; label: string }[] = [
+    { value: 'm', label: t.donate.monthly },
+    { value: 'a', label: t.donate.annual },
+    { value: 'o', label: t.donate.oneTime },
+  ];
 
   return (
     <div className="space-y-6">
-      {/* Selector de frecuencia */}
+      {/* Selector de frecuencia: Mensual / Anual / Puntual */}
       <div
-        className="grid grid-cols-2 gap-2 rounded-md border border-sand-deep bg-sand p-1"
+        className="grid grid-cols-3 gap-1.5 rounded-md border border-sand-deep bg-sand p-1"
         role="group"
         aria-label={t.donate.frequencyLabel}
       >
-        <button
-          type="button"
-          onClick={() => setInterval('m')}
-          className={`rounded px-3 py-2.5 text-sm font-semibold transition-colors cursor-pointer ${
-            interval === 'm'
-              ? 'bg-forest text-white shadow-xs'
-              : 'text-ink-muted hover:text-ink'
-          }`}
-        >
-          {t.donate.monthly}
-        </button>
-        <button
-          type="button"
-          onClick={() => setInterval('o')}
-          className={`rounded px-3 py-2.5 text-sm font-semibold transition-colors cursor-pointer ${
-            interval === 'o'
-              ? 'bg-forest text-white shadow-xs'
-              : 'text-ink-muted hover:text-ink'
-          }`}
-        >
-          {t.donate.oneTime}
-        </button>
+        {intervalOptions.map((opt) => (
+          <button
+            key={opt.value}
+            type="button"
+            onClick={() => setInterval(opt.value)}
+            className={`rounded px-2 py-2.5 text-sm font-semibold transition-colors cursor-pointer ${
+              interval === opt.value
+                ? 'bg-forest text-white shadow-xs'
+                : 'text-ink-muted hover:text-ink'
+            }`}
+          >
+            {opt.label}
+          </button>
+        ))}
       </div>
 
       {/* Importes sugeridos */}

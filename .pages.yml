@@ -427,14 +427,12 @@ content:
             type: select
             options:
               values:
-                - value: o
-                  label: Puntual
                 - value: m
                   label: Mensual
-                - value: q
-                  label: Trimestral
                 - value: a
                   label: Anual
+                - value: o
+                  label: Puntual
           - name: paypalExpress
             label: Activar PayPal Express
             type: boolean

@@ -21,8 +21,17 @@ const envPaypalExpress = import.meta.env.VITE_DONORBOX_PAYPAL_EXPRESS;
 const envEnableDonorbox =
   import.meta.env.VITE_ENABLE_DONORBOX ?? import.meta.env.VITE_DONORBOX_SHOW_IN_DONATE_PAGE;
 
+export type DonorboxInterval = 'm' | 'a' | 'o';
+
+function normalizeInterval(raw?: string): DonorboxInterval {
+  if (raw === 'o' || raw === 'a' || raw === 'm') return raw;
+  return 'm';
+}
+
 const campaignUrl = envCampaignUrl || (cmsDonorbox?.campaignUrl || '').trim();
-const defaultInterval = envDefaultInterval || cmsDonorbox?.defaultInterval || 'm';
+const defaultInterval: DonorboxInterval = normalizeInterval(
+  envDefaultInterval || cmsDonorbox?.defaultInterval
+);
 const paypalExpress =
   envPaypalExpress !== undefined
     ? envPaypalExpress.toLowerCase() === 'true'
@@ -60,7 +69,7 @@ export const DONORBOX_CONFIG = {
 interface CheckoutUrlOptions {
   lang: Language;
   amount: number;
-  interval: 'o' | 'm';
+  interval: DonorboxInterval;
 }
 
 /**
