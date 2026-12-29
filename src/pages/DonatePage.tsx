@@ -81,7 +81,7 @@ export function DonatePage() {
                   </div>
                 </div>
               </div>
-              <div className="px-1 py-3 sm:p-6">
+              <div className="p-0 sm:p-6">
                 <DonorboxEmbed campaignUrl={activeDonorboxUrl} />
               </div>
             </div>
