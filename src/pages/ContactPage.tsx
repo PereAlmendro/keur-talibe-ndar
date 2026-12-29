@@ -12,10 +12,14 @@ export function ContactPage() {
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     const subject = encodeURIComponent(
-      `[Web Keur Talibé Ndar] Mensaje de ${name || 'Visitante'}`
+      lang === 'fr'
+        ? `[Site Keur Talibé Ndar] Message de ${name || 'Visiteur'}`
+        : `[Web Keur Talibé Ndar] Mensaje de ${name || 'Visitante'}`
     );
     const body = encodeURIComponent(
-      `Nombre: ${name}\nEmail: ${email}\n\nMensaje:\n${message}`
+      lang === 'fr'
+        ? `Nom : ${name}\nE-mail : ${email}\n\nMessage :\n${message}`
+        : `Nombre: ${name}\nEmail: ${email}\n\nMensaje:\n${message}`
     );
     window.location.href = `mailto:${ORGANIZATION.email}?subject=${subject}&body=${body}`;
   };

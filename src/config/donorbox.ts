@@ -50,9 +50,7 @@ export function buildDonorboxEmbedUrl(
     if (!cleanPath.startsWith('embed/')) {
       parsed.pathname = `/embed/${cleanPath}`;
     }
-    if (!parsed.searchParams.has('language')) {
-      parsed.searchParams.set('language', lang);
-    }
+    parsed.searchParams.set('language', lang);
     if (interval && !parsed.searchParams.has('default_interval')) {
       parsed.searchParams.set('default_interval', interval);
     }
