@@ -183,5 +183,21 @@
     "navTitle": "Navegación",
     "contactTitle": "Contacto",
     "rights": "Todos los derechos reservados."
+  },
+  "previewDonorbox": {
+    "badge": "Vista previa interna · No indexada",
+    "title": "Ejemplo en directo de Donorbox",
+    "subtitle": "Esta página oculta (/preview-donorbox) carga el iframe oficial de Donorbox para que puedas ver su aspecto real, probar el cambio de idioma ES/FR y comprobar cómo funcionará en producción.",
+    "demoWarningTitle": "Mostrando campaña oficial de demostración de Donorbox (rebel-idealist)",
+    "demoWarningDesc": "No realices ningún pago real aquí. Cuando crees tu cuenta de Donorbox, solo tienes que configurar VITE_DONORBOX_CAMPAIGN_URL en Vercel.",
+    "liveStatusTitle": "Campaña de Donorbox cargada",
+    "testUrlTitle": "Probar con otra URL de Donorbox",
+    "testUrlDesc": "Pega aquí la URL de cualquier campaña de Donorbox para verla embebida al instante.",
+    "testUrlPlaceholder": "https://donorbox.org/tu-campana",
+    "applyUrl": "Cargar iframe",
+    "resetDemo": "Restablecer",
+    "iframeHeading": "Formulario embebido oficial (iframe)",
+    "envGuideTitle": "Variables de entorno para activar en producción (Vercel)",
+    "envGuideDesc": "Añade estas variables en Vercel → Project Settings → Environment Variables y haz Redeploy para activarlo automáticamente en /asociate sin tocar código:"
   }
 }

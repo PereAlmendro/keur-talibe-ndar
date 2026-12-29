@@ -12,6 +12,8 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { DONORBOX_CONFIG } from '../config/donorbox';
+import { DonorboxEmbed } from '../components/DonorboxEmbed';
 
 export function DonatePage() {
   const { lang, t } = useLanguage();
@@ -43,6 +45,13 @@ export function DonatePage() {
           </p>
         </div>
       </section>
+
+      {/* Donorbox en producción (se activa solo al configurar VITE_DONORBOX_* en Vercel) */}
+      {DONORBOX_CONFIG.showInDonatePage && (
+        <section className="mx-auto max-w-4xl px-4 pt-12 sm:px-6 lg:px-8">
+          <DonorboxEmbed campaignUrl={DONORBOX_CONFIG.campaignUrl} />
+        </section>
+      )}
 
       {/* Bank Transfer Card */}
       <section className="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
