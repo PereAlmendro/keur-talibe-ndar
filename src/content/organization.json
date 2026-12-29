@@ -35,7 +35,7 @@
     }
   },
   "donorbox": {
-    "enableDonorbox": false,
+    "enableDonorbox": true,
     "defaultInterval": "m",
     "paypalExpress": false
   }
