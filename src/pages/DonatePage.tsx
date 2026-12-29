@@ -14,7 +14,7 @@ import {
 import { useLanguage } from "../context/LanguageContext";
 import { ORGANIZATION } from "../config/organization";
 import { DONORBOX_CONFIG } from "../config/donorbox";
-import { DonorboxEmbed } from "../components/DonorboxEmbed";
+import { DonorboxWidget } from "../components/DonorboxWidget";
 
 export function DonatePage() {
   const { lang, t } = useLanguage();
@@ -81,8 +81,8 @@ export function DonatePage() {
                   </div>
                 </div>
               </div>
-              <div className="p-0 sm:p-6">
-                <DonorboxEmbed campaignUrl={activeDonorboxUrl} />
+              <div className="p-5 sm:p-8">
+                <DonorboxWidget campaignUrl={activeDonorboxUrl} />
               </div>
             </div>
           )}

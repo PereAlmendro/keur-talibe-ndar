@@ -1,7 +1,7 @@
 import organizationData from '../content/organization.json';
 import type { Language } from '../i18n/translations';
 
-export const DEMO_DONORBOX_URL = 'https://donorbox.org/embed/rebel-idealist';
+export const DEMO_DONORBOX_URL = 'https://donorbox.org/rebel-idealist';
 
 interface DonorboxCmsConfig {
   enableDonorbox?: boolean;
@@ -40,29 +40,32 @@ export const DONORBOX_CONFIG = {
   paypalExpress,
 } as const;
 
+interface CheckoutUrlOptions {
+  lang: Language;
+  amount: number;
+  interval: 'o' | 'm';
+}
+
 /**
- * Normaliza cualquier URL de campaña de Donorbox (p. ej. https://donorbox.org/mi-campana)
- * al formato de iframe oficial (https://donorbox.org/embed/mi-campana) y añade
- * los parámetros de idioma (es / fr) e intervalo por defecto.
+ * Construye la URL oficial de checkout alojado de Donorbox con importe,
+ * frecuencia (puntual/mensual) e idioma (es/fr) ya preseleccionados.
  */
-export function buildDonorboxEmbedUrl(
+export function buildDonorboxCheckoutUrl(
   rawUrl: string,
-  lang: Language,
-  interval = DONORBOX_CONFIG.defaultInterval
+  { lang, amount, interval }: CheckoutUrlOptions
 ): string {
   const trimmed = rawUrl.trim();
   if (!trimmed) return '';
 
   try {
     const parsed = new URL(trimmed);
-    const cleanPath = parsed.pathname.replace(/^\/+/, '');
-    if (!cleanPath.startsWith('embed/')) {
-      parsed.pathname = `/embed/${cleanPath}`;
+    // Si alguien pegó una URL con /embed/, la limpiamos a la página alojada de Donorbox
+    parsed.pathname = parsed.pathname.replace(/^\/embed\//, '/');
+    if (amount > 0) {
+      parsed.searchParams.set('amount', String(amount));
     }
+    parsed.searchParams.set('default_interval', interval);
     parsed.searchParams.set('language', lang);
-    if (interval && !parsed.searchParams.has('default_interval')) {
-      parsed.searchParams.set('default_interval', interval);
-    }
     return parsed.toString();
   } catch {
     return trimmed;
