@@ -204,6 +204,14 @@
     "description": "Asociación local sin ánimo de lucro en Saint-Louis, Senegal, comprometida con los derechos, la educación y el bienestar de los niños talibés.",
     "navTitle": "Navegación",
     "contactTitle": "Contacto",
-    "rights": "Todos los derechos reservados."
+    "rights": "Todos los derechos reservados.",
+    "legalNotice": "Aviso legal",
+    "privacyPolicy": "Privacidad y cookies"
+  },
+  "legal": {
+    "legalTitle": "Aviso Legal",
+    "legalBody": "Keur Talibé Ndar — Asociación sin ánimo de lucro en Pikine, Saint-Louis, Senegal. Contacto: keurtalibendar@gmail.com.",
+    "privacyTitle": "Política de Privacidad y Cookies",
+    "privacyBody": "Esta web no instala cookies de seguimiento ni analítica. Para ejercer tus derechos de privacidad escribe a keurtalibendar@gmail.com."
   }
 }

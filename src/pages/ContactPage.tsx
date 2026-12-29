@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import {
   Check,
   Copy,
@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
+import { usePageMeta } from '../hooks/usePageMeta';
 
 export function ContactPage() {
   const { lang, t } = useLanguage();
@@ -20,6 +21,20 @@ export function ContactPage() {
   const [copiedEmail, setCopiedEmail] = useState(false);
   const [copiedMessage, setCopiedMessage] = useState(false);
   const [chooserOpen, setChooserOpen] = useState(false);
+
+  usePageMeta({
+    title: `${t.nav.contact} — ${ORGANIZATION.name}`,
+    description: t.contact.subtitle,
+  });
+
+  useEffect(() => {
+    if (!chooserOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setChooserOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [chooserOpen]);
 
   const rawSubject =
     lang === 'fr'
@@ -149,7 +164,7 @@ export function ContactPage() {
                 <a
                   href={ORGANIZATION.instagramUrl}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="flex items-start gap-3.5 rounded-md border border-sand-deep bg-sand p-4 transition-colors hover:border-slate-300"
                 >
                   <Instagram className="mt-0.5 h-5 w-5 shrink-0 text-forest" />
@@ -284,7 +299,7 @@ export function ContactPage() {
               <a
                 href={gmailUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 onClick={() => setChooserOpen(false)}
                 className="flex w-full items-center justify-between rounded-md border border-sand-deep bg-white px-4 py-3 text-sm font-semibold text-ink transition-colors hover:border-forest hover:bg-forest/5"
               >
@@ -295,7 +310,7 @@ export function ContactPage() {
               <a
                 href={outlookUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 onClick={() => setChooserOpen(false)}
                 className="flex w-full items-center justify-between rounded-md border border-sand-deep bg-white px-4 py-3 text-sm font-semibold text-ink transition-colors hover:border-forest hover:bg-forest/5"
               >

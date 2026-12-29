@@ -45,7 +45,7 @@ export function Navbar() {
             <a
               href={ORGANIZATION.instagramUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label={`Instagram ${ORGANIZATION.instagramHandle}`}
               className="inline-flex items-center gap-1.5 text-white/85 transition-colors hover:text-white"
             >

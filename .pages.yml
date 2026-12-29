@@ -304,7 +304,43 @@ content:
         label: Sous-titre (Français)
         type: text
 
-  # 8. Datos de la Asociación, Logotipo, Banco y Enlaces
+  # 8. Página Aviso Legal y Privacidad
+  - name: page-legal
+    label: Página · Aviso Legal y Privacidad
+    type: file
+    path: src/content/page-legal.json
+    format: json
+    fields:
+      - name: legalTitle_es
+        label: Título Aviso Legal (Español)
+        type: string
+      - name: legalTitle_fr
+        label: Titre Mentions légales (Français)
+        type: string
+      - name: legalBody_es
+        label: Contenido Aviso Legal (Español)
+        type: text
+        description: Separa secciones con una línea en blanco.
+      - name: legalBody_fr
+        label: Contenu Mentions légales (Français)
+        type: text
+        description: Séparez les sections par une ligne vide.
+      - name: privacyTitle_es
+        label: Título Privacidad y Cookies (Español)
+        type: string
+      - name: privacyTitle_fr
+        label: Titre Confidentialité et cookies (Français)
+        type: string
+      - name: privacyBody_es
+        label: Contenido Privacidad y Cookies (Español)
+        type: text
+        description: Separa secciones con una línea en blanco.
+      - name: privacyBody_fr
+        label: Contenu Confidentialité et cookies (Français)
+        type: text
+        description: Séparez les sections par une ligne vide.
+
+  # 9. Datos de la Asociación, Logotipo, Banco y Enlaces
   - name: organization
     label: Asociación, Logo, Banco y Enlaces
     type: file
@@ -417,7 +453,7 @@ content:
           - name: campaignUrl
             label: URL de campaña Donorbox
             type: string
-            description: Opcional. Si está vacía y activas Enable Donorbox, se mostrará la vista previa de Donorbox.
+            description: "Debe empezar por https:// (ejemplo: https://donorbox.org/keur-talibe-ndar). Mientras esté vacía, Donorbox no se mostrará en /asociate."
           - name: presetAmounts
             label: Importes sugeridos (€, separados por comas)
             type: string

@@ -204,6 +204,14 @@
     "description": "Association locale à but non lucratif à Saint-Louis, Sénégal, engagée pour les droits, l'éducation et le bien-être des enfants talibés.",
     "navTitle": "Navigation",
     "contactTitle": "Contact",
-    "rights": "Tous droits réservés."
+    "rights": "Tous droits réservés.",
+    "legalNotice": "Mentions légales",
+    "privacyPolicy": "Confidentialité et cookies"
+  },
+  "legal": {
+    "legalTitle": "Mentions légales",
+    "legalBody": "Keur Talibé Ndar — Association à but non lucratif à Pikine, Saint-Louis, Sénégal. Contact : keurtalibendar@gmail.com.",
+    "privacyTitle": "Politique de confidentialité et cookies",
+    "privacyBody": "Ce site n'utilise aucun cookie de suivi ou d'analyse. Pour exercer vos droits, écrivez à keurtalibendar@gmail.com."
   }
 }

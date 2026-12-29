@@ -13,12 +13,19 @@ import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
 import { SITE_IMAGES } from '../config/siteImages';
 import { formatNewsDate, getLatestNews, getLocalizedPost } from '../lib/news';
+import { usePageMeta } from '../hooks/usePageMeta';
 
 const PILLAR_ICONS = [BookOpen, HeartPulse, Utensils, ShieldCheck];
 
 export function HomePage() {
   const { lang, t } = useLanguage();
   const latestNews = getLatestNews(2);
+
+  usePageMeta({
+    title: `${ORGANIZATION.name} — ${ORGANIZATION.tagline[lang]}`,
+    description: t.home.heroSubtitle,
+    image: SITE_IMAGES.homeHero,
+  });
 
   return (
     <div>
@@ -27,6 +34,7 @@ export function HomePage() {
         <img
           src={SITE_IMAGES.homeHero}
           alt="Keur Talibé Ndar en Saint-Louis, Senegal"
+          fetchPriority="high"
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
         {/* Degradado general suave para equilibrar luz y garantizar lectura */}
@@ -78,6 +86,8 @@ export function HomePage() {
                 <img
                   src={SITE_IMAGES.homeContext}
                   alt="Keur Talibé Ndar en Saint-Louis"
+                  loading="lazy"
+                  decoding="async"
                   className="aspect-[4/3] w-full object-cover"
                 />
               </div>
@@ -175,7 +185,7 @@ export function HomePage() {
                 <a
                   href={ORGANIZATION.calendarFormUrl}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-md bg-white px-6 py-3 text-sm font-bold text-forest-dark transition-colors hover:bg-slate-100"
                 >
                   {t.home.calendarCta}
@@ -225,6 +235,8 @@ export function HomePage() {
                         <img
                           src={post.image}
                           alt={title}
+                          loading="lazy"
+                          decoding="async"
                           className="aspect-[16/9] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                         />
                       </Link>

@@ -140,7 +140,7 @@ export function DonorboxWidget({ campaignUrl }: DonorboxWidgetProps) {
       <a
         href={checkoutUrl}
         target="_blank"
-        rel="noreferrer"
+        rel="noopener noreferrer"
         className="flex w-full items-center justify-center gap-2 rounded-md bg-terracotta px-6 py-3.5 text-base font-bold text-white transition-colors hover:bg-terracotta-dark"
       >
         <Heart className="h-4 w-4 fill-current" />

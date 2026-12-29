@@ -96,7 +96,7 @@ export function Footer() {
                 <a
                   href={ORGANIZATION.instagramUrl}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="flex items-center gap-2.5 hover:text-white transition-colors"
                 >
                   <Instagram className="h-4 w-4 shrink-0 text-slate-400" />
@@ -107,14 +107,23 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-slate-400 sm:flex-row">
           <p>
             © {year} {ORGANIZATION.name}. {t.footer.rights}
           </p>
-          <div className="flex items-center gap-1.5" aria-hidden="true">
-            <span className="h-1.5 w-5 rounded-xs bg-forest" />
-            <span className="h-1.5 w-5 rounded-xs bg-ochre" />
-            <span className="h-1.5 w-5 rounded-xs bg-terracotta" />
+          <div className="flex flex-wrap items-center gap-4">
+            <Link to="/aviso-legal" className="hover:text-white transition-colors">
+              {t.footer.legalNotice}
+            </Link>
+            <span aria-hidden="true">·</span>
+            <Link to="/privacidad" className="hover:text-white transition-colors">
+              {t.footer.privacyPolicy}
+            </Link>
+            <div className="flex items-center gap-1.5 pl-2" aria-hidden="true">
+              <span className="h-1.5 w-5 rounded-xs bg-forest" />
+              <span className="h-1.5 w-5 rounded-xs bg-ochre" />
+              <span className="h-1.5 w-5 rounded-xs bg-terracotta" />
+            </div>
           </div>
         </div>
       </div>

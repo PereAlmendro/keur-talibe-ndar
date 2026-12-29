@@ -1,11 +1,18 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Calendar } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { ORGANIZATION } from '../config/organization';
+import { usePageMeta } from '../hooks/usePageMeta';
 import { formatNewsDate, getAllNews, getLocalizedPost } from '../lib/news';
 
 export function NewsPage() {
   const { lang, t } = useLanguage();
   const posts = getAllNews();
+
+  usePageMeta({
+    title: `${t.nav.news} — ${ORGANIZATION.name}`,
+    description: t.news.subtitle,
+  });
 
   return (
     <div className="pb-20">
@@ -46,6 +53,8 @@ export function NewsPage() {
                       <img
                         src={post.image}
                         alt={title}
+                        loading="lazy"
+                        decoding="async"
                         className="aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                       />
                     </Link>

@@ -15,13 +15,19 @@ import { useLanguage } from "../context/LanguageContext";
 import { ORGANIZATION } from "../config/organization";
 import { DONORBOX_CONFIG } from "../config/donorbox";
 import { DonorboxWidget } from "../components/DonorboxWidget";
+import { usePageMeta } from "../hooks/usePageMeta";
 
 export function DonatePage() {
   const { lang, t } = useLanguage();
   const [copied, setCopied] = useState(false);
 
-  const showDonorbox = DONORBOX_CONFIG.enableDonorbox;
-  const activeDonorboxUrl = showDonorbox ? DONORBOX_CONFIG.activeCampaignUrl : "";
+  usePageMeta({
+    title: `${t.nav.donate} — ${ORGANIZATION.name}`,
+    description: t.donate.subtitle,
+  });
+
+  const showDonorbox = DONORBOX_CONFIG.isActive;
+  const activeDonorboxUrl = showDonorbox ? DONORBOX_CONFIG.campaignUrl : "";
 
   const handleCopyIban = async () => {
     try {
@@ -222,7 +228,7 @@ export function DonatePage() {
             <a
               href={ORGANIZATION.calendarFormUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-forest-dark"
             >
               {t.donate.calendarCardCta}
@@ -246,7 +252,7 @@ export function DonatePage() {
             <a
               href={ORGANIZATION.instagramUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-forest-dark"
             >
               {t.donate.shareCardCta}

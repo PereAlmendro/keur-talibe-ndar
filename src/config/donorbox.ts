@@ -1,7 +1,8 @@
 import organizationData from '../content/organization.json';
+import { safeHttpsUrl } from '../lib/safeUrl';
 import type { Language } from '../i18n/translations';
 
-export const DEMO_DONORBOX_URL = 'https://donorbox.org/rebel-idealist';
+export type DonorboxInterval = 'm' | 'a' | 'o';
 
 interface DonorboxCmsConfig {
   enableDonorbox?: boolean;
@@ -19,14 +20,12 @@ const envDefaultInterval = (import.meta.env.VITE_DONORBOX_DEFAULT_INTERVAL || ''
 const envEnableDonorbox =
   import.meta.env.VITE_ENABLE_DONORBOX ?? import.meta.env.VITE_DONORBOX_SHOW_IN_DONATE_PAGE;
 
-export type DonorboxInterval = 'm' | 'a' | 'o';
-
 function normalizeInterval(raw?: string): DonorboxInterval {
   if (raw === 'o' || raw === 'a' || raw === 'm') return raw;
   return 'm';
 }
 
-const campaignUrl = envCampaignUrl || (cmsDonorbox?.campaignUrl || '').trim();
+const campaignUrl = safeHttpsUrl(envCampaignUrl || cmsDonorbox?.campaignUrl);
 const defaultInterval: DonorboxInterval = normalizeInterval(
   envDefaultInterval || cmsDonorbox?.defaultInterval
 );
@@ -53,8 +52,8 @@ const presetAmounts = parsePresetAmounts(
 export const DONORBOX_CONFIG = {
   enableDonorbox,
   campaignUrl,
-  activeCampaignUrl: campaignUrl || DEMO_DONORBOX_URL,
-  isConfigured: Boolean(campaignUrl),
+  /** Solo se activa en producción si el flag está en true Y existe una URL https:// real */
+  isActive: enableDonorbox && Boolean(campaignUrl),
   presetAmounts,
   defaultInterval,
 } as const;
@@ -67,18 +66,17 @@ interface CheckoutUrlOptions {
 
 /**
  * Construye la URL oficial de checkout alojado de Donorbox con importe,
- * frecuencia (puntual/mensual) e idioma (es/fr) ya preseleccionados.
+ * frecuencia (puntual/mensual/anual) e idioma (es/fr) ya preseleccionados.
  */
 export function buildDonorboxCheckoutUrl(
   rawUrl: string,
   { lang, amount, interval }: CheckoutUrlOptions
 ): string {
-  const trimmed = rawUrl.trim();
-  if (!trimmed) return '';
+  const safe = safeHttpsUrl(rawUrl);
+  if (!safe) return '';
 
   try {
-    const parsed = new URL(trimmed);
-    // Si alguien pegó una URL con /embed/, la limpiamos a la página alojada de Donorbox
+    const parsed = new URL(safe);
     parsed.pathname = parsed.pathname.replace(/^\/embed\//, '/');
     if (amount > 0) {
       parsed.searchParams.set('amount', String(amount));
@@ -87,6 +85,6 @@ export function buildDonorboxCheckoutUrl(
     parsed.searchParams.set('language', lang);
     return parsed.toString();
   } catch {
-    return trimmed;
+    return '';
   }
 }

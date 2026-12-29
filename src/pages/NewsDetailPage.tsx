@@ -1,6 +1,9 @@
+import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, Calendar, Heart } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { ORGANIZATION } from '../config/organization';
+import { usePageMeta } from '../hooks/usePageMeta';
 import { formatNewsDate, getLocalizedPost, getNewsBySlug } from '../lib/news';
 
 export function NewsDetailPage() {
@@ -8,7 +11,40 @@ export function NewsDetailPage() {
   const { lang, t } = useLanguage();
   const post = getNewsBySlug(slug);
 
-  if (!post) {
+  const localized = post ? getLocalizedPost(post, lang) : null;
+
+  const articleJsonLd = useMemo(() => {
+    if (!post || !localized) return undefined;
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'NewsArticle',
+      headline: localized.title,
+      description: localized.summary,
+      datePublished: post.date,
+      image: post.image ? [post.image] : undefined,
+      inLanguage: lang,
+      author: {
+        '@type': 'Organization',
+        name: ORGANIZATION.name,
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: ORGANIZATION.name,
+      },
+    };
+  }, [post, localized, lang]);
+
+  usePageMeta({
+    title: localized
+      ? `${localized.title} — ${ORGANIZATION.name}`
+      : `${t.news.notFoundTitle} — ${ORGANIZATION.name}`,
+    description: localized ? localized.summary : t.news.notFoundDesc,
+    image: post?.image || '/images/hero-home.jpg',
+    type: localized ? 'article' : 'website',
+    jsonLd: articleJsonLd,
+  });
+
+  if (!post || !localized) {
     return (
       <div className="mx-auto max-w-3xl px-4 py-20 text-center sm:px-6">
         <h1 className="text-3xl font-bold text-ink">
@@ -28,7 +64,7 @@ export function NewsDetailPage() {
     );
   }
 
-  const { title, summary, body, category } = getLocalizedPost(post, lang);
+  const { title, summary, body, category } = localized;
   const paragraphs = body
     .split(/\n\s*\n/)
     .map((p) => p.trim())
@@ -73,6 +109,7 @@ export function NewsDetailPage() {
             <img
               src={post.image}
               alt={title}
+              decoding="async"
               className="aspect-[16/9] w-full object-cover"
             />
           </div>

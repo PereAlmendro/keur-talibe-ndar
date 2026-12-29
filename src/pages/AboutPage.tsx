@@ -1,10 +1,18 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { ORGANIZATION } from '../config/organization';
 import { SITE_IMAGES } from '../config/siteImages';
+import { usePageMeta } from '../hooks/usePageMeta';
 
 export function AboutPage() {
   const { t } = useLanguage();
+
+  usePageMeta({
+    title: `${t.nav.about} — ${ORGANIZATION.name}`,
+    description: t.about.subtitle,
+    image: SITE_IMAGES.aboutStory,
+  });
 
   return (
     <div className="pb-20">
@@ -57,6 +65,8 @@ export function AboutPage() {
               <img
                 src={SITE_IMAGES.aboutStory}
                 alt="Comunidad en Pikine, Saint-Louis"
+                loading="lazy"
+                decoding="async"
                 className="aspect-[4/3] w-full object-cover"
               />
             </div>

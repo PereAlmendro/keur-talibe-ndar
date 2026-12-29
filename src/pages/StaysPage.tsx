@@ -3,11 +3,18 @@ import { Compass, ExternalLink, FileText, Handshake, Mail, Sun } from 'lucide-re
 import { useLanguage } from '../context/LanguageContext';
 import { ORGANIZATION } from '../config/organization';
 import { SITE_IMAGES } from '../config/siteImages';
+import { usePageMeta } from '../hooks/usePageMeta';
 
 const ICONS = [Compass, Handshake, Sun];
 
 export function StaysPage() {
   const { t } = useLanguage();
+
+  usePageMeta({
+    title: `${t.nav.stays} — ${ORGANIZATION.name}`,
+    description: t.stays.subtitle,
+    image: SITE_IMAGES.staysBanner,
+  });
 
   return (
     <div className="pb-20">
@@ -26,7 +33,7 @@ export function StaysPage() {
             <a
               href={ORGANIZATION.staysPdfUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-md bg-forest px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-forest-dark"
             >
               <FileText className="h-4 w-4" />
@@ -49,6 +56,8 @@ export function StaysPage() {
           <img
             src={SITE_IMAGES.staysBanner}
             alt="Atardecer en Saint-Louis, Senegal"
+            loading="lazy"
+            decoding="async"
             className="aspect-[16/8] w-full object-cover"
           />
         </div>
@@ -86,7 +95,7 @@ export function StaysPage() {
             <a
               href={ORGANIZATION.staysPdfUrl}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-md bg-white px-6 py-3 text-sm font-semibold text-forest-dark transition-colors hover:bg-slate-100"
             >
               <FileText className="h-4 w-4" />

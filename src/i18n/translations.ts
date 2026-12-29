@@ -1,13 +1,29 @@
 import esBase from '../content/translations/es.json';
 import frBase from '../content/translations/fr.json';
-import pageHome from '../content/page-home.json';
-import pageAbout from '../content/page-about.json';
-import pageProjects from '../content/page-projects.json';
-import pageStays from '../content/page-stays.json';
-import pageDonate from '../content/page-donate.json';
-import pageContact from '../content/page-contact.json';
+import pageHomeRaw from '../content/page-home.json';
+import pageAboutRaw from '../content/page-about.json';
+import pageProjectsRaw from '../content/page-projects.json';
+import pageStaysRaw from '../content/page-stays.json';
+import pageDonateRaw from '../content/page-donate.json';
+import pageContactRaw from '../content/page-contact.json';
+import pageLegalRaw from '../content/page-legal.json';
 
 export type Language = 'es' | 'fr';
+
+type OptionalStrings = Record<string, string | undefined>;
+
+const pageHome = pageHomeRaw as OptionalStrings;
+const pageAbout = pageAboutRaw as OptionalStrings;
+const pageProjects = pageProjectsRaw as {
+  title_es?: string;
+  title_fr?: string;
+  subtitle_es?: string;
+  subtitle_fr?: string;
+};
+const pageStays = pageStaysRaw as OptionalStrings;
+const pageDonate = pageDonateRaw as OptionalStrings;
+const pageContact = pageContactRaw as OptionalStrings;
+const pageLegal = pageLegalRaw as OptionalStrings;
 
 function pick(
   lang: Language,
@@ -74,6 +90,13 @@ function buildLanguage(base: typeof esBase, lang: Language): typeof esBase {
       ...base.contact,
       title: pick(lang, pageContact.title_es, pageContact.title_fr, base.contact.title),
       subtitle: pick(lang, pageContact.subtitle_es, pageContact.subtitle_fr, base.contact.subtitle),
+    },
+    legal: {
+      ...base.legal,
+      legalTitle: pick(lang, pageLegal.legalTitle_es, pageLegal.legalTitle_fr, base.legal.legalTitle),
+      legalBody: pick(lang, pageLegal.legalBody_es, pageLegal.legalBody_fr, base.legal.legalBody),
+      privacyTitle: pick(lang, pageLegal.privacyTitle_es, pageLegal.privacyTitle_fr, base.legal.privacyTitle),
+      privacyBody: pick(lang, pageLegal.privacyBody_es, pageLegal.privacyBody_fr, base.legal.privacyBody),
     },
   };
 }

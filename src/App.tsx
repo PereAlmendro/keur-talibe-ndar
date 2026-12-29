@@ -9,6 +9,7 @@ import { StaysPage } from './pages/StaysPage';
 import { ContactPage } from './pages/ContactPage';
 import { NewsPage } from './pages/NewsPage';
 import { NewsDetailPage } from './pages/NewsDetailPage';
+import { LegalPage } from './pages/LegalPage';
 
 export function App() {
   return (
@@ -27,6 +28,8 @@ export function App() {
             <Route path="/noticias/:slug" element={<NewsDetailPage />} />
             <Route path="/novedades" element={<Navigate to="/noticias" replace />} />
             <Route path="/contacto" element={<ContactPage />} />
+            <Route path="/aviso-legal" element={<LegalPage mode="legal" />} />
+            <Route path="/privacidad" element={<LegalPage mode="privacy" />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Layout>
