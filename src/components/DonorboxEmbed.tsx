@@ -8,7 +8,8 @@ interface DonorboxEmbedProps {
 }
 
 /**
- * Iframe oficial de Donorbox sincronizado automáticamente con el idioma activo (ES / FR).
+ * Iframe oficial de Donorbox optimizado para móvil y escritorio,
+ * sincronizado automáticamente con el idioma activo (ES / FR).
  */
 export function DonorboxEmbed({ campaignUrl }: DonorboxEmbedProps) {
   const { lang } = useLanguage();
@@ -19,7 +20,7 @@ export function DonorboxEmbed({ campaignUrl }: DonorboxEmbedProps) {
   if (!embedUrl) return null;
 
   return (
-    <div className="flex w-full justify-center">
+    <div className="flex w-full justify-center overflow-hidden">
       <iframe
         key={embedUrl}
         src={embedUrl}
@@ -28,7 +29,8 @@ export function DonorboxEmbed({ campaignUrl }: DonorboxEmbedProps) {
         title="Donorbox"
         width="100%"
         height="720"
-        className="min-h-[680px] w-full max-w-[500px] min-w-[280px] border-0"
+        scrolling="no"
+        className="min-h-[680px] w-full max-w-[500px] min-w-[250px] border-0 sm:min-h-[720px]"
       />
     </div>
   );

@@ -9,7 +9,6 @@ import { StaysPage } from './pages/StaysPage';
 import { ContactPage } from './pages/ContactPage';
 import { NewsPage } from './pages/NewsPage';
 import { NewsDetailPage } from './pages/NewsDetailPage';
-import { PreviewDonorboxPage } from './pages/PreviewDonorboxPage';
 
 export function App() {
   return (
@@ -28,8 +27,6 @@ export function App() {
             <Route path="/noticias/:slug" element={<NewsDetailPage />} />
             <Route path="/novedades" element={<Navigate to="/noticias" replace />} />
             <Route path="/contacto" element={<ContactPage />} />
-            {/* Ruta oculta de vista previa de Donorbox (noindex) */}
-            <Route path="/preview-donorbox" element={<PreviewDonorboxPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </Layout>

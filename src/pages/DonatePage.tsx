@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useState } from "react";
+import { Link } from "react-router-dom";
 import {
   Building2,
   Calendar,
@@ -10,25 +10,18 @@ import {
   Instagram,
   Landmark,
   Users,
-} from 'lucide-react';
-import { useLanguage } from '../context/LanguageContext';
-import { ORGANIZATION } from '../config/organization';
-import { DONORBOX_CONFIG } from '../config/donorbox';
-import { DonorboxEmbed } from '../components/DonorboxEmbed';
+} from "lucide-react";
+import { useLanguage } from "../context/LanguageContext";
+import { ORGANIZATION } from "../config/organization";
+import { DONORBOX_CONFIG } from "../config/donorbox";
+import { DonorboxEmbed } from "../components/DonorboxEmbed";
 
-interface DonatePageProps {
-  /** Fuerza mostrar el módulo de Donorbox (usado por /preview-donorbox). */
-  forceDonorboxUrl?: string;
-}
-
-export function DonatePage({ forceDonorboxUrl }: DonatePageProps = {}) {
+export function DonatePage() {
   const { lang, t } = useLanguage();
   const [copied, setCopied] = useState(false);
 
-  const activeDonorboxUrl =
-    forceDonorboxUrl ||
-    (DONORBOX_CONFIG.enableDonorbox ? DONORBOX_CONFIG.activeCampaignUrl : '');
-  const showDonorbox = Boolean(activeDonorboxUrl);
+  const showDonorbox = DONORBOX_CONFIG.enableDonorbox;
+  const activeDonorboxUrl = showDonorbox ? DONORBOX_CONFIG.activeCampaignUrl : "";
 
   const handleCopyIban = async () => {
     try {
@@ -43,7 +36,7 @@ export function DonatePage({ forceDonorboxUrl }: DonatePageProps = {}) {
   return (
     <div className="pb-20">
       {/* Header */}
-      <section className="border-b border-sand-deep bg-sand py-14 sm:py-16">
+      <section className="border-b border-sand-deep bg-sand py-12 sm:py-16">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
           <p className="text-xs font-bold uppercase tracking-widest text-terracotta">
             {t.donate.eyebrow}
@@ -59,36 +52,36 @@ export function DonatePage({ forceDonorboxUrl }: DonatePageProps = {}) {
 
       {/* Main Donation Area */}
       <section
-        className={`mx-auto px-4 py-14 sm:px-6 lg:px-8 ${
-          showDonorbox ? 'max-w-6xl' : 'max-w-4xl'
+        className={`mx-auto px-4 py-10 sm:px-6 sm:py-14 lg:px-8 ${
+          showDonorbox ? "max-w-6xl" : "max-w-4xl"
         }`}
       >
         <div
           className={
             showDonorbox
-              ? 'grid items-start gap-8 lg:grid-cols-12'
-              : 'block'
+              ? "grid items-start gap-6 sm:gap-8 lg:grid-cols-12"
+              : "block"
           }
         >
           {/* Online Donation (Donorbox) */}
           {showDonorbox && (
             <div className="overflow-hidden rounded-lg border border-sand-deep bg-white shadow-xs lg:col-span-6">
-              <div className="border-b border-terracotta-dark bg-terracotta px-6 py-5 text-white sm:px-8">
+              <div className="border-b border-terracotta-dark bg-terracotta px-5 py-5 text-white sm:px-8">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-md bg-white/15">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-white/15">
                     <CreditCard className="h-5 w-5" />
                   </div>
                   <div>
-                    <h2 className="text-xl font-bold">
+                    <h2 className="text-lg font-bold sm:text-xl">
                       {t.donate.onlineTitle}
                     </h2>
-                    <p className="text-sm text-white/90">
+                    <p className="text-xs text-white/90 sm:text-sm">
                       {t.donate.onlineSubtitle}
                     </p>
                   </div>
                 </div>
               </div>
-              <div className="p-4 sm:p-6">
+              <div className="px-1 py-3 sm:p-6">
                 <DonorboxEmbed campaignUrl={activeDonorboxUrl} />
               </div>
             </div>
@@ -97,24 +90,26 @@ export function DonatePage({ forceDonorboxUrl }: DonatePageProps = {}) {
           {/* Bank Transfer Card */}
           <div
             className={`overflow-hidden rounded-lg border border-sand-deep bg-white shadow-xs ${
-              showDonorbox ? 'lg:col-span-6' : ''
+              showDonorbox ? "lg:col-span-6" : ""
             }`}
           >
-            <div className="border-b border-forest-dark bg-forest px-6 py-5 text-white sm:px-8">
+            <div className="border-b border-forest-dark bg-forest px-5 py-5 text-white sm:px-8">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-md bg-white/15">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-white/15">
                   <Landmark className="h-5 w-5" />
                 </div>
                 <div>
-                  <h2 className="text-xl font-bold sm:text-2xl">
+                  <h2 className="text-lg font-bold sm:text-2xl">
                     {t.donate.bankTitle}
                   </h2>
-                  <p className="text-sm text-white/85">{t.donate.bankSubtitle}</p>
+                  <p className="text-xs text-white/85 sm:text-sm">
+                    {t.donate.bankSubtitle}
+                  </p>
                 </div>
               </div>
             </div>
 
-            <div className="space-y-6 p-6 sm:p-8">
+            <div className="space-y-6 p-5 sm:p-8">
               <dl className="grid gap-4 sm:grid-cols-2">
                 <div className="rounded-md border border-sand-deep bg-sand p-4">
                   <dt className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
@@ -136,21 +131,21 @@ export function DonatePage({ forceDonorboxUrl }: DonatePageProps = {}) {
 
                 <div className="rounded-md border border-sand-deep bg-sand p-4 sm:col-span-2">
                   <div className="flex flex-wrap items-center justify-between gap-3">
-                    <div>
+                    <div className="min-w-0">
                       <dt className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
                         {t.donate.ibanLabel}
                       </dt>
-                      <dd className="mt-1 font-mono text-lg font-bold tracking-wider text-ink sm:text-xl">
+                      <dd className="mt-1 break-words font-mono text-base font-bold tracking-wide text-ink sm:text-xl sm:tracking-wider">
                         {ORGANIZATION.bankTransfer.iban}
                       </dd>
                     </div>
                     <button
                       type="button"
                       onClick={handleCopyIban}
-                      className={`inline-flex items-center gap-2 rounded-md px-4 py-2 text-xs font-semibold transition-colors cursor-pointer ${
+                      className={`inline-flex shrink-0 items-center gap-2 rounded-md px-4 py-2 text-xs font-semibold transition-colors cursor-pointer ${
                         copied
-                          ? 'bg-forest text-white'
-                          : 'bg-ink text-white hover:bg-slate-700'
+                          ? "bg-forest text-white"
+                          : "bg-ink text-white hover:bg-slate-700"
                       }`}
                     >
                       {copied ? (
@@ -172,7 +167,7 @@ export function DonatePage({ forceDonorboxUrl }: DonatePageProps = {}) {
                   <dt className="text-xs font-semibold uppercase tracking-wider text-ink-muted">
                     {t.donate.bicLabel}
                   </dt>
-                  <dd className="mt-1 font-mono text-sm font-semibold text-ink">
+                  <dd className="mt-1 break-all font-mono text-sm font-semibold text-ink">
                     {ORGANIZATION.bankTransfer.bic}
                   </dd>
                 </div>
@@ -188,7 +183,7 @@ export function DonatePage({ forceDonorboxUrl }: DonatePageProps = {}) {
               </dl>
 
               <p className="text-sm text-ink-muted">
-                {t.donate.receiptNote}{' '}
+                {t.donate.receiptNote}{" "}
                 <a
                   href={`mailto:${ORGANIZATION.email}`}
                   className="font-semibold text-forest underline decoration-forest/40 underline-offset-4 hover:text-forest-dark"
