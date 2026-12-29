@@ -61,25 +61,6 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Stats Strip */}
-      <section className="border-y border-sand-deep bg-sand">
-        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-4 py-9 sm:px-6 lg:grid-cols-4 lg:px-8">
-          {t.home.stats.map((stat) => (
-            <div
-              key={stat.label}
-              className="border-l-2 border-forest/30 pl-4"
-            >
-              <p className="text-2xl font-bold text-forest sm:text-3xl">
-                {stat.value}
-              </p>
-              <p className="mt-1 text-xs leading-snug text-ink-muted sm:text-sm">
-                {stat.label}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* Context Section: Who are the talibé children */}
       <section className="bg-white py-16 sm:py-20">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
