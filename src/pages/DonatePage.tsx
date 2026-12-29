@@ -66,16 +66,16 @@ export function DonatePage() {
           {/* Online Donation (Donorbox) */}
           {showDonorbox && (
             <div className="overflow-hidden rounded-lg border border-sand-deep bg-white shadow-xs lg:col-span-6">
-              <div className="border-b border-terracotta-dark bg-terracotta px-5 py-5 text-white sm:px-8">
+              <div className="border-b border-sand-deep bg-sand px-5 py-5 sm:px-8">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-white/15">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-forest/10 text-forest">
                     <CreditCard className="h-5 w-5" />
                   </div>
                   <div>
-                    <h2 className="text-lg font-bold sm:text-xl">
+                    <h2 className="text-lg font-bold text-ink sm:text-xl">
                       {t.donate.onlineTitle}
                     </h2>
-                    <p className="text-xs text-white/90 sm:text-sm">
+                    <p className="text-xs text-ink-muted sm:text-sm">
                       {t.donate.onlineSubtitle}
                     </p>
                   </div>
@@ -93,16 +93,16 @@ export function DonatePage() {
               showDonorbox ? "lg:col-span-6" : ""
             }`}
           >
-            <div className="border-b border-forest-dark bg-forest px-5 py-5 text-white sm:px-8">
+            <div className="border-b border-sand-deep bg-sand px-5 py-5 sm:px-8">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-white/15">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-forest/10 text-forest">
                   <Landmark className="h-5 w-5" />
                 </div>
                 <div>
-                  <h2 className="text-lg font-bold sm:text-2xl">
+                  <h2 className="text-lg font-bold text-ink sm:text-xl">
                     {t.donate.bankTitle}
                   </h2>
-                  <p className="text-xs text-white/85 sm:text-sm">
+                  <p className="text-xs text-ink-muted sm:text-sm">
                     {t.donate.bankSubtitle}
                   </p>
                 </div>
