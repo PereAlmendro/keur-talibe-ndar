@@ -3,7 +3,16 @@ import type { Language } from '../i18n/translations';
 
 export const DEMO_DONORBOX_URL = 'https://donorbox.org/embed/rebel-idealist';
 
-const cmsDonorbox = organizationData.donorbox;
+interface DonorboxCmsConfig {
+  enableDonorbox?: boolean;
+  campaignUrl?: string;
+  defaultInterval?: string;
+  paypalExpress?: boolean;
+}
+
+const cmsDonorbox: DonorboxCmsConfig | undefined = (
+  organizationData as { donorbox?: DonorboxCmsConfig }
+).donorbox;
 
 const envCampaignUrl = (import.meta.env.VITE_DONORBOX_CAMPAIGN_URL || '').trim();
 const envDefaultInterval = (import.meta.env.VITE_DONORBOX_DEFAULT_INTERVAL || '').trim();
